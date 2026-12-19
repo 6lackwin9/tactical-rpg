@@ -54,8 +54,9 @@ pub fn item_icons(d: &emberwake_world::Data, id: &str) -> Vec<String> {
 /// PR7-36 (ART-05): the icon files to try for skill `id` (its family's, then its kind's).
 pub fn skill_icons(d: &emberwake_world::Data, id: &str) -> Vec<String> {
     let sk = d.entry("skills", id);
-    let fam = aegis_core::json::s_or(sk, "family", id);
-    emberwake_content::art::skill_icon_chain(&fam, &aegis_core::json::s(sk, "kind"))
+    let fam_owned = aegis_core::json::s(sk, "family");
+    let fam = if fam_owned.is_empty() { id } else { fam_owned.as_str() };
+    emberwake_content::art::skill_icon_chain(fam, &aegis_core::json::s(sk, "kind"))
 }
 
 /// BATTLE-UI2 (`SCREEN_CONTRACT_BATTLE.md` 1, frame A): the plain frame of popups, cards and the HUD: a 1 px bronze

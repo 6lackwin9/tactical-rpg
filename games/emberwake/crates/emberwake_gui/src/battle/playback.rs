@@ -524,7 +524,21 @@ impl BattleScreen {
             None => {
                 let world = if self.world_mode() { self.class_world.clone() } else { self.arena_world.clone().unwrap_or_default() };
                 let empty = Dict::new();
-                let character = if key.is_empty() { &empty } else { d.resolve(&world, "characters", &key) };
+                let u = &s.w.units[c];
+                let character = if !key.is_empty() {
+                    d.resolve(&world, "characters", &key)
+                } else if s.guests.contains(&c) {
+                    // Resolve guest heroes/NPCs (e.g. Elyse in The Tallow Vats) to their world character portrait.
+                    d.merged_entries(&world, "characters")
+                        .into_iter()
+                        .find(|row| {
+                            aegis_core::json::s(row, "base_unit") == u.catalog_id
+                                && (u.name.is_empty() || aegis_core::json::s(row, "name") == u.name)
+                        })
+                        .unwrap_or(&empty)
+                } else {
+                    &empty
+                };
                 (Who::of_unit(d, s, c, character), Vec::new())
             }
         };
