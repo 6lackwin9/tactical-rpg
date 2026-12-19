@@ -252,11 +252,31 @@ pub fn rest_cost(d: &Data, gs: &GameState) -> i64 {
 }
 
 /// R2's body without the tick: every member back to full (ROSTER1 W3: `progression::rest` clears the wounded), the
-/// rest's cost (`rest_cost`) spent (never below 0) and the rule's `days` added to the clock. Returns (spent, restored,
-/// days).
+/// rest's cost (`rest_cost`) spent (never below 0), PR7-18 `rest_refund` applied on every Nth rest, and the rule's
+/// `days` added to the clock. Returns (spent, restored, days).
 fn rest_body(d: &Data, gs: &mut GameState) -> (i64, i64, i64) {
     let rule = rest_rule(d, &gs.world_id);
     let spent = gs.party.spend_supplies(rest_cost(d, gs));
+    let refunds = crate::facility::rest_refunds(d, gs);
+    if !refunds.is_empty() {
+        let count = if let Some(c) = gs.campaign.as_mut() {
+            c.rests += 1;
+            c.rests
+        } else {
+            0
+        };
+        if count > 0 {
+            for (every, item, qty) in refunds {
+                if count % every == 0 {
+                    if item == rpgkit_data::facility::SUPPLIES_ITEM {
+                        gs.party.add_supplies(qty);
+                    } else {
+                        gs.party.add_to_stash(&item, qty);
+                    }
+                }
+            }
+        }
+    }
     let restored = progression::rest(d, &mut gs.party, &gs.world_id.clone());
     let days = (rule.days as i64).max(0);
     gs.time += days;

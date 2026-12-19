@@ -46,7 +46,8 @@ use std::sync::Arc;
 pub const REENTRIES_MAX: usize = 8;
 /// 11.5: the keys of the saved campaign block (CAMPAIGN1-TM: `mode`, written only when not the default).
 /// PR6-6 (B3): `checkpoint_armed_at`, written only when not empty.
-pub const BLOCK_KEYS: [&str; 9] = ["act", "run", "meters", "fired", "armed", "checkpoints", "pending", "mode", "checkpoint_armed_at"];
+/// PR7-18: `rests`, written only when above 0 (counts rests while a `rest_refund` facility effect is active).
+pub const BLOCK_KEYS: [&str; 10] = ["act", "run", "meters", "fired", "armed", "checkpoints", "pending", "mode", "checkpoint_armed_at", "rests"];
 
 /// CAMPAIGN1-TM2: the load note of a saved mode `id` the world no longer has (the save loads in the default mode).
 pub fn mode_dropped_text(id: &str) -> String {
@@ -170,6 +171,8 @@ pub struct Campaign {
     pub pending: Vec<Dict>,
     /// CAMPAIGN1-TM: the travel mode the party picked ("" = the world's default; saved only when set).
     pub mode: String,
+    /// PR7-18: count of campaign rests taken while a `rest_refund` facility effect is active; saved only when > 0.
+    pub rests: i64,
     /// Runtime: the run is over (F1), never saved.
     pub over: Option<RunOver>,
     /// Runtime: the world's meter rows, read when the state was made or loaded.
@@ -189,7 +192,16 @@ pub struct Campaign {
 /// Equal when the saved parts are (the runtime parts follow from them or are never saved).
 impl PartialEq for Campaign {
     fn eq(&self, o: &Self) -> bool {
-        self.act == o.act && self.run == o.run && self.meters == o.meters && self.fired == o.fired && self.armed == o.armed && self.checkpoints == o.checkpoints && self.checkpoint_armed_at == o.checkpoint_armed_at && self.pending == o.pending && self.mode == o.mode
+        self.act == o.act
+            && self.run == o.run
+            && self.meters == o.meters
+            && self.fired == o.fired
+            && self.armed == o.armed
+            && self.checkpoints == o.checkpoints
+            && self.checkpoint_armed_at == o.checkpoint_armed_at
+            && self.pending == o.pending
+            && self.mode == o.mode
+            && self.rests == o.rests
     }
 }
 
@@ -213,6 +225,7 @@ impl Campaign {
             checkpoint_armed_at: IndexMap::new(),
             pending: Vec::new(),
             mode: String::new(),
+            rests: 0,
             over: None,
             defs: Arc::new(defs),
             last: IndexMap::new(),
@@ -268,6 +281,10 @@ impl Campaign {
         // PR6-6 (B3): no armed checkpoint writes nothing, so saves stay as before
         if let (Value::Object(o), false) = (&mut out, self.checkpoint_armed_at.is_empty()) {
             o.insert("checkpoint_armed_at".into(), Value::Object(self.checkpoint_armed_at.iter().map(|(k, v)| (k.clone(), int(*v))).collect()));
+        }
+        // PR7-18: omitted at 0 so saves without rest_refund stay byte-identical
+        if let (Value::Object(o), true) = (&mut out, self.rests > 0) {
+            o.insert("rests".into(), int(self.rests));
         }
         out
     }
@@ -354,6 +371,13 @@ impl Campaign {
                 None => problems.push("campaign.mode must be text.".into()),
             }
         }
+        if let Some(v) = o.get("rests") {
+            if json::is_int(v) && json::to_int(v) >= 0 {
+                c.rests = json::to_int(v);
+            } else {
+                problems.push("campaign.rests must be a whole number >= 0.".into());
+            }
+        }
         if let Some(v) = o.get("pending") {
             match v.as_array() {
                 Some(a) => {
@@ -377,6 +401,9 @@ impl Campaign {
         let mut errors = Vec::new();
         if !(0..=ACT_MAX).contains(&self.act) {
             errors.push(format!("campaign.act must be 0..{ACT_MAX}."));
+        }
+        if self.rests < 0 {
+            errors.push("campaign.rests must be a whole number >= 0.".into());
         }
         if self.run.len() != 8 || !self.run.bytes().all(|b| b.is_ascii_digit() || (b'a'..=b'f').contains(&b)) {
             errors.push(format!("campaign.run '{}' must be 8 hex digits.", self.run));
@@ -603,7 +630,7 @@ fn tick_once(d: &Data, gs: &mut GameState, cause: &Cause) -> Vec<Value> {
     let last_day = before_time + 1;
     if c.over.is_none() {
         checkpoint::step_before(d, gs, last_day);
-        inputs(gs, cause);
+        inputs(d, gs, cause);
         rule_passes(d, gs, &mut events);
         // C1-C3 at today's day (X2); a missed checkpoint's effects may move meters: the rules run again
         if checkpoint::step(d, gs, gs.time + 1, last_day, &mut events) {
@@ -643,7 +670,7 @@ pub fn recipe_tick(d: &Data, gs: &mut GameState, cause: &Cause, moved: bool) -> 
         return events;
     }
     let before: IndexMap<String, i64> = gs.campaign.as_ref().map(|c| c.meters.iter().map(|(id, st)| (id.clone(), st.value)).collect()).unwrap_or_default();
-    inputs(gs, cause);
+    inputs(d, gs, cause);
     let input_moved = gs.campaign.as_ref().is_some_and(|c| c.meters.iter().any(|(id, st)| before.get(id) != Some(&st.value)));
     let fired = trigger::step(d, gs, cause, &mut events);
     if !(moved || input_moved || fired) {
@@ -665,14 +692,14 @@ pub fn recipe_tick(d: &Data, gs: &mut GameState, cause: &Cause, moved: bool) -> 
     events
 }
 
-/// M3: the cause's inputs move the gauges (clamped, M4).
-fn inputs(gs: &mut GameState, cause: &Cause) {
-    let Some(c) = gs.campaign.as_mut() else { return };
-    let defs = c.defs.clone();
+/// M3: the cause's inputs move the gauges (clamped, M4), scaled by PR7-18 facility `alert_pct` on positive gains.
+fn inputs(d: &Data, gs: &mut GameState, cause: &Cause) {
+    let Some((act, defs)) = gs.campaign.as_ref().map(|c| (c.act, c.defs.clone())) else { return };
+    let mut deltas: Vec<(String, i64)> = Vec::new();
     for (id, def) in defs.iter() {
-        let delta = match cause {
+        let mut delta = match cause {
             // PR6-6 (B5): an input with a `hero` filter moves by its delta once per fielded hero that meets it
-            Cause::Battle { tags, outcome, heroes, .. } => def.input_sum("battle", c.act, |x| {
+            Cause::Battle { tags, outcome, heroes, .. } => def.input_sum("battle", act, |x| {
                 let hit = tags_match(&x.tags, tags) && (x.outcomes.is_empty() || x.outcomes.contains(outcome));
                 match (hit, x.hero.is_empty()) {
                     (false, _) => 0,
@@ -680,16 +707,26 @@ fn inputs(gs: &mut GameState, cause: &Cause) {
                     (true, false) => x.hero.count(heroes),
                 }
             }),
-            Cause::Days { n, .. } => def.input_delta("day", c.act, |_| true) * n,
+            Cause::Days { n, .. } => def.input_delta("day", act, |_| true) * n,
             // PR6-6 (B5): a recipe run's inputs by its tags
-            Cause::Recipe { tags, .. } => def.input_delta("recipe", c.act, |x| tags_match(&x.tags, tags)),
-            Cause::Leg { route_tags, mode } => def.input_delta("leg", c.act, |x| tags_match(&x.route_tags, route_tags) && (x.modes.is_empty() || x.modes.contains(mode))),
+            Cause::Recipe { tags, .. } => def.input_delta("recipe", act, |x| tags_match(&x.tags, tags)),
+            Cause::Leg { route_tags, mode } => def.input_delta("leg", act, |x| tags_match(&x.route_tags, route_tags) && (x.modes.is_empty() || x.modes.contains(mode))),
             _ => 0,
         };
-        if delta != 0 {
-            if let Some(st) = c.meters.get_mut(id) {
-                st.value = def.clamp(st.value + delta, c.act);
+        if delta > 0 {
+            let pct = crate::facility::alert_pct(d, gs, id);
+            if pct < 100 {
+                delta = ((delta * pct) / 100).max(1);
             }
+        }
+        if delta != 0 {
+            deltas.push((id.clone(), delta));
+        }
+    }
+    let Some(c) = gs.campaign.as_mut() else { return };
+    for (id, delta) in deltas {
+        if let (Some(def), Some(st)) = (defs.get(&id), c.meters.get_mut(&id)) {
+            st.value = def.clamp(st.value + delta, act);
         }
     }
 }

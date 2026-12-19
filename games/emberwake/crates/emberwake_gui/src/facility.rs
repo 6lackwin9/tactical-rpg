@@ -33,9 +33,20 @@ pub struct FacilityPane {
     pub errors: Vec<String>,
 }
 
-/// The effects of the levels reached of a facility row of `facility::view`, in level order.
+/// The effects (and optional `desc` when a reached level carries no effect lines or adds context) of the levels
+/// reached of a facility row of `facility::view`, in level order.
 pub(crate) fn in_force(row: &json::Dict) -> Vec<String> {
-    json::aget(row, "levels").iter().map(json::dict).filter(|l| json::b(l, "reached", false)).flat_map(|l| json::sget(l, "effects")).collect()
+    let mut out = Vec::new();
+    for l in json::aget(row, "levels").iter().map(json::dict).filter(|l| json::b(l, "reached", false)) {
+        let fx = json::sget(l, "effects");
+        let desc = s(l, "desc");
+        if !desc.is_empty() && fx.is_empty() {
+            out.push(desc);
+        } else {
+            out.extend(fx);
+        }
+    }
+    out
 }
 
 /// ENGINE-23: a facility row's texts as the pane draws them, shared with its view-model: the effects in force, and the
@@ -54,8 +65,14 @@ pub(crate) fn next_line(row: &json::Dict) -> String {
     if next.is_empty() {
         return String::new();
     }
+    let desc = s(next, "desc");
     let effects = json::sget(next, "effects");
-    let gains = if effects.is_empty() { String::new() } else { format!(": {}", effects.join(", ")) };
+    let detail = if !desc.is_empty() {
+        desc
+    } else {
+        effects.join(", ")
+    };
+    let gains = if detail.is_empty() { String::new() } else { format!(": {detail}") };
     format!("Next: level {} {}{gains}", json::i(next, "level", 0), s(next, "name"))
 }
 

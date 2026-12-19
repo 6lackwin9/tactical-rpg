@@ -1570,6 +1570,15 @@ impl Departed {
     }
 }
 
+/// PR7-18: one facility `bunks` effect cached at world load/create (never saved) so `roster::bunk_cap(gs)` needs no `Data`.
+#[derive(Debug, Clone, PartialEq)]
+pub struct FacilityBunkGrant {
+    pub facility: String,
+    pub level: i64,
+    pub delta: i64,
+    pub requires_flags: Value,
+}
+
 /// ROSTER1 BK7: the played world's resolved roster settings, kept on the party like `max_active` (never saved; set at
 /// create, load and a world change) so the `roster.` read keys need no `Data`.
 #[derive(Debug, Clone, PartialEq)]
@@ -1578,11 +1587,13 @@ pub struct RosterCaps {
     pub party_max: i64,
     /// The world's `roster` block (11.1; {} = today's rules).
     pub manifest: RosterManifest,
+    /// PR7-18: facility `bunks` grants of the played world (never saved).
+    pub facility_bunks: Vec<FacilityBunkGrant>,
 }
 
 impl Default for RosterCaps {
     fn default() -> Self {
-        Self { party_max: PARTY_MAX, manifest: RosterManifest::from_obj(&Dict::new()) }
+        Self { party_max: PARTY_MAX, manifest: RosterManifest::from_obj(&Dict::new()), facility_bunks: Vec::new() }
     }
 }
 

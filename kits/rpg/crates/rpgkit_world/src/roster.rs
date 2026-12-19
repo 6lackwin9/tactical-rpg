@@ -668,17 +668,44 @@ pub fn toggle_active(party: &mut PartyState, id: &str) -> Result<(), String> {
 
 // ---- bunks, joining, the fight minimum, read keys (slice 4) ----
 
-/// BK7: world `w`'s resolved roster settings (its party max and `roster` block), kept on the party (never saved).
+/// BK7: world `w`'s resolved roster settings (its party max, `roster` block and PR7-18 facility `bunks` effects), kept
+/// on the party (never saved).
 pub fn caps(d: &Data, w: &str) -> RosterCaps {
-    RosterCaps { party_max: d.party_max(w), manifest: manifest(d, w) }
+    let mut facility_bunks = Vec::new();
+    for fac in d.merged_entries(w, rpgkit_data::facility::FACILITIES_KIND) {
+        let qid = json::s(fac, "_qid");
+        for lv in rpgkit_data::facility::levels(fac) {
+            for fx in lv.effects {
+                if json::s(&fx, "effect") == rpgkit_data::facility::FX_BUNKS {
+                    let delta = json::i(&fx, "delta", 0);
+                    if delta != 0 {
+                        facility_bunks.push(crate::state::FacilityBunkGrant {
+                            facility: qid.clone(),
+                            level: lv.level,
+                            delta,
+                            requires_flags: fx.get("requires_flags").cloned().unwrap_or(Value::Array(Vec::new())),
+                        });
+                    }
+                }
+            }
+        }
+    }
+    RosterCaps { party_max: d.party_max(w), manifest: manifest(d, w), facility_bunks }
 }
 
-/// BK1: the bunk cap: `bunks` (0 = the party max) plus the int flag `bunks_flag` (clamped at 0), at most `bunks_max`.
+/// BK1: the bunk cap: `bunks` (0 = the party max) plus the int flag `bunks_flag` plus PR7-18 active facility `bunks`
+/// effects (clamped at 0), at most `bunks_max`.
 pub fn bunk_cap(gs: &GameState) -> i64 {
     let caps = &gs.party.roster;
     let flag = &caps.manifest.bunks_flag;
-    let value = if flag.is_empty() { 0 } else { gs.flag(flag).filter(|v| json::is_int(v)).map_or(0, json::to_int) };
-    caps.bunk_cap(value)
+    let flag_value = if flag.is_empty() { 0 } else { gs.flag(flag).filter(|v| json::is_int(v)).map_or(0, json::to_int) };
+    let fac_value: i64 = caps
+        .facility_bunks
+        .iter()
+        .filter(|g| crate::facility::level(gs, &g.facility) >= g.level && crate::quest::all_hold(gs, &g.requires_flags))
+        .map(|g| g.delta)
+        .sum();
+    caps.bunk_cap(flag_value.max(0) + fac_value.max(0))
 }
 
 /// BK2: the bunks in use: every member housed `bunk` or `crypt` (PK3 3.1: a `crypt_only` Living Martyr takes none,
