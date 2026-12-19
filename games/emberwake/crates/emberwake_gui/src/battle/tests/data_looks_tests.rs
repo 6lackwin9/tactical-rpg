@@ -107,11 +107,11 @@ fn the_shipped_data_gives_the_old_tables_looks() {
         ("orb", lk("slash"), lk("arcane_orb")),
         ("tome", lk("slash"), lk("arcane_orb")),
         ("crossbow", lk("bolt"), lk("bolt")),
-        ("polearm", lk("slash"), lk("reach_bolt")),
-        ("scourge", lk("slash"), lk("reach_bolt")),
-        ("censer", lk("slash"), lk("reach_bolt")),
-        ("bone_saw", lk("slash"), lk("reach_bolt")),
-        ("sprayer", lk("arrow"), lk("arrow")),
+        ("polearm", lk("cleave"), lk("reach_bolt")),
+        ("scourge", style_of(&cat.fx_presets["bleed_cleave"]), lk("reach_bolt")),
+        ("censer", style_of(&cat.fx_presets["censer_flare"]), lk("reach_bolt")),
+        ("bone_saw", style_of(&cat.fx_presets["bleed_cleave"]), lk("reach_bolt")),
+        ("sprayer", style_of(&cat.fx_presets["caustic_spray"]), style_of(&cat.fx_presets["caustic_spray"])),
     ];
     let ranged: Vec<(String, bool)> = weapon_families(&d);
     for (id, _) in &ranged {
@@ -153,7 +153,7 @@ fn the_shipped_data_gives_the_old_tables_looks() {
         ("rally", "support", lk("rally_ring"), &["cast"]),
         ("taunt_shout", "support", lk("rally_ring"), &["cast"]),
         ("offhand_jab", "attack", lk("slash"), &["jab", "attack"]),
-        ("caustic_vomit", "attack", lk("slash"), &["spit", "attack"]),
+        ("caustic_vomit", "attack", style_of(&cat.fx_presets["caustic_lob"]), &["spit", "attack"]),
     ];
     let sword = family_look(cat, "sword");
     let skill = |id: &str| cat.skills.iter().find(|s| s.id == id).unwrap_or_else(|| panic!("skill {id} ships"));

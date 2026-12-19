@@ -104,6 +104,53 @@
 			}
 		},
 		{
+			"id": "bleed_cleave",
+			"role": "blow",
+			"delivery": "melee",
+			"trail": {
+				"radius": 14,
+				"from": -75,
+				"to": 65,
+				"width": 2,
+				"color": "#dc2626"
+			},
+			"sparks": {
+				"count": 8,
+				"color": "#dc2626",
+				"color2": "#9ca3af",
+				"spread": 100,
+				"speed": 75,
+				"gravity": 140
+			}
+		},
+		{
+			"id": "censer_flare",
+			"role": "blow",
+			"delivery": "melee",
+			"trail": {
+				"radius": 13,
+				"from": -80,
+				"to": 55,
+				"width": 2,
+				"color": "#d97706"
+			},
+			"ring": {
+				"r0": 2,
+				"r1": 8,
+				"color": "#f59e0bc8",
+				"ms": 160
+			},
+			"sparks": {
+				"count": 7,
+				"color": "#fbbf24",
+				"color2": "#ea580c",
+				"dir": -90,
+				"spread": 110,
+				"speed": 45,
+				"gravity": -25
+			}
+		},
+		{
 			"id": "arrow",
 			"role": "shot",
 			"delivery": "shot",
@@ -174,6 +221,34 @@
 				"size": 2,
 				"color": "#d9cbb4",
 				"color2": "#9ca3af"
+			}
+		},
+		{
+			"id": "caustic_spray",
+			"role": "shot",
+			"delivery": "shot",
+			"speed": 680.0,
+			"arc": 3.0,
+			"shot": {
+				"look": "orb",
+				"size": 2,
+				"color": "#84cc16",
+				"color2": "#f59e0b",
+				"tail": 3
+			},
+			"flash": {
+				"rx": 5,
+				"ry": 4,
+				"color": "#84cc1696",
+				"ms": 110
+			},
+			"sparks": {
+				"count": 8,
+				"color": "#84cc16",
+				"color2": "#f59e0b",
+				"spread": 110,
+				"speed": 75,
+				"gravity": 140
 			}
 		},
 		{
@@ -455,6 +530,205 @@
 				"color": "#d9cbb478",
 				"ms": 100
 			}
+		},
+		{
+			"id": "slag_wave",
+			"role": "strike",
+			"delivery": "melee",
+			"trail": {
+				"radius": 13,
+				"from": -75,
+				"to": 60,
+				"width": 3,
+				"color": "#ea580c"
+			},
+			"ring": {
+				"r0": 3,
+				"r1": 13,
+				"color": "#ea580ce6",
+				"ms": 220
+			},
+			"flash": {
+				"rx": 8,
+				"ry": 6,
+				"color": "#f59e0b8c",
+				"ms": 140
+			},
+			"sparks": {
+				"count": 11,
+				"color": "#ea580c",
+				"color2": "#f59e0b",
+				"dir": -90,
+				"spread": 150,
+				"speed": 75,
+				"gravity": 180,
+				"size": 2
+			},
+			"wave": {
+				"r0": 3,
+				"r1": 14,
+				"color": "#ea580cd2",
+				"ms": 220
+			}
+		},
+		{
+			"id": "flash_burst",
+			"role": "strike",
+			"delivery": "shot",
+			"speed": 440.0,
+			"arc": 14.0,
+			"shot": {
+				"look": "orb",
+				"size": 2.5,
+				"color": "#d9cbb4",
+				"color2": "#fbbf24",
+				"tail": 2
+			},
+			"ring": {
+				"r0": 3,
+				"r1": 13,
+				"color": "#fbbf24e6",
+				"ms": 200
+			},
+			"flash": {
+				"rx": 11,
+				"ry": 8,
+				"color": "#d9cbb4dc",
+				"ms": 180
+			},
+			"sparks": {
+				"count": 10,
+				"color": "#fbbf24",
+				"color2": "#d9cbb4",
+				"spread": 360,
+				"speed": 85,
+				"gravity": 40
+			},
+			"aim_ring": {
+				"r0": 4,
+				"r1": 19.2,
+				"color": "#fbbf24e6",
+				"ms": 240
+			},
+			"aim_flash": {
+				"rx": 12,
+				"ry": 9,
+				"color": "#d9cbb4c8",
+				"ms": 180
+			}
+		},
+		{
+			"id": "caustic_lob",
+			"role": "strike",
+			"delivery": "shot",
+			"speed": 380.0,
+			"arc": 15.0,
+			"shot": {
+				"look": "orb",
+				"size": 3,
+				"color": "#84cc16",
+				"color2": "#d9cbb4",
+				"tail": 3
+			},
+			"ring": {
+				"r0": 3,
+				"r1": 11,
+				"color": "#84cc16dc",
+				"ms": 220
+			},
+			"sparks": {
+				"count": 10,
+				"color": "#84cc16",
+				"color2": "#f59e0b",
+				"dir": -90,
+				"spread": 170,
+				"speed": 65,
+				"gravity": 110
+			},
+			"aim_ring": {
+				"r0": 4,
+				"r1": 19.2,
+				"color": "#84cc16e6",
+				"ms": 260
+			},
+			"aim_flash": {
+				"rx": 9,
+				"ry": 6,
+				"color": "#84cc168c",
+				"ms": 160
+			}
+		},
+		{
+			"id": "crimson_sever",
+			"role": "strike",
+			"delivery": "melee",
+			"trail": {
+				"radius": 15,
+				"from": -85,
+				"to": 75,
+				"width": 3,
+				"color": "#dc2626"
+			},
+			"ring": {
+				"r0": 3,
+				"r1": 11,
+				"color": "#dc2626dc",
+				"ms": 180
+			},
+			"sparks": {
+				"count": 10,
+				"color": "#dc2626",
+				"color2": "#9ca3af",
+				"spread": 120,
+				"speed": 85,
+				"gravity": 140
+			}
+		},
+		{
+			"id": "hook_yank",
+			"role": "strike",
+			"delivery": "melee",
+			"trail": {
+				"radius": 14,
+				"from": 55,
+				"to": -65,
+				"width": 2,
+				"color": "#9ca3af"
+			},
+			"ring": {
+				"r0": 9,
+				"r1": 3,
+				"color": "#9ca3afdc",
+				"ms": 170
+			},
+			"sparks": {
+				"count": 8,
+				"color": "#9ca3af",
+				"color2": "#d9cbb4",
+				"spread": 80,
+				"speed": 80
+			}
+		},
+		{
+			"id": "bone_volley",
+			"role": "strike",
+			"delivery": "shot",
+			"speed": 580.0,
+			"arc": 5.0,
+			"shot": {
+				"look": "bolt",
+				"size": 6,
+				"color": "#d9cbb4",
+				"color2": "#dc2626"
+			},
+			"sparks": {
+				"count": 6,
+				"color": "#d9cbb4",
+				"color2": "#dc2626",
+				"spread": 90,
+				"speed": 70
+			},
+			"volley": 5
 		},
 		{
 			"id": "heal_motes",

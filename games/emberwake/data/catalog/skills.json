@@ -1284,7 +1284,8 @@
 			"reach_min": 1,
 			"reach_max": 1,
 			"power_mult": 0.7,
-			"stagger": 12
+			"stagger": 12,
+			"fx": "bash_ring"
 		},
 		{
 			"id": "intercepting_hook",
@@ -1318,7 +1319,8 @@
 					],
 					"limit": "round"
 				}
-			]
+			],
+			"fx": "ward_ring"
 		},
 		{
 			"id": "billhook_sunder",
@@ -1339,7 +1341,8 @@
 			"status_potency": 90,
 			"status_magnitude": 8,
 			"status_rounds": 3,
-			"stagger": 18
+			"stagger": 18,
+			"fx": "heavy_blow"
 		},
 		{
 			"id": "seventh_ward_bulwark",
@@ -1360,7 +1363,8 @@
 					"rounds": 2
 				}
 			],
-			"mitigation": 0.35
+			"mitigation": 0.35,
+			"fx": "ward_ring"
 		},
 		{
 			"id": "hamstring_sever",
@@ -1390,7 +1394,8 @@
 					"power_mult": 1.3
 				}
 			],
-			"stagger": 6
+			"stagger": 6,
+			"fx": "crimson_sever"
 		},
 		{
 			"id": "ash_cloud_fade",
@@ -1410,7 +1415,8 @@
 				"shape": "BURST",
 				"at": "self",
 				"rounds": 2
-			}
+			},
+			"fx": "ward_ring"
 		},
 		{
 			"id": "throat_carver",
@@ -1444,7 +1450,8 @@
 					"power_mult": 2
 				}
 			],
-			"stagger": 8
+			"stagger": 8,
+			"fx": "crimson_sever"
 		},
 		{
 			"id": "orlovs_retribution",
@@ -1495,7 +1502,8 @@
 				"bleed",
 				"poison",
 				"burn"
-			]
+			],
+			"fx": "cleanse_motes"
 		},
 		{
 			"id": "tourniquet_tonic",
@@ -1525,7 +1533,8 @@
 						}
 					]
 				}
-			]
+			],
+			"fx": "heal_motes"
 		},
 		{
 			"id": "bile_coat",
@@ -1567,7 +1576,8 @@
 					"magnitude": 8,
 					"rounds": 1
 				}
-			]
+			],
+			"fx": "ward_ring"
 		},
 		{
 			"id": "poachers_quarrel",
@@ -1587,7 +1597,8 @@
 			"status_effect": "bleed",
 			"status_potency": 70,
 			"status_rounds": 2,
-			"stagger": 8
+			"stagger": 8,
+			"fx": "arrow_volley"
 		},
 		{
 			"id": "tripwire_snare",
@@ -1607,7 +1618,8 @@
 				"shape": "NONE",
 				"at": "target",
 				"rounds": 3
-			}
+			},
+			"fx": "reach_bolt"
 		},
 		{
 			"id": "heavy_winch_sunder",
@@ -1635,7 +1647,8 @@
 				"tiles": 2,
 				"collide_mult": 0.5,
 				"collide_stagger": 6
-			}
+			},
+			"fx": "arrow_volley"
 		},
 		{
 			"id": "shackle_pummel_slam",
@@ -1662,7 +1675,8 @@
 				"tiles": 1,
 				"collide_mult": 0.95,
 				"collide_break": true
-			}
+			},
+			"fx": "bash_ring"
 		},
 		{
 			"id": "slag_slam_throw",
@@ -1689,7 +1703,8 @@
 				"tiles": 2,
 				"collide_mult": 1.2,
 				"collide_stagger": 12
-			}
+			},
+			"fx": "slag_wave"
 		},
 		{
 			"id": "foundry_shatter",
@@ -1706,7 +1721,8 @@
 			"area": "ARC",
 			"status_effect": "stun",
 			"status_potency": 60,
-			"stagger": 15
+			"stagger": 15,
+			"fx": "slag_wave"
 		},
 		{
 			"id": "phosphorus_pot",
@@ -1731,7 +1747,8 @@
 				"shape": "SKILL",
 				"at": "target",
 				"rounds": 2
-			}
+			},
+			"fx": "fire_lob"
 		},
 		{
 			"id": "magnesium_flash_bomb",
@@ -1749,7 +1766,8 @@
 			"power_mult": 0.2,
 			"status_effect": "stagger",
 			"status_potency": 60,
-			"stagger": 10
+			"stagger": 10,
+			"fx": "flash_burst"
 		},
 		{
 			"id": "choke_gas",
@@ -1774,7 +1792,8 @@
 				"shape": "SKILL",
 				"at": "target",
 				"rounds": 2
-			}
+			},
+			"fx": "caustic_lob"
 		},
 		{
 			"id": "heavy_bill_thrust",
@@ -1787,7 +1806,8 @@
 			"learned_only": true,
 			"round_intent": "assault",
 			"power_mult": 1.5,
-			"stagger": 10
+			"stagger": 10,
+			"fx": "heavy_blow"
 		},
 		{
 			"id": "billhook_hook",
@@ -1805,7 +1825,8 @@
 				"tiles": 1,
 				"when": "moved",
 				"stop_moves": true
-			}
+			},
+			"fx": "hook_yank"
 		},
 		{
 			"id": "aimed_bolt",
@@ -1862,7 +1883,8 @@
 			"status_effect": "stun",
 			"status_potency": 50,
 			"stagger": 20,
-			"unbreakable": true
+			"unbreakable": true,
+			"fx": "slag_wave"
 		},
 		{
 			"id": "iron_shackle_drag",
@@ -1883,7 +1905,8 @@
 			"forced_move": {
 				"kind": "pull",
 				"tiles": 2
-			}
+			},
+			"fx": "hook_yank"
 		},
 		{
 			"id": "scourge_lash",
@@ -1903,7 +1926,8 @@
 			"status_effect": "bleed",
 			"status_potency": 70,
 			"status_rounds": 2,
-			"stagger": 5
+			"stagger": 5,
+			"fx": "crimson_sever"
 		},
 		{
 			"id": "martyrs_rush",
@@ -1918,7 +1942,8 @@
 			"power_mult": 0.9,
 			"dash_tiles": 3,
 			"stagger": 6,
-			"hp_cost": 10
+			"hp_cost": 10,
+			"fx": "crimson_sever"
 		},
 		{
 			"id": "pyre_nozzle_sweep",
@@ -1948,7 +1973,8 @@
 				"shape": "SKILL",
 				"at": "target",
 				"rounds": 2
-			}
+			},
+			"fx": "fire_lob"
 		},
 		{
 			"id": "brand_of_the_heretic",
@@ -1976,7 +2002,8 @@
 						}
 					]
 				}
-			]
+			],
+			"fx": "slag_wave"
 		},
 		{
 			"id": "scalding_grease_pot",
@@ -2000,7 +2027,8 @@
 				"shape": "SKILL",
 				"at": "target",
 				"rounds": 2
-			}
+			},
+			"fx": "caustic_lob"
 		},
 		{
 			"id": "boning_knife_flurry",
@@ -2023,7 +2051,8 @@
 					"power_mult": 1.3
 				}
 			],
-			"stagger": 4
+			"stagger": 4,
+			"fx": "crimson_sever"
 		},
 		{
 			"id": "throat_clamp_pounce",
@@ -2041,7 +2070,8 @@
 			"dash_tiles": 2,
 			"status_effect": "root",
 			"status_potency": 80,
-			"stagger": 10
+			"stagger": 10,
+			"fx": "crimson_sever"
 		},
 		{
 			"id": "burrow_ambush",
@@ -2059,7 +2089,8 @@
 			"dash_tiles": 3,
 			"status_effect": "stagger",
 			"status_potency": 60,
-			"stagger": 4
+			"stagger": 4,
+			"fx": "ground_wave"
 		},
 		{
 			"id": "caustic_vomit",
@@ -2078,6 +2109,7 @@
 			"status_potency": 70,
 			"status_magnitude": 4,
 			"status_rounds": 2,
+			"fx": "caustic_lob",
 			"clip": "spit"
 		},
 		{
@@ -2093,7 +2125,8 @@
 			"reach_min": 1,
 			"reach_max": 1,
 			"power_mult": 1.1,
-			"stagger": 12
+			"stagger": 12,
+			"fx": "heavy_blow"
 		},
 		{
 			"id": "gilded_billhook_sunder",
@@ -2121,7 +2154,8 @@
 				"tiles": 1,
 				"collide_mult": 0.5,
 				"collide_stagger": 6
-			}
+			},
+			"fx": "sweep"
 		},
 		{
 			"id": "execution_wall",
@@ -2139,7 +2173,8 @@
 			"power_mult": 1.4,
 			"status_effect": "root",
 			"status_potency": 80,
-			"stagger": 12
+			"stagger": 12,
+			"fx": "ground_wave"
 		},
 		{
 			"id": "traitors_parry",
@@ -2151,7 +2186,8 @@
 			"learned_only": true,
 			"round_intent": "guard",
 			"grant_status": "riposte",
-			"mitigation": 0.2
+			"mitigation": 0.2,
+			"fx": "ward_ring"
 		},
 		{
 			"id": "sanctified_vivisection",
@@ -2174,7 +2210,8 @@
 			"status_potency": 80,
 			"status_rounds": 2,
 			"stagger": 12,
-			"armor_piercing": true
+			"armor_piercing": true,
+			"fx": "crimson_sever"
 		},
 		{
 			"id": "inquisitorial_parry",
@@ -2186,7 +2223,8 @@
 			"learned_only": true,
 			"round_intent": "guard",
 			"grant_status": "riposte",
-			"mitigation": 0.2
+			"mitigation": 0.2,
+			"fx": "ward_ring"
 		},
 		{
 			"id": "transfusion_pulse",
@@ -2202,7 +2240,8 @@
 			"reach_max": 2,
 			"area": "BURST",
 			"power_mult": 0.9,
-			"stagger": 6
+			"stagger": 6,
+			"fx": "curse_orb"
 		},
 		{
 			"id": "pneumatic_hammer_strike",
@@ -2220,7 +2259,8 @@
 			"power_mult": 2.2,
 			"status_effect": "stagger",
 			"status_potency": 60,
-			"stagger": 20
+			"stagger": 20,
+			"fx": "ground_wave"
 		},
 		{
 			"id": "coal_shovel_jab",
@@ -2239,7 +2279,8 @@
 			"status_potency": 60,
 			"status_magnitude": 3,
 			"status_rounds": 2,
-			"stagger": 8
+			"stagger": 8,
+			"fx": "slag_wave"
 		},
 		{
 			"id": "bone_mill_pulverizer",
@@ -2256,7 +2297,8 @@
 			"area": "BURST",
 			"power_mult": 1.6,
 			"stagger": 15,
-			"unbreakable": true
+			"unbreakable": true,
+			"fx": "slag_wave"
 		},
 		{
 			"id": "pressurized_lard_spray",
@@ -2276,7 +2318,8 @@
 			"status_potency": 80,
 			"status_magnitude": 5,
 			"status_rounds": 2,
-			"stagger": 6
+			"stagger": 6,
+			"fx": "fire_lob"
 		},
 		{
 			"id": "flensing_hook_drag",
@@ -2295,7 +2338,8 @@
 			"status_potency": 80,
 			"status_magnitude": 6,
 			"status_rounds": 2,
-			"stagger": 8
+			"stagger": 8,
+			"fx": "hook_yank"
 		},
 		{
 			"id": "scalding_cataclysm",
@@ -2318,7 +2362,8 @@
 			"forced_move": {
 				"kind": "pull",
 				"tiles": 1
-			}
+			},
+			"fx": "slag_wave"
 		},
 		{
 			"id": "ossified_spine_volley",
@@ -2336,7 +2381,8 @@
 			"status_effect": "bleed",
 			"status_potency": 70,
 			"status_rounds": 2,
-			"stagger": 10
+			"stagger": 10,
+			"fx": "bone_volley"
 		},
 		{
 			"id": "tendril_flail",
@@ -2351,7 +2397,8 @@
 			"reach_max": 1,
 			"area": "RING",
 			"power_mult": 0.9,
-			"stagger": 10
+			"stagger": 10,
+			"fx": "sweep"
 		},
 		{
 			"id": "ossification_bloom",
@@ -2369,7 +2416,8 @@
 			"status_effect": "root",
 			"status_potency": 80,
 			"stagger": 15,
-			"unbreakable": true
+			"unbreakable": true,
+			"fx": "bone_volley"
 		},
 		{
 			"id": "sanctified_decapitation",
@@ -2386,7 +2434,8 @@
 			"power_mult": 2.4,
 			"stagger": 15,
 			"unbreakable": true,
-			"ignore_guard": true
+			"ignore_guard": true,
+			"fx": "crimson_sever"
 		},
 		{
 			"id": "prelates_censure",
@@ -2404,7 +2453,8 @@
 			"status_potency": 80,
 			"status_magnitude": 20,
 			"status_rounds": 2,
-			"stagger": 10
+			"stagger": 10,
+			"fx": "curse_orb"
 		},
 		{
 			"id": "brace",
@@ -2654,7 +2704,8 @@
 			"reach_min": 1,
 			"reach_max": 1,
 			"power_mult": 1.3,
-			"stagger": 6
+			"stagger": 6,
+			"fx": "slag_wave"
 		},
 		{
 			"id": "reload",

@@ -29,7 +29,7 @@ mod prose {
     pub fn sound_of(line: &str) -> Option<&'static str> {
         let tag = line.split_once(']').map(|(t, _)| t.trim_start_matches('['))?;
         match tag {
-            "Attack Miss" | "Area Miss" => Some("miss"),
+            "Attack Miss" | "Area Miss" | "Dodged" => Some("miss"),
             "Attack" if line.contains(" CRIT") => Some("crit"),
             "Attack" if line.contains(" for 0 ") => Some("mitigated"),
             "Attack" => Some("hit"),
@@ -37,7 +37,9 @@ mod prose {
                 let id = line.split_once("(inflicts ")?.1.split(')').next()?;
                 (!emberwake_rules::status::row_of(id).is_some_and(|r| r.buff)).then_some("debuff")
             }
-            "Defend" if !line.contains("guard was broken") => Some("defend"),
+            "Defend" if line.contains("guard was broken") => Some("break"),
+            "Defend" => Some("defend"),
+            "Break" => Some("break"),
             "Focus" => Some("buff"),
             "Support" => Some("heal"),
             "Move" | "Move Cut Short" | "Withdrawal" | "Escape" | "Dash" | "Chase" | "Disengage" => Some("move_step"),
