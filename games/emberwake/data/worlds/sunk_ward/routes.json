@@ -467,6 +467,209 @@
 			],
 			"unless_flags": [],
 			"tags": []
+		},
+		{
+			"id": "spire_gate_to_chasm",
+			"name": "The Mantle Chasm lift",
+			"from": "grand_spire_gate",
+			"to": "chasm_ingress",
+			"two_way": true,
+			"time": 1,
+			"zone": "",
+			"encounter_pct": 0,
+			"repeat_pct": -1,
+			"encounters": [],
+			"elites": [],
+			"elite_pct": 5,
+			"scripted": [],
+			"requires_flags": [
+				{
+					"key": "campaign.act",
+					"op": ">=",
+					"value": 3
+				}
+			],
+			"unless_flags": [],
+			"tags": [
+				"act3"
+			]
+		},
+		{
+			"id": "siphon_return_a3",
+			"name": "Siphon lift to the Sluice",
+			"from": "chasm_ingress",
+			"to": "sluice_undercroft",
+			"two_way": true,
+			"time": 1,
+			"zone": "",
+			"encounter_pct": 0,
+			"repeat_pct": -1,
+			"encounters": [],
+			"elites": [],
+			"elite_pct": 5,
+			"scripted": [],
+			"requires_flags": [
+				{
+					"key": "campaign.act",
+					"op": ">=",
+					"value": 3
+				}
+			],
+			"unless_flags": [],
+			"tags": [
+				"act3"
+			]
+		},
+		{
+			"id": "ingress_to_outpost",
+			"name": "Basalt Stair",
+			"from": "chasm_ingress",
+			"to": "weeping_basalt_chasm",
+			"two_way": true,
+			"time": 1,
+			"zone": "",
+			"encounter_pct": 0,
+			"repeat_pct": -1,
+			"encounters": [],
+			"elites": [],
+			"elite_pct": 5,
+			"scripted": [],
+			"requires_flags": [
+				{
+					"key": "campaign.act",
+					"op": ">=",
+					"value": 3
+				}
+			],
+			"unless_flags": [],
+			"tags": [
+				"act3"
+			]
+		},
+		{
+			"id": "ingress_to_chorus",
+			"name": "Cavern Siphon",
+			"from": "chasm_ingress",
+			"to": "chorus_spire",
+			"two_way": true,
+			"time": 1,
+			"zone": "",
+			"encounter_pct": 0,
+			"repeat_pct": -1,
+			"encounters": [],
+			"elites": [],
+			"elite_pct": 5,
+			"scripted": [],
+			"requires_flags": [
+				{
+					"key": "sunk_ward.a3_m1_done",
+					"value": true
+				}
+			],
+			"unless_flags": [],
+			"tags": [
+				"act3"
+			]
+		},
+		{
+			"id": "outpost_to_conduits",
+			"name": "Fissure Bridges",
+			"from": "weeping_basalt_chasm",
+			"to": "marrow_conduits",
+			"two_way": true,
+			"time": 1,
+			"zone": "",
+			"encounter_pct": 0,
+			"repeat_pct": -1,
+			"encounters": [],
+			"elites": [],
+			"elite_pct": 5,
+			"scripted": [],
+			"requires_flags": [
+				{
+					"key": "sunk_ward.a3_m1_done",
+					"value": true
+				}
+			],
+			"unless_flags": [],
+			"tags": [
+				"act3"
+			]
+		},
+		{
+			"id": "chorus_to_ossuary",
+			"name": "Chasm Rift",
+			"from": "chorus_spire",
+			"to": "silent_ossuary",
+			"two_way": true,
+			"time": 1,
+			"zone": "",
+			"encounter_pct": 0,
+			"repeat_pct": -1,
+			"encounters": [],
+			"elites": [],
+			"elite_pct": 5,
+			"scripted": [],
+			"requires_flags": [
+				{
+					"key": "sunk_ward.a3_m1_done",
+					"value": true
+				}
+			],
+			"unless_flags": [],
+			"tags": [
+				"act3"
+			]
+		},
+		{
+			"id": "conduits_to_altar",
+			"name": "Pulsing Vein Chasm",
+			"from": "marrow_conduits",
+			"to": "high_altar",
+			"two_way": true,
+			"time": 1,
+			"zone": "",
+			"encounter_pct": 0,
+			"repeat_pct": -1,
+			"encounters": [],
+			"elites": [],
+			"elite_pct": 5,
+			"scripted": [],
+			"requires_flags": [
+				{
+					"key": "sunk_ward.a3_m2_done",
+					"value": true
+				}
+			],
+			"unless_flags": [],
+			"tags": [
+				"act3"
+			]
+		},
+		{
+			"id": "ossuary_to_altar",
+			"name": "Silent Ossuary Bridge",
+			"from": "silent_ossuary",
+			"to": "high_altar",
+			"two_way": true,
+			"time": 1,
+			"zone": "",
+			"encounter_pct": 0,
+			"repeat_pct": -1,
+			"encounters": [],
+			"elites": [],
+			"elite_pct": 5,
+			"scripted": [],
+			"requires_flags": [
+				{
+					"key": "sunk_ward.a3_m2_done",
+					"value": true
+				}
+			],
+			"unless_flags": [],
+			"tags": [
+				"act3"
+			]
 		}
 	]
 }

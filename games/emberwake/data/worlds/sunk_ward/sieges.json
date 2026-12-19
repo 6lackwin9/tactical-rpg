@@ -52,6 +52,52 @@
 				}
 			],
 			"tags": []
+		},
+		{
+			"id": "sluice_siege_act3",
+			"name": "The Abyssal Breach",
+			"rooms": [
+				{
+					"encounter": "enc_siege_a3_grate",
+					"name": "Drain Grate",
+					"facility": "fac_slab"
+				},
+				{
+					"encounter": "enc_siege_a3_hearth",
+					"name": "Vault Hearth",
+					"facility": "fac_hearth"
+				}
+			],
+			"carry_hp": true,
+			"carry_downed": true,
+			"carry_pouch": true,
+			"no_camp": true,
+			"restocks": 1,
+			"win_effects": [
+				{
+					"effect": "meter_set",
+					"meter": "alert",
+					"value": 30
+				},
+				{
+					"effect": "set_flag",
+					"key": "sunk_ward.siege_act3_held",
+					"value": true
+				}
+			],
+			"loss_effects": [
+				{
+					"effect": "meter_set",
+					"meter": "alert",
+					"value": 50
+				},
+				{
+					"effect": "set_flag",
+					"key": "sunk_ward.relocated_weeping_redoubt",
+					"value": true
+				}
+			],
+			"tags": []
 		}
 	]
 }

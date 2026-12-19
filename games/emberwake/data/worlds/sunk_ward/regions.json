@@ -34,6 +34,43 @@
 			"tags": [
 				"act2"
 			]
+		},
+		{
+			"id": "mantle_fissure",
+			"name": "The Mantle Fissure",
+			"description": "The volcanic caldera beneath Cinderreach where the Slumbering Root dreams beneath twin Fourth-Kiln conduits.",
+			"climate": "sulfur steam, basalt tremors and deep resonance",
+			"parent": "",
+			"faction": "iron_inquisition",
+			"map_reveal": true,
+			"start_meter": [
+				{
+					"meter": "strain",
+					"value": 15,
+					"requires_track": {
+						"id": "calcification",
+						"at_least": 1
+					},
+					"unless_flag": "pk6.chorus_halved"
+				},
+				{
+					"meter": "strain",
+					"value": 8,
+					"requires_track": {
+						"id": "calcification",
+						"at_least": 1
+					},
+					"requires_flags": [
+						{
+							"key": "pk6.chorus_halved",
+							"value": true
+						}
+					]
+				}
+			],
+			"tags": [
+				"act3"
+			]
 		}
 	]
 }

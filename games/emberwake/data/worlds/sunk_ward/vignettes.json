@@ -1170,6 +1170,54 @@
 				}
 			],
 			"tags": []
+		},
+		{
+			"id": "vg_ending_a",
+			"name": "Black-Iron Severance",
+			"music": "story_goodbye",
+			"frame": "#0a0b10",
+			"skippable": true,
+			"once": false,
+			"cards": [
+				{
+					"style": "title",
+					"title": "BLACK-IRON SEVERANCE",
+					"text": "The Slumbering Root dies cold beneath Cinderreach. The Perpetual Ash-Shroud endures, and no child will ever be tithed again."
+				}
+			],
+			"tags": []
+		},
+		{
+			"id": "vg_ending_b",
+			"name": "The Living Conduit",
+			"music": "story_goodbye",
+			"frame": "#0a0b10",
+			"skippable": true,
+			"once": false,
+			"cards": [
+				{
+					"style": "title",
+					"title": "THE LIVING CONDUIT",
+					"text": "The grafted wardens bind the titan's sleep without child blood. Warmth endures under the unbroken Ash-Shroud—at a vigil with no end."
+				}
+			],
+			"tags": []
+		},
+		{
+			"id": "vg_ending_c",
+			"name": "Stone Martyrdom",
+			"music": "story_goodbye",
+			"frame": "#0a0b10",
+			"skippable": true,
+			"once": false,
+			"cards": [
+				{
+					"style": "title",
+					"title": "STONE MARTYRDOM",
+					"text": "Four black-stone pillars lock the waking abyss in silence. Above them, Cinderreach breathes on under the unbroken Ash-Shroud."
+				}
+			],
+			"tags": []
 		}
 	]
 }

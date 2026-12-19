@@ -2301,6 +2301,158 @@
 				"talk",
 				"provisional"
 			]
+		},
+		{
+			"id": "dlg_malachi_chorus",
+			"name": "Brother Malachi at the Chasm",
+			"speaker": "brother_malachi",
+			"start": "n0",
+			"nodes": [
+				{
+					"id": "n0",
+					"text": "Brother Malachi steadies a cracked pressure-gauge. \"Ulric guards the twin brass conduits ahead. And Ysolde's Chorus sings across the rift—if your cell walks the Flesh-Broker path, she will listen to me instead of fighting.\"",
+					"choices": [
+						{
+							"text": "Have Malachi mediate with Cantor Ysolde (Flesh-Broker Doctrine >= +41).",
+							"to": "mediated",
+							"requires": [
+								{
+									"key": "meter.doctrine",
+									"op": ">=",
+									"value": 41
+								}
+							],
+							"unless": [
+								{
+									"key": "pk6.chorus_halved",
+									"value": true
+								}
+							],
+							"effects": [
+								{
+									"effect": "set_flag",
+									"key": "pk6.chorus_halved",
+									"value": true
+								},
+								{
+									"effect": "set_flag",
+									"key": "sunk_ward.ysolde_mediated",
+									"value": true
+								}
+							]
+						},
+						{
+							"text": "We will cut Ulric's conduits first.",
+							"to": "bye"
+						}
+					]
+				},
+				{
+					"id": "mediated",
+					"text": "\"It is done. Ysolde bends the bone-forks toward Othemar's Altar. The Mantle's hum drops to half.\"",
+					"end": true
+				},
+				{
+					"id": "bye",
+					"text": "\"Mind your Tallow down here, and finish any errands before you step onto the High Altar.\"",
+					"end": true
+				}
+			],
+			"services": true,
+			"tags": []
+		},
+		{
+			"id": "dlg_core_ending_choice",
+			"name": "The Fate of Cinderreach",
+			"speaker": "berek_dorn",
+			"start": "n0",
+			"nodes": [
+				{
+					"id": "n0",
+					"text": "The Dreaming Core shudders wide open beneath the cracked High Altar, raw magma and grey ash swirling above Cinderreach's dark sky. The Perpetual Ash-Shroud does not part—the choice is only how the city survives tonight.",
+					"choices": [
+						{
+							"text": "[Ending A] Black-Iron Severance — Drive Berek's black-iron spikes into the Core's brainstem (Doctrine <= +40).",
+							"to": "end_a",
+							"requires": [
+								{
+									"key": "meter.doctrine",
+									"op": "<=",
+									"value": 40
+								}
+							],
+							"effects": [
+								{
+									"effect": "set_flag",
+									"key": "sunk_ward.ending_chosen",
+									"value": "A"
+								},
+								{
+									"effect": "end",
+									"kind": "ending",
+									"ending": "ending_a_severance"
+								}
+							]
+						},
+						{
+							"text": "[Ending B] The Living Conduit — Bind grafted wardens into the Core's crown with Sabina (Flesh-Broker Doctrine >= +41).",
+							"to": "end_b",
+							"requires": [
+								{
+									"key": "meter.doctrine",
+									"op": ">=",
+									"value": 41
+								}
+							],
+							"effects": [
+								{
+									"effect": "set_flag",
+									"key": "sunk_ward.ending_chosen",
+									"value": "B"
+								},
+								{
+									"effect": "end",
+									"kind": "ending",
+									"ending": "ending_b_conduit"
+								}
+							]
+						},
+						{
+							"text": "[Ending C] Stone Martyrdom — Channel a final ossification surge from inside the Core (always open).",
+							"to": "end_c",
+							"effects": [
+								{
+									"effect": "set_flag",
+									"key": "sunk_ward.ending_chosen",
+									"value": "C"
+								},
+								{
+									"effect": "end",
+									"kind": "ending",
+									"ending": "ending_c_martyrdom"
+								}
+							]
+						}
+					]
+				},
+				{
+					"id": "end_a",
+					"text": "Berek slams the quenched black-iron spike home. The rumble dies forever.",
+					"end": true
+				},
+				{
+					"id": "end_b",
+					"text": "Sabina locks the refined pins into the crown. The titan exhales and sleeps.",
+					"end": true
+				},
+				{
+					"id": "end_c",
+					"text": "Grey stone climbs your arms and holds the ceiling of the world upright.",
+					"end": true
+				}
+			],
+			"services": true,
+			"tags": []
 		}
 	]
 }

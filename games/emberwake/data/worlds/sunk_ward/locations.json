@@ -1635,6 +1635,165 @@
 			"tags": [
 				"act2"
 			]
+		},
+		{
+			"id": "chasm_ingress",
+			"name": "The Chasm Ingress",
+			"description": "Node 16: black-iron lift landing at the lip of the Mantle Fissure.",
+			"kind": "gate",
+			"region": "mantle_fissure",
+			"exits": [],
+			"encounters": [],
+			"map": "",
+			"boundary": "stone",
+			"zone_bindings": {},
+			"markers": [],
+			"map_pos": [
+				0.49,
+				0.88
+			],
+			"rest": false,
+			"tags": [
+				"act3"
+			]
+		},
+		{
+			"id": "weeping_basalt_chasm",
+			"name": "Conduit Survey Outpost",
+			"description": "Node 17 (3.1): overrun Clerisy survey scaffold where Brother Malachi shelters.",
+			"kind": "ruin",
+			"region": "mantle_fissure",
+			"exits": [],
+			"encounters": [
+				"enc_act3_01"
+			],
+			"map": "",
+			"boundary": "stone",
+			"zone_bindings": {},
+			"markers": [],
+			"map_pos": [
+				0.72,
+				0.7
+			],
+			"rest": false,
+			"tags": [
+				"act3"
+			]
+		},
+		{
+			"id": "marrow_conduits",
+			"name": "The Marrow Conduits",
+			"description": "Node 18 (3.2): twin Fourth-Kiln brass arteries bolted into the caldera wall.",
+			"kind": "ruin",
+			"region": "mantle_fissure",
+			"exits": [],
+			"encounters": [
+				"enc_act3_02"
+			],
+			"map": "",
+			"boundary": "stone",
+			"zone_bindings": {},
+			"markers": [],
+			"map_pos": [
+				0.72,
+				0.48
+			],
+			"rest": false,
+			"tags": [
+				"act3"
+			]
+		},
+		{
+			"id": "chorus_spire",
+			"name": "The Chorus Spire",
+			"description": "Node 19 (3.3, optional): resonant bone-fork geyser held by Cantor Ysolde.",
+			"kind": "ruin",
+			"region": "mantle_fissure",
+			"exits": [],
+			"encounters": [
+				"enc_act3_03"
+			],
+			"map": "",
+			"boundary": "stone",
+			"zone_bindings": {},
+			"markers": [],
+			"map_pos": [
+				0.26,
+				0.7
+			],
+			"rest": false,
+			"tags": [
+				"act3"
+			]
+		},
+		{
+			"id": "silent_ossuary",
+			"name": "The Silent Ossuary",
+			"description": "Node 20 (3.4, optional): Lazar's deepest ossuary vault holding Nemeth and the Crucible captive.",
+			"kind": "ruin",
+			"region": "mantle_fissure",
+			"exits": [],
+			"encounters": [
+				"enc_act3_04"
+			],
+			"map": "",
+			"boundary": "stone",
+			"zone_bindings": {},
+			"markers": [],
+			"map_pos": [
+				0.26,
+				0.48
+			],
+			"rest": false,
+			"tags": [
+				"act3"
+			]
+		},
+		{
+			"id": "high_altar",
+			"name": "The High Altar",
+			"description": "Node 21 (3.5, point of no return): Othemar's sacrificial basins above the waking abyss.",
+			"kind": "ruin",
+			"region": "mantle_fissure",
+			"exits": [],
+			"encounters": [
+				"enc_act3_05"
+			],
+			"map": "",
+			"boundary": "stone",
+			"zone_bindings": {},
+			"markers": [],
+			"map_pos": [
+				0.49,
+				0.28
+			],
+			"rest": false,
+			"tags": [
+				"act3"
+			]
+		},
+		{
+			"id": "dreaming_core_chamber",
+			"name": "The Dreaming Core",
+			"description": "Node 22 (3.6): the cracked caldera heart beneath the High Altar.",
+			"kind": "ruin",
+			"region": "mantle_fissure",
+			"exits": [],
+			"encounters": [
+				"enc_act3_06"
+			],
+			"map": "",
+			"boundary": "stone",
+			"zone_bindings": {},
+			"markers": [],
+			"map_pos": [
+				0.49,
+				0.1
+			],
+			"rest": false,
+			"tags": [
+				"act3"
+			]
 		}
 	]
 }

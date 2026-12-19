@@ -85,6 +85,20 @@
 							"siege": "sluice_siege_act2"
 						}
 					]
+				},
+				{
+					"id": "a_breach_act3",
+					"at": "breach",
+					"acts": [
+						3
+					],
+					"warn": "Breach! Act 3 Inquisition purifiers are storming the Sluice Undercroft!",
+					"effects": [
+						{
+							"effect": "start_siege",
+							"siege": "sluice_siege_act3"
+						}
+					]
 				}
 			],
 			"inputs": [
@@ -241,6 +255,21 @@
 					],
 					"restart_days": 14,
 					"warn": "The Red Tithing falls early: a lesser tithing, and the Inquisition's Alert rises by 10."
+				},
+				{
+					"id": "d_zero_act3",
+					"at": 0,
+					"acts": [
+						3
+					],
+					"warn": "The Great Tithing bells ring across Cinderreach. The city falls dark.",
+					"effects": [
+						{
+							"effect": "end",
+							"kind": "fail",
+							"card": "extinguished_tithing"
+						}
+					]
 				}
 			],
 			"inputs": [],

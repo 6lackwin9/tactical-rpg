@@ -4279,6 +4279,900 @@
 				"loyalty",
 				"act2"
 			]
+		},
+		{
+			"id": "enc_act3_01",
+			"name": "Conduit Survey Outpost",
+			"description": "Mission 3.1: Clear the overrun Clerisy survey scaffold and pull Brother Malachi free.",
+			"intro": "Cracked pressure-gauges hiss over the basalt stair. Calcified Husks and Ash-Crawlers swarm the scaffold.",
+			"location": "weeping_basalt_chasm",
+			"zone": "mantle_fissure",
+			"arena": "CLOSED",
+			"exits": [],
+			"rows": [
+				"############",
+				"#..........#",
+				"#..r....r..#",
+				"#..........#",
+				"#..........#",
+				"#..........#",
+				"#..r....r..#",
+				"#..........#",
+				"############"
+			],
+			"decor": [
+				{
+					"art": "lantern_pole",
+					"x": 1,
+					"y": 1
+				},
+				{
+					"art": "lantern_pole",
+					"x": 10,
+					"y": 1
+				},
+				{
+					"art": "cover/v1",
+					"x": 3,
+					"y": 1
+				},
+				{
+					"art": "cover/v1",
+					"x": 8,
+					"y": 1
+				}
+			],
+			"arena_hazards": [],
+			"max_rounds": 10,
+			"total_blocks": 6,
+			"ap_regen": 4,
+			"unit_ap": 10,
+			"start_ap": 0,
+			"rng_seed": 3601,
+			"party": [
+				"kaelen",
+				"vesper",
+				"maren",
+				"hollis"
+			],
+			"enemies": [
+				"calcified_husk",
+				"calcified_husk",
+				"ash_crawler",
+				"chorus_cantor"
+			],
+			"phases": [],
+			"script": [],
+			"pace": "auto",
+			"start_status": [],
+			"objective": "rout",
+			"objective_tiles": [],
+			"objective_rounds": 3,
+			"objective_unit": "",
+			"objective_count": 1,
+			"objective_text": "Clear the survey outpost and rescue Brother Malachi.",
+			"unkillable": [],
+			"timeout_outcome": "fled",
+			"stay_behind": {},
+			"deployment": "standard",
+			"morale": false,
+			"morale_break": 50,
+			"morale_leader": "",
+			"morale_groups": [],
+			"morale_text": "",
+			"purse": {},
+			"key_loot": [],
+			"objective_reward": {},
+			"guests": [],
+			"party_min": 0,
+			"protect": [],
+			"tags": [
+				"quiet",
+				"act3"
+			]
+		},
+		{
+			"id": "enc_act3_02",
+			"name": "The Marrow Conduits",
+			"description": "Mission 3.2: Defeat Warden-Inquisitor Ulric and sever the twin Fourth-Kiln brass conduits (+2 days).",
+			"intro": "Warden-Inquisitor Ulric steps from the pulsing brass manifold. Berek recognizes his own stolen valve stamps.",
+			"location": "marrow_conduits",
+			"zone": "mantle_fissure",
+			"arena": "CLOSED",
+			"exits": [],
+			"rows": [
+				"############",
+				"#..........#",
+				"#..r....r..#",
+				"#..........#",
+				"#..........#",
+				"#..........#",
+				"#..r....r..#",
+				"#..........#",
+				"############"
+			],
+			"decor": [
+				{
+					"art": "lantern_pole",
+					"x": 1,
+					"y": 1
+				},
+				{
+					"art": "lantern_pole",
+					"x": 10,
+					"y": 1
+				},
+				{
+					"art": "cover/v1",
+					"x": 3,
+					"y": 1
+				},
+				{
+					"art": "cover/v1",
+					"x": 8,
+					"y": 1
+				}
+			],
+			"arena_hazards": [
+				{
+					"id": "mantle_pulse",
+					"name": "Mantle Resonance Pulse",
+					"every_rounds": 2,
+					"columns": [
+						1,
+						2,
+						3,
+						4,
+						5,
+						6,
+						7,
+						8,
+						9,
+						10
+					],
+					"blocks": [
+						6
+					],
+					"effect": {
+						"damage_pct": 10,
+						"meter": {
+							"meter": "strain",
+							"delta": 10
+						},
+						"when_meter": {
+							"id": "strain",
+							"at_least": 50
+						}
+					}
+				}
+			],
+			"max_rounds": 12,
+			"total_blocks": 6,
+			"ap_regen": 4,
+			"unit_ap": 10,
+			"start_ap": 0,
+			"rng_seed": 3601,
+			"party": [
+				"kaelen",
+				"vesper",
+				"maren",
+				"hollis"
+			],
+			"enemies": [
+				"warden_inquisitor_ulric",
+				"suture_priest",
+				"inquisitorial_purifier",
+				"calcified_husk"
+			],
+			"phases": [],
+			"script": [],
+			"pace": "auto",
+			"start_status": [],
+			"objective": "rout",
+			"objective_tiles": [],
+			"objective_rounds": 3,
+			"objective_unit": "",
+			"objective_count": 1,
+			"objective_text": "Slay Ulric and sever the Marrow Conduits (+2 days to Doom Clock).",
+			"unkillable": [],
+			"timeout_outcome": "fled",
+			"stay_behind": {},
+			"deployment": "standard",
+			"morale": false,
+			"morale_break": 50,
+			"morale_leader": "",
+			"morale_groups": [],
+			"morale_text": "",
+			"purse": {},
+			"key_loot": [],
+			"objective_reward": {},
+			"guests": [],
+			"party_min": 0,
+			"protect": [],
+			"tags": [
+				"loud",
+				"act3",
+				"boss"
+			]
+		},
+		{
+			"id": "enc_act3_03",
+			"name": "The Chorus Spire",
+			"description": "Mission 3.3 (optional): Silence Cantor Ysolde and the Awakening Chorus to halve Mantle Resonance.",
+			"intro": "Bone tuning-forks hum above the sulfur geyser. Cantor Ysolde raises her choir against you.",
+			"location": "chorus_spire",
+			"zone": "mantle_fissure",
+			"arena": "CLOSED",
+			"exits": [],
+			"rows": [
+				"############",
+				"#..........#",
+				"#..r....r..#",
+				"#..........#",
+				"#..........#",
+				"#..........#",
+				"#..r....r..#",
+				"#..........#",
+				"############"
+			],
+			"decor": [
+				{
+					"art": "lantern_pole",
+					"x": 1,
+					"y": 1
+				},
+				{
+					"art": "lantern_pole",
+					"x": 10,
+					"y": 1
+				},
+				{
+					"art": "cover/v1",
+					"x": 3,
+					"y": 1
+				},
+				{
+					"art": "cover/v1",
+					"x": 8,
+					"y": 1
+				}
+			],
+			"arena_hazards": [
+				{
+					"id": "mantle_pulse",
+					"name": "Mantle Resonance Pulse",
+					"every_rounds": 2,
+					"columns": [
+						1,
+						2,
+						3,
+						4,
+						5,
+						6,
+						7,
+						8,
+						9,
+						10
+					],
+					"blocks": [
+						6
+					],
+					"effect": {
+						"damage_pct": 10,
+						"meter": {
+							"meter": "strain",
+							"delta": 10
+						},
+						"when_meter": {
+							"id": "strain",
+							"at_least": 50
+						}
+					}
+				}
+			],
+			"max_rounds": 12,
+			"total_blocks": 6,
+			"ap_regen": 4,
+			"unit_ap": 10,
+			"start_ap": 0,
+			"rng_seed": 3601,
+			"party": [
+				"kaelen",
+				"vesper",
+				"maren",
+				"hollis"
+			],
+			"enemies": [
+				"cantor_ysolde",
+				"chorus_cantor",
+				"chorus_cantor",
+				"calcified_husk"
+			],
+			"phases": [],
+			"script": [],
+			"pace": "auto",
+			"start_status": [],
+			"objective": "rout",
+			"objective_tiles": [],
+			"objective_rounds": 3,
+			"objective_unit": "",
+			"objective_count": 1,
+			"objective_text": "Defeat Cantor Ysolde to halve Act 3 Mantle Resonance.",
+			"unkillable": [],
+			"timeout_outcome": "fled",
+			"stay_behind": {},
+			"deployment": "standard",
+			"morale": false,
+			"morale_break": 50,
+			"morale_leader": "",
+			"morale_groups": [],
+			"morale_text": "",
+			"purse": {},
+			"key_loot": [],
+			"objective_reward": {},
+			"guests": [],
+			"party_min": 0,
+			"protect": [],
+			"tags": [
+				"quiet",
+				"act3",
+				"boss"
+			]
+		},
+		{
+			"id": "enc_act3_04",
+			"name": "The Silent Ossuary",
+			"description": "Mission 3.4 (optional): Confront Prelate Nemeth and the Crucible captive remade as a gilded Saint-Weapon.",
+			"intro": "Nemeth stands beside the gilded Saint-Weapon forged from your Crucible captive. Its cranial pins shiver at your voices.",
+			"location": "silent_ossuary",
+			"zone": "mantle_fissure",
+			"arena": "CLOSED",
+			"exits": [],
+			"rows": [
+				"############",
+				"#..........#",
+				"#..r....r..#",
+				"#..........#",
+				"#..........#",
+				"#..........#",
+				"#..r....r..#",
+				"#..........#",
+				"############"
+			],
+			"decor": [
+				{
+					"art": "lantern_pole",
+					"x": 1,
+					"y": 1
+				},
+				{
+					"art": "lantern_pole",
+					"x": 10,
+					"y": 1
+				},
+				{
+					"art": "cover/v1",
+					"x": 3,
+					"y": 1
+				},
+				{
+					"art": "cover/v1",
+					"x": 8,
+					"y": 1
+				}
+			],
+			"arena_hazards": [],
+			"max_rounds": 12,
+			"total_blocks": 6,
+			"ap_regen": 4,
+			"unit_ap": 10,
+			"start_ap": 0,
+			"rng_seed": 3601,
+			"party": [
+				"kaelen",
+				"vesper",
+				"maren",
+				"hollis"
+			],
+			"enemies": [
+				"inquisitor_prelate_nemeth",
+				"$captive_unit",
+				"inquisitorial_purifier",
+				"suture_priest"
+			],
+			"captive_fallback": "calcified_husk",
+			"phases": [
+				{
+					"id": "ossuary_break",
+					"name": "The Yoke Shatters",
+					"trigger": {
+						"kind": "hp_below",
+						"unit": "inquisitor_prelate_nemeth",
+						"pct": 50,
+						"or_round": 4
+					},
+					"effects": [
+						{
+							"type": "line",
+							"text": "The cranial pins snap! Your fallen comrade turns on Nemeth and everyone in the Ossuary!"
+						},
+						{
+							"type": "side",
+							"units": [
+								"$captive_unit"
+							],
+							"to": "hostile_all"
+						},
+						{
+							"type": "swap",
+							"unit": "$captive_unit",
+							"to": "saint_aberration",
+							"hp": "full"
+						},
+						{
+							"type": "shake",
+							"preset": "tremor"
+						}
+					],
+					"pause_autoplay": false
+				}
+			],
+			"script": [],
+			"pace": "auto",
+			"start_status": [],
+			"objective": "rout",
+			"objective_tiles": [],
+			"objective_rounds": 3,
+			"objective_unit": "",
+			"objective_count": 1,
+			"objective_text": "Survive the Ossuary break and release the fallen Founder.",
+			"unkillable": [],
+			"timeout_outcome": "fled",
+			"stay_behind": {},
+			"deployment": "standard",
+			"morale": false,
+			"morale_break": 50,
+			"morale_leader": "",
+			"morale_groups": [],
+			"morale_text": "",
+			"purse": {},
+			"key_loot": [],
+			"objective_reward": {},
+			"guests": [],
+			"party_min": 0,
+			"protect": [],
+			"tags": [
+				"loud",
+				"act3",
+				"boss"
+			]
+		},
+		{
+			"id": "enc_act3_05",
+			"name": "The High Altar",
+			"description": "Mission 3.5 (Point of No Return): Slay Arch-Prelate Othemar above the sacrificial basins.",
+			"intro": "Arch-Prelate Othemar rises from his gilded reliquary throne as the caldera trembles beneath the stone.",
+			"location": "high_altar",
+			"zone": "mantle_fissure",
+			"arena": "CLOSED",
+			"exits": [],
+			"rows": [
+				"############",
+				"#..........#",
+				"#..r....r..#",
+				"#..........#",
+				"#..........#",
+				"#..........#",
+				"#..r....r..#",
+				"#..........#",
+				"############"
+			],
+			"decor": [
+				{
+					"art": "lantern_pole",
+					"x": 1,
+					"y": 1
+				},
+				{
+					"art": "lantern_pole",
+					"x": 10,
+					"y": 1
+				},
+				{
+					"art": "cover/v1",
+					"x": 3,
+					"y": 1
+				},
+				{
+					"art": "cover/v1",
+					"x": 8,
+					"y": 1
+				}
+			],
+			"arena_hazards": [
+				{
+					"id": "mantle_pulse",
+					"name": "Mantle Resonance Pulse",
+					"every_rounds": 2,
+					"columns": [
+						1,
+						2,
+						3,
+						4,
+						5,
+						6,
+						7,
+						8,
+						9,
+						10
+					],
+					"blocks": [
+						6
+					],
+					"effect": {
+						"damage_pct": 10,
+						"meter": {
+							"meter": "strain",
+							"delta": 10
+						},
+						"when_meter": {
+							"id": "strain",
+							"at_least": 50
+						}
+					}
+				}
+			],
+			"max_rounds": 12,
+			"total_blocks": 6,
+			"ap_regen": 4,
+			"unit_ap": 10,
+			"start_ap": 0,
+			"rng_seed": 3601,
+			"party": [
+				"kaelen",
+				"vesper",
+				"maren",
+				"hollis"
+			],
+			"enemies": [
+				"arch_prelate_othemar",
+				"inquisitorial_purifier",
+				"inquisitorial_purifier",
+				"bailiff_enforcer"
+			],
+			"phases": [],
+			"script": [],
+			"pace": "auto",
+			"start_status": [],
+			"objective": "rout",
+			"objective_tiles": [],
+			"objective_rounds": 3,
+			"objective_unit": "",
+			"objective_count": 1,
+			"objective_text": "Slay Arch-Prelate Othemar to halt the Great Tithing.",
+			"unkillable": [],
+			"timeout_outcome": "fled",
+			"stay_behind": {},
+			"deployment": "standard",
+			"morale": false,
+			"morale_break": 50,
+			"morale_leader": "",
+			"morale_groups": [],
+			"morale_text": "",
+			"purse": {},
+			"key_loot": [],
+			"objective_reward": {},
+			"guests": [],
+			"party_min": 0,
+			"protect": [],
+			"tags": [
+				"loud",
+				"act3",
+				"boss"
+			]
+		},
+		{
+			"id": "enc_act3_06",
+			"name": "The Dreaming Core",
+			"description": "Mission 3.6: Descend beneath the cracked Altar and confront the waking 2x2 Dreaming Core.",
+			"intro": "Black stone splits like ribs around a glowing geological heart. Stop the awakening before Cinderreach falls!",
+			"location": "dreaming_core_chamber",
+			"zone": "mantle_fissure",
+			"arena": "CLOSED",
+			"exits": [],
+			"rows": [
+				"############",
+				"#..........#",
+				"#..r....r..#",
+				"#..........#",
+				"#..........#",
+				"#..........#",
+				"#..r....r..#",
+				"#..........#",
+				"############"
+			],
+			"decor": [
+				{
+					"art": "lantern_pole",
+					"x": 1,
+					"y": 1
+				},
+				{
+					"art": "lantern_pole",
+					"x": 10,
+					"y": 1
+				},
+				{
+					"art": "cover/v1",
+					"x": 3,
+					"y": 1
+				},
+				{
+					"art": "cover/v1",
+					"x": 8,
+					"y": 1
+				}
+			],
+			"arena_hazards": [
+				{
+					"id": "mantle_pulse",
+					"name": "Mantle Resonance Pulse",
+					"every_rounds": 2,
+					"columns": [
+						1,
+						2,
+						3,
+						4,
+						5,
+						6,
+						7,
+						8,
+						9,
+						10
+					],
+					"blocks": [
+						6
+					],
+					"effect": {
+						"damage_pct": 10,
+						"meter": {
+							"meter": "strain",
+							"delta": 10
+						},
+						"when_meter": {
+							"id": "strain",
+							"at_least": 50
+						}
+					}
+				}
+			],
+			"max_rounds": 12,
+			"total_blocks": 6,
+			"ap_regen": 4,
+			"unit_ap": 10,
+			"start_ap": 0,
+			"rng_seed": 3601,
+			"party": [
+				"kaelen",
+				"vesper",
+				"maren",
+				"hollis"
+			],
+			"enemies": [
+				"dreaming_core",
+				"chorus_cantor",
+				"calcified_husk"
+			],
+			"phases": [],
+			"script": [],
+			"pace": "auto",
+			"start_status": [],
+			"objective": "rout",
+			"objective_tiles": [],
+			"objective_rounds": 3,
+			"objective_unit": "",
+			"objective_count": 1,
+			"objective_text": "Subdue the Dreaming Core to choose Cinderreach's fate.",
+			"unkillable": [],
+			"timeout_outcome": "fled",
+			"stay_behind": {},
+			"deployment": "standard",
+			"morale": false,
+			"morale_break": 50,
+			"morale_leader": "",
+			"morale_groups": [],
+			"morale_text": "",
+			"purse": {},
+			"key_loot": [],
+			"objective_reward": {},
+			"guests": [],
+			"party_min": 0,
+			"protect": [],
+			"tags": [
+				"act3",
+				"boss"
+			]
+		},
+		{
+			"id": "enc_siege_a3_grate",
+			"name": "Act 3 Siege: Purifier Breach",
+			"description": "Act 3 Alert Breach: Chorus Cantors and Purifiers storm the outer grate.",
+			"intro": "Resonant chimes rattle the iron grate. Hold the perimeter!",
+			"location": "sluice_undercroft",
+			"zone": "undercroft",
+			"arena": "CLOSED",
+			"exits": [],
+			"rows": [
+				"############",
+				"#..........#",
+				"#..r....r..#",
+				"#..........#",
+				"#..........#",
+				"#..........#",
+				"#..r....r..#",
+				"#..........#",
+				"############"
+			],
+			"decor": [
+				{
+					"art": "lantern_pole",
+					"x": 1,
+					"y": 1
+				},
+				{
+					"art": "lantern_pole",
+					"x": 10,
+					"y": 1
+				},
+				{
+					"art": "cover/v1",
+					"x": 3,
+					"y": 1
+				},
+				{
+					"art": "cover/v1",
+					"x": 8,
+					"y": 1
+				}
+			],
+			"arena_hazards": [],
+			"max_rounds": 8,
+			"total_blocks": 6,
+			"ap_regen": 4,
+			"unit_ap": 10,
+			"start_ap": 0,
+			"rng_seed": 3601,
+			"party": [
+				"kaelen",
+				"vesper",
+				"maren",
+				"hollis"
+			],
+			"enemies": [
+				"inquisitorial_purifier",
+				"chorus_cantor",
+				"calcified_husk"
+			],
+			"phases": [],
+			"script": [],
+			"pace": "auto",
+			"start_status": [],
+			"objective": "rout",
+			"objective_tiles": [],
+			"objective_rounds": 3,
+			"objective_unit": "",
+			"objective_count": 1,
+			"objective_text": "Hold the Drain Grate.",
+			"unkillable": [],
+			"timeout_outcome": "fled",
+			"stay_behind": {},
+			"deployment": "standard",
+			"morale": false,
+			"morale_break": 50,
+			"morale_leader": "",
+			"morale_groups": [],
+			"morale_text": "",
+			"purse": {},
+			"key_loot": [],
+			"objective_reward": {},
+			"guests": [],
+			"party_min": 0,
+			"protect": [],
+			"tags": [
+				"siege",
+				"act3"
+			]
+		},
+		{
+			"id": "enc_siege_a3_hearth",
+			"name": "Act 3 Siege: Heart of the Sluice",
+			"description": "Act 3 Alert Breach: Heavy Saint-Wardens push straight for Berek's Hearth.",
+			"intro": "Black-stone boots hammer down the hall toward the Hearth!",
+			"location": "sluice_undercroft",
+			"zone": "undercroft",
+			"arena": "CLOSED",
+			"exits": [],
+			"rows": [
+				"############",
+				"#..........#",
+				"#..r....r..#",
+				"#..........#",
+				"#..........#",
+				"#..........#",
+				"#..r....r..#",
+				"#..........#",
+				"############"
+			],
+			"decor": [
+				{
+					"art": "lantern_pole",
+					"x": 1,
+					"y": 1
+				},
+				{
+					"art": "lantern_pole",
+					"x": 10,
+					"y": 1
+				},
+				{
+					"art": "cover/v1",
+					"x": 3,
+					"y": 1
+				},
+				{
+					"art": "cover/v1",
+					"x": 8,
+					"y": 1
+				}
+			],
+			"arena_hazards": [],
+			"max_rounds": 10,
+			"total_blocks": 6,
+			"ap_regen": 4,
+			"unit_ap": 10,
+			"start_ap": 0,
+			"rng_seed": 3601,
+			"party": [
+				"kaelen",
+				"vesper",
+				"maren",
+				"hollis"
+			],
+			"enemies": [
+				"first_apostle_saint_warden",
+				"suture_priest",
+				"inquisitorial_purifier"
+			],
+			"phases": [],
+			"script": [],
+			"pace": "auto",
+			"start_status": [],
+			"objective": "rout",
+			"objective_tiles": [],
+			"objective_rounds": 3,
+			"objective_unit": "",
+			"objective_count": 1,
+			"objective_text": "Break the Act 3 breach column.",
+			"unkillable": [],
+			"timeout_outcome": "fled",
+			"stay_behind": {},
+			"deployment": "standard",
+			"morale": false,
+			"morale_break": 50,
+			"morale_leader": "",
+			"morale_groups": [],
+			"morale_text": "",
+			"purse": {},
+			"key_loot": [],
+			"objective_reward": {},
+			"guests": [],
+			"party_min": 0,
+			"protect": [],
+			"tags": [
+				"siege",
+				"act3",
+				"boss"
+			]
 		}
 	]
 }

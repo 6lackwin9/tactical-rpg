@@ -1,0 +1,3320 @@
+{
+ "steps": [
+  {
+   "op": "upsert",
+   "kind": "zones",
+   "entry": {
+    "id": "mantle_fissure",
+    "name": "The Mantle Fissure",
+    "description": "Sub-basalt volcanic caldera beneath Cinderreach: bone-ivory rib arches, brass conduits, and abyssal resonance.",
+    "rows": [],
+    "backdrop": "",
+    "ground": "stone"
+   }
+  },
+  {
+   "op": "upsert",
+   "kind": "items",
+   "entry": {
+    "id": "nemeths_warded_cassock",
+    "name": "Nemeth's Warded Cassock",
+    "family": "heavy",
+    "rarity": "RARE",
+    "weight": 6.0,
+    "value": 0,
+    "description": "Lead-lined inquisitorial vestments stripped from Prelate Nemeth (+2 CONS, +20% bleed & poison resist).",
+    "damage_type": "",
+    "icon_id": "",
+    "starter_stash": false,
+    "special": true,
+    "special_note": "Relic: never sold.",
+    "slot": "BODY",
+    "modifiers": [
+     {
+      "kind": "stat_bonus",
+      "stat": "CONS",
+      "value": 2
+     },
+     {
+      "kind": "effect",
+      "effect": {
+       "type": "resist",
+       "status": "bleed",
+       "value": 20
+      }
+     },
+     {
+      "kind": "effect",
+      "effect": {
+       "type": "resist",
+       "status": "poison",
+       "value": 20
+      }
+     }
+    ],
+    "tiers": []
+   }
+  },
+  {
+   "op": "upsert",
+   "kind": "items",
+   "entry": {
+    "id": "transcendent_relic",
+    "name": "Founder's Transcendent Relic",
+    "family": "accessory",
+    "rarity": "RARE",
+    "weight": 0.2,
+    "value": 0,
+    "description": "Sanctified keepsake recovered in the Silent Ossuary (+3 STR, +3 CONS).",
+    "damage_type": "",
+    "icon_id": "",
+    "starter_stash": false,
+    "special": true,
+    "special_note": "Relic: never sold.",
+    "slot": "ACCESSORY_1",
+    "modifiers": [
+     {
+      "kind": "stat_bonus",
+      "stat": "STR",
+      "value": 3
+     },
+     {
+      "kind": "stat_bonus",
+      "stat": "CONS",
+      "value": 3
+     }
+    ],
+    "tiers": []
+   }
+  },
+  {
+   "op": "upsert",
+   "kind": "units",
+   "entry": {
+    "id": "chorus_cantor",
+    "name": "Awakening Chorus Cantor",
+    "short_name": "Cantor",
+    "side": "enemy",
+    "description": "Gilded bone-fork chanter amplifying the Slumbering Root's pulse.",
+    "class_id": "mage",
+    "level": 10,
+    "tier": "elite",
+    "spend": {},
+    "stat_mode": "derived",
+    "ap": 0,
+    "power": 0,
+    "armor": 28,
+    "poise": 60,
+    "art": "mage/inquisitorial_purifier",
+    "palette": "",
+    "portrait_tier": "",
+    "skill_cap": 0,
+    "extra_skills": [
+     "strain_bite",
+     "caustic_vomit",
+     "prelates_censure"
+    ],
+    "loadout": [],
+    "deck": {
+     "active": [
+      "strain_bite",
+      "caustic_vomit",
+      "prelates_censure"
+     ],
+     "order": {
+      "assault": [
+       "strain_bite",
+       "caustic_vomit",
+       "prelates_censure"
+      ]
+     },
+     "passive": [
+      "aberrant_strain"
+     ]
+    },
+    "default_intent": "",
+    "ai_role": "SNIPER",
+    "target_pref": "WEAKEST",
+    "flee_ratio": 0.0,
+    "defend_below": 0.3,
+    "prefer_level": 0,
+    "status_resist": {},
+    "reckless": false,
+    "heal_below": 0.65,
+    "tactics": [],
+    "main_hand": "brass_vitriol_sprayer",
+    "off_hand": "none",
+    "head": "",
+    "body": "arm_mage_robe",
+    "accessory_1": "",
+    "accessory_2": "",
+    "pouch": [
+     "none"
+    ],
+    "loot": [
+     {
+      "item": "slot_eye_tissue",
+      "chance": 30
+     },
+     {
+      "item": "rock_salt",
+      "chance": 25
+     }
+    ]
+   }
+  },
+  {
+   "op": "upsert",
+   "kind": "units",
+   "entry": {
+    "id": "warden_inquisitor_ulric",
+    "name": "Warden-Inquisitor Ulric",
+    "short_name": "Ulric",
+    "side": "enemy",
+    "description": "Stage IV black-stone Living Saint bolted directly into Fourth-Kiln marrow conduit hoses.",
+    "class_id": "warrior",
+    "level": 11,
+    "tier": "boss",
+    "spend": {},
+    "stat_mode": "derived",
+    "ap": 0,
+    "power": 0,
+    "armor": 62,
+    "poise": 125,
+    "art": "warrior/overseer_grendel",
+    "palette": "",
+    "portrait_tier": "",
+    "skill_cap": 0,
+    "extra_skills": [
+     "strain_bite",
+     "sanctified_decapitation",
+     "inquisitorial_parry"
+    ],
+    "loadout": [],
+    "deck": {
+     "active": [
+      "strain_bite",
+      "sanctified_decapitation",
+      "inquisitorial_parry"
+     ],
+     "order": {
+      "assault": [
+       "strain_bite",
+       "sanctified_decapitation"
+      ],
+      "guard": [
+       "inquisitorial_parry",
+       "active_guard"
+      ]
+     },
+     "passive": [
+      "aberrant_strain"
+     ]
+    },
+    "default_intent": "",
+    "ai_role": "AGGRESSOR",
+    "target_pref": "NEAREST",
+    "flee_ratio": 0.0,
+    "defend_below": 0.3,
+    "prefer_level": 0,
+    "status_resist": {},
+    "reckless": false,
+    "heal_below": 0.65,
+    "tactics": [],
+    "main_hand": "grendels_slag_hammer",
+    "off_hand": "none",
+    "head": "",
+    "body": "watch_cuirass",
+    "accessory_1": "",
+    "accessory_2": "",
+    "pouch": [
+     "none"
+    ],
+    "loot": [
+     {
+      "item": "titan_marrow_core",
+      "chance": 40
+     },
+     {
+      "item": "black_iron_ingot",
+      "chance": 50
+     }
+    ]
+   }
+  },
+  {
+   "op": "upsert",
+   "kind": "units",
+   "entry": {
+    "id": "cantor_ysolde",
+    "name": "Cantor Ysolde",
+    "short_name": "Ysolde",
+    "side": "enemy",
+    "description": "Former Lullaby House choir-mistress leading the Awakening Chorus over the resonant geyser.",
+    "class_id": "priest",
+    "level": 11,
+    "tier": "boss",
+    "spend": {},
+    "stat_mode": "derived",
+    "ap": 0,
+    "power": 0,
+    "armor": 40,
+    "poise": 100,
+    "art": "mage/inquisitorial_purifier",
+    "palette": "",
+    "portrait_tier": "",
+    "skill_cap": 0,
+    "extra_skills": [
+     "strain_bite",
+     "prelates_censure",
+     "mend"
+    ],
+    "loadout": [],
+    "deck": {
+     "active": [
+      "strain_bite",
+      "prelates_censure",
+      "mend"
+     ],
+     "order": {
+      "assault": [
+       "strain_bite",
+       "prelates_censure"
+      ],
+      "support": [
+       "mend"
+      ]
+     },
+     "passive": [
+      "aberrant_strain"
+     ]
+    },
+    "default_intent": "",
+    "ai_role": "SUPPORT",
+    "target_pref": "WEAKEST",
+    "flee_ratio": 0.0,
+    "defend_below": 0.3,
+    "prefer_level": 0,
+    "status_resist": {},
+    "reckless": false,
+    "heal_below": 0.65,
+    "tactics": [],
+    "main_hand": "bronze_censer",
+    "off_hand": "none",
+    "head": "",
+    "body": "watch_cuirass",
+    "accessory_1": "",
+    "accessory_2": "",
+    "pouch": [
+     "none"
+    ],
+    "loot": [
+     {
+      "item": "titan_marrow_core",
+      "chance": 40
+     }
+    ]
+   }
+  },
+  {
+   "op": "upsert",
+   "kind": "units",
+   "entry": {
+    "id": "saint_aberration",
+    "name": "Unbound Saint-Aberration",
+    "short_name": "Saint-Aberration",
+    "side": "enemy",
+    "description": "The Crucible captive after shattering Lazar's cranial yoke\u2014a 2x2 black-stone monstrosity.",
+    "class_id": "brawler",
+    "level": 12,
+    "tier": "boss",
+    "spend": {},
+    "stat_mode": "derived",
+    "ap": 0,
+    "power": 0,
+    "armor": 55,
+    "poise": 130,
+    "art": "brawler/calcified_amalgam",
+    "palette": "",
+    "portrait_tier": "",
+    "skill_cap": 0,
+    "extra_skills": [
+     "strain_bite",
+     "sanctified_decapitation"
+    ],
+    "loadout": [],
+    "deck": {
+     "active": [
+      "strain_bite",
+      "slag_charge",
+      "sanctified_decapitation"
+     ],
+     "order": {
+      "assault": [
+       "strain_bite",
+       "sanctified_decapitation"
+      ],
+      "maneuver": [
+       "slag_charge"
+      ]
+     },
+     "passive": [
+      "aberrant_strain"
+     ]
+    },
+    "default_intent": "",
+    "ai_role": "AGGRESSOR",
+    "target_pref": "NEAREST",
+    "flee_ratio": 0.0,
+    "defend_below": 0.3,
+    "prefer_level": 0,
+    "status_resist": {},
+    "reckless": false,
+    "heal_below": 0.65,
+    "tactics": [],
+    "main_hand": "grendels_slag_hammer",
+    "off_hand": "none",
+    "head": "",
+    "body": "watch_cuirass",
+    "accessory_1": "",
+    "accessory_2": "",
+    "pouch": [
+     "none"
+    ],
+    "loot": [
+     {
+      "item": "titan_marrow_core",
+      "chance": 100
+     }
+    ],
+    "footprint": 2
+   }
+  },
+  {
+   "op": "upsert",
+   "kind": "units",
+   "entry": {
+    "id": "arch_prelate_othemar",
+    "name": "Arch-Prelate Othemar",
+    "short_name": "Othemar",
+    "side": "enemy",
+    "description": "Sixty-four-year-old half-petrified corpse-king wired into the High Altar's gilded throne.",
+    "class_id": "priest",
+    "level": 12,
+    "tier": "boss",
+    "spend": {},
+    "stat_mode": "derived",
+    "ap": 0,
+    "power": 0,
+    "armor": 54,
+    "poise": 130,
+    "art": "warrior/inquisitor_prelate_nemeth",
+    "palette": "nemeth",
+    "portrait_tier": "",
+    "skill_cap": 0,
+    "extra_skills": [
+     "strain_bite",
+     "prelates_censure",
+     "sanctified_decapitation"
+    ],
+    "loadout": [],
+    "deck": {
+     "active": [
+      "strain_bite",
+      "prelates_censure",
+      "sanctified_decapitation"
+     ],
+     "order": {
+      "assault": [
+       "strain_bite",
+       "prelates_censure",
+       "sanctified_decapitation"
+      ]
+     },
+     "passive": [
+      "aberrant_strain"
+     ]
+    },
+    "default_intent": "",
+    "ai_role": "SUPPORT",
+    "target_pref": "WEAKEST",
+    "flee_ratio": 0.0,
+    "defend_below": 0.3,
+    "prefer_level": 0,
+    "status_resist": {},
+    "reckless": false,
+    "heal_below": 0.65,
+    "tactics": [],
+    "main_hand": "bronze_censer",
+    "off_hand": "none",
+    "head": "",
+    "body": "watch_cuirass",
+    "accessory_1": "",
+    "accessory_2": "",
+    "pouch": [
+     "none"
+    ],
+    "loot": [
+     {
+      "item": "titan_marrow_core",
+      "chance": 100
+     }
+    ]
+   }
+  },
+  {
+   "op": "upsert",
+   "kind": "units",
+   "entry": {
+    "id": "dreaming_core",
+    "name": "The Dreaming Core",
+    "short_name": "Dreaming Core",
+    "side": "enemy",
+    "description": "The waking geological heart of the Slumbering Root beneath Cinderreach (2x2 leviathan).",
+    "class_id": "brawler",
+    "level": 13,
+    "tier": "boss",
+    "spend": {},
+    "stat_mode": "derived",
+    "ap": 0,
+    "power": 0,
+    "armor": 64,
+    "poise": 150,
+    "art": "brawler/calcified_amalgam",
+    "palette": "",
+    "portrait_tier": "",
+    "skill_cap": 0,
+    "extra_skills": [
+     "strain_bite",
+     "caustic_vomit"
+    ],
+    "loadout": [],
+    "deck": {
+     "active": [
+      "strain_bite",
+      "slag_charge",
+      "caustic_vomit"
+     ],
+     "order": {
+      "assault": [
+       "strain_bite",
+       "caustic_vomit"
+      ],
+      "maneuver": [
+       "slag_charge"
+      ]
+     },
+     "passive": [
+      "aberrant_strain"
+     ]
+    },
+    "default_intent": "",
+    "ai_role": "AGGRESSOR",
+    "target_pref": "NEAREST",
+    "flee_ratio": 0.0,
+    "defend_below": 0.3,
+    "prefer_level": 0,
+    "status_resist": {},
+    "reckless": false,
+    "heal_below": 0.65,
+    "tactics": [],
+    "main_hand": "grendels_slag_hammer",
+    "off_hand": "none",
+    "head": "",
+    "body": "watch_cuirass",
+    "accessory_1": "",
+    "accessory_2": "",
+    "pouch": [
+     "none"
+    ],
+    "loot": [],
+    "footprint": 2
+   }
+  },
+  {
+   "op": "upsert",
+   "kind": "regions",
+   "entry": {
+    "id": "mantle_fissure",
+    "name": "The Mantle Fissure",
+    "description": "The volcanic caldera beneath Cinderreach where the Slumbering Root dreams beneath twin Fourth-Kiln conduits.",
+    "climate": "sulfur steam, basalt tremors and deep resonance",
+    "parent": "",
+    "faction": "iron_inquisition",
+    "map_reveal": true,
+    "start_meter": [
+     {
+      "meter": "strain",
+      "value": 15,
+      "requires_track": {
+       "id": "calcification",
+       "at_least": 1
+      },
+      "unless_flag": "pk6.chorus_halved"
+     },
+     {
+      "meter": "strain",
+      "value": 8,
+      "requires_track": {
+       "id": "calcification",
+       "at_least": 1
+      },
+      "requires_flags": [
+       {
+        "key": "pk6.chorus_halved",
+        "value": true
+       }
+      ]
+     }
+    ],
+    "tags": [
+     "act3"
+    ]
+   },
+   "world": "sunk_ward"
+  },
+  {
+   "op": "upsert",
+   "kind": "locations",
+   "entry": {
+    "id": "chasm_ingress",
+    "name": "The Chasm Ingress",
+    "description": "Node 16: black-iron lift landing at the lip of the Mantle Fissure.",
+    "kind": "gate",
+    "region": "mantle_fissure",
+    "exits": [],
+    "encounters": [],
+    "map": "",
+    "boundary": "stone",
+    "zone_bindings": {},
+    "markers": [],
+    "map_pos": [
+     0.49,
+     0.88
+    ],
+    "rest": false,
+    "tags": [
+     "act3"
+    ]
+   },
+   "world": "sunk_ward"
+  },
+  {
+   "op": "upsert",
+   "kind": "locations",
+   "entry": {
+    "id": "weeping_basalt_chasm",
+    "name": "Conduit Survey Outpost",
+    "description": "Node 17 (3.1): overrun Clerisy survey scaffold where Brother Malachi shelters.",
+    "kind": "ruin",
+    "region": "mantle_fissure",
+    "exits": [],
+    "encounters": [],
+    "map": "",
+    "boundary": "stone",
+    "zone_bindings": {},
+    "markers": [],
+    "map_pos": [
+     0.72,
+     0.7
+    ],
+    "rest": false,
+    "tags": [
+     "act3"
+    ]
+   },
+   "world": "sunk_ward"
+  },
+  {
+   "op": "upsert",
+   "kind": "locations",
+   "entry": {
+    "id": "marrow_conduits",
+    "name": "The Marrow Conduits",
+    "description": "Node 18 (3.2): twin Fourth-Kiln brass arteries bolted into the caldera wall.",
+    "kind": "ruin",
+    "region": "mantle_fissure",
+    "exits": [],
+    "encounters": [],
+    "map": "",
+    "boundary": "stone",
+    "zone_bindings": {},
+    "markers": [],
+    "map_pos": [
+     0.72,
+     0.48
+    ],
+    "rest": false,
+    "tags": [
+     "act3"
+    ]
+   },
+   "world": "sunk_ward"
+  },
+  {
+   "op": "upsert",
+   "kind": "locations",
+   "entry": {
+    "id": "chorus_spire",
+    "name": "The Chorus Spire",
+    "description": "Node 19 (3.3, optional): resonant bone-fork geyser held by Cantor Ysolde.",
+    "kind": "ruin",
+    "region": "mantle_fissure",
+    "exits": [],
+    "encounters": [],
+    "map": "",
+    "boundary": "stone",
+    "zone_bindings": {},
+    "markers": [],
+    "map_pos": [
+     0.26,
+     0.7
+    ],
+    "rest": false,
+    "tags": [
+     "act3"
+    ]
+   },
+   "world": "sunk_ward"
+  },
+  {
+   "op": "upsert",
+   "kind": "locations",
+   "entry": {
+    "id": "silent_ossuary",
+    "name": "The Silent Ossuary",
+    "description": "Node 20 (3.4, optional): Lazar's deepest ossuary vault holding Nemeth and the Crucible captive.",
+    "kind": "ruin",
+    "region": "mantle_fissure",
+    "exits": [],
+    "encounters": [],
+    "map": "",
+    "boundary": "stone",
+    "zone_bindings": {},
+    "markers": [],
+    "map_pos": [
+     0.26,
+     0.48
+    ],
+    "rest": false,
+    "tags": [
+     "act3"
+    ]
+   },
+   "world": "sunk_ward"
+  },
+  {
+   "op": "upsert",
+   "kind": "locations",
+   "entry": {
+    "id": "high_altar",
+    "name": "The High Altar",
+    "description": "Node 21 (3.5, point of no return): Othemar's sacrificial basins above the waking abyss.",
+    "kind": "ruin",
+    "region": "mantle_fissure",
+    "exits": [],
+    "encounters": [],
+    "map": "",
+    "boundary": "stone",
+    "zone_bindings": {},
+    "markers": [],
+    "map_pos": [
+     0.49,
+     0.28
+    ],
+    "rest": false,
+    "tags": [
+     "act3"
+    ]
+   },
+   "world": "sunk_ward"
+  },
+  {
+   "op": "upsert",
+   "kind": "locations",
+   "entry": {
+    "id": "dreaming_core_chamber",
+    "name": "The Dreaming Core",
+    "description": "Node 22 (3.6): the cracked caldera heart beneath the High Altar.",
+    "kind": "ruin",
+    "region": "mantle_fissure",
+    "exits": [],
+    "encounters": [],
+    "map": "",
+    "boundary": "stone",
+    "zone_bindings": {},
+    "markers": [],
+    "map_pos": [
+     0.49,
+     0.1
+    ],
+    "rest": false,
+    "tags": [
+     "act3"
+    ]
+   },
+   "world": "sunk_ward"
+  },
+  {
+   "op": "upsert",
+   "kind": "routes",
+   "entry": {
+    "id": "spire_gate_to_chasm",
+    "name": "The Mantle Chasm lift",
+    "from": "grand_spire_gate",
+    "to": "chasm_ingress",
+    "two_way": true,
+    "time": 1,
+    "zone": "",
+    "encounter_pct": 0,
+    "repeat_pct": -1,
+    "encounters": [],
+    "elites": [],
+    "elite_pct": 5,
+    "scripted": [],
+    "requires_flags": [
+     {
+      "key": "campaign.act",
+      "op": ">=",
+      "value": 3
+     }
+    ],
+    "unless_flags": [],
+    "tags": [
+     "act3"
+    ]
+   },
+   "world": "sunk_ward"
+  },
+  {
+   "op": "upsert",
+   "kind": "routes",
+   "entry": {
+    "id": "siphon_return_a3",
+    "name": "Siphon lift to the Sluice",
+    "from": "chasm_ingress",
+    "to": "sluice_undercroft",
+    "two_way": true,
+    "time": 1,
+    "zone": "",
+    "encounter_pct": 0,
+    "repeat_pct": -1,
+    "encounters": [],
+    "elites": [],
+    "elite_pct": 5,
+    "scripted": [],
+    "requires_flags": [
+     {
+      "key": "campaign.act",
+      "op": ">=",
+      "value": 3
+     }
+    ],
+    "unless_flags": [],
+    "tags": [
+     "act3"
+    ]
+   },
+   "world": "sunk_ward"
+  },
+  {
+   "op": "upsert",
+   "kind": "routes",
+   "entry": {
+    "id": "ingress_to_outpost",
+    "name": "Basalt Stair",
+    "from": "chasm_ingress",
+    "to": "weeping_basalt_chasm",
+    "two_way": true,
+    "time": 1,
+    "zone": "",
+    "encounter_pct": 0,
+    "repeat_pct": -1,
+    "encounters": [],
+    "elites": [],
+    "elite_pct": 5,
+    "scripted": [],
+    "requires_flags": [
+     {
+      "key": "campaign.act",
+      "op": ">=",
+      "value": 3
+     }
+    ],
+    "unless_flags": [],
+    "tags": [
+     "act3"
+    ]
+   },
+   "world": "sunk_ward"
+  },
+  {
+   "op": "upsert",
+   "kind": "routes",
+   "entry": {
+    "id": "ingress_to_chorus",
+    "name": "Cavern Siphon",
+    "from": "chasm_ingress",
+    "to": "chorus_spire",
+    "two_way": true,
+    "time": 1,
+    "zone": "",
+    "encounter_pct": 0,
+    "repeat_pct": -1,
+    "encounters": [],
+    "elites": [],
+    "elite_pct": 5,
+    "scripted": [],
+    "requires_flags": [
+     {
+      "key": "sunk_ward.a3_m1_done",
+      "value": true
+     }
+    ],
+    "unless_flags": [],
+    "tags": [
+     "act3"
+    ]
+   },
+   "world": "sunk_ward"
+  },
+  {
+   "op": "upsert",
+   "kind": "routes",
+   "entry": {
+    "id": "outpost_to_conduits",
+    "name": "Fissure Bridges",
+    "from": "weeping_basalt_chasm",
+    "to": "marrow_conduits",
+    "two_way": true,
+    "time": 1,
+    "zone": "",
+    "encounter_pct": 0,
+    "repeat_pct": -1,
+    "encounters": [],
+    "elites": [],
+    "elite_pct": 5,
+    "scripted": [],
+    "requires_flags": [
+     {
+      "key": "sunk_ward.a3_m1_done",
+      "value": true
+     }
+    ],
+    "unless_flags": [],
+    "tags": [
+     "act3"
+    ]
+   },
+   "world": "sunk_ward"
+  },
+  {
+   "op": "upsert",
+   "kind": "routes",
+   "entry": {
+    "id": "chorus_to_ossuary",
+    "name": "Chasm Rift",
+    "from": "chorus_spire",
+    "to": "silent_ossuary",
+    "two_way": true,
+    "time": 1,
+    "zone": "",
+    "encounter_pct": 0,
+    "repeat_pct": -1,
+    "encounters": [],
+    "elites": [],
+    "elite_pct": 5,
+    "scripted": [],
+    "requires_flags": [
+     {
+      "key": "sunk_ward.a3_m1_done",
+      "value": true
+     }
+    ],
+    "unless_flags": [],
+    "tags": [
+     "act3"
+    ]
+   },
+   "world": "sunk_ward"
+  },
+  {
+   "op": "upsert",
+   "kind": "routes",
+   "entry": {
+    "id": "conduits_to_altar",
+    "name": "Pulsing Vein Chasm",
+    "from": "marrow_conduits",
+    "to": "high_altar",
+    "two_way": true,
+    "time": 1,
+    "zone": "",
+    "encounter_pct": 0,
+    "repeat_pct": -1,
+    "encounters": [],
+    "elites": [],
+    "elite_pct": 5,
+    "scripted": [],
+    "requires_flags": [
+     {
+      "key": "sunk_ward.a3_m2_done",
+      "value": true
+     }
+    ],
+    "unless_flags": [],
+    "tags": [
+     "act3"
+    ]
+   },
+   "world": "sunk_ward"
+  },
+  {
+   "op": "upsert",
+   "kind": "routes",
+   "entry": {
+    "id": "ossuary_to_altar",
+    "name": "Silent Ossuary Bridge",
+    "from": "silent_ossuary",
+    "to": "high_altar",
+    "two_way": true,
+    "time": 1,
+    "zone": "",
+    "encounter_pct": 0,
+    "repeat_pct": -1,
+    "encounters": [],
+    "elites": [],
+    "elite_pct": 5,
+    "scripted": [],
+    "requires_flags": [
+     {
+      "key": "sunk_ward.a3_m2_done",
+      "value": true
+     }
+    ],
+    "unless_flags": [],
+    "tags": [
+     "act3"
+    ]
+   },
+   "world": "sunk_ward"
+  },
+  {
+   "op": "upsert",
+   "kind": "characters",
+   "entry": {
+    "id": "chorus_cantor",
+    "name": "Awakening Chorus Cantor",
+    "title": "",
+    "role": "enemy",
+    "base_unit": "chorus_cantor",
+    "art": "",
+    "palette": "",
+    "portrait_tier": "",
+    "background": "",
+    "personality": "",
+    "faction": "",
+    "home": "",
+    "disciplines": [],
+    "passives": [],
+    "named_items": [],
+    "keepsake": "",
+    "tuning": {},
+    "dialogue": "",
+    "gone_flags": [],
+    "tags": [
+     "act3"
+    ]
+   },
+   "world": "sunk_ward"
+  },
+  {
+   "op": "upsert",
+   "kind": "characters",
+   "entry": {
+    "id": "warden_inquisitor_ulric",
+    "name": "Warden-Inquisitor Ulric",
+    "title": "",
+    "role": "enemy",
+    "base_unit": "warden_inquisitor_ulric",
+    "art": "",
+    "palette": "",
+    "portrait_tier": "",
+    "background": "",
+    "personality": "",
+    "faction": "",
+    "home": "",
+    "disciplines": [],
+    "passives": [],
+    "named_items": [],
+    "keepsake": "",
+    "tuning": {},
+    "dialogue": "",
+    "gone_flags": [],
+    "tags": [
+     "act3"
+    ]
+   },
+   "world": "sunk_ward"
+  },
+  {
+   "op": "upsert",
+   "kind": "characters",
+   "entry": {
+    "id": "cantor_ysolde",
+    "name": "Cantor Ysolde",
+    "title": "",
+    "role": "enemy",
+    "base_unit": "cantor_ysolde",
+    "art": "",
+    "palette": "",
+    "portrait_tier": "",
+    "background": "",
+    "personality": "",
+    "faction": "",
+    "home": "",
+    "disciplines": [],
+    "passives": [],
+    "named_items": [],
+    "keepsake": "",
+    "tuning": {},
+    "dialogue": "",
+    "gone_flags": [],
+    "tags": [
+     "act3"
+    ]
+   },
+   "world": "sunk_ward"
+  },
+  {
+   "op": "upsert",
+   "kind": "characters",
+   "entry": {
+    "id": "saint_aberration",
+    "name": "Unbound Saint-Aberration",
+    "title": "",
+    "role": "enemy",
+    "base_unit": "saint_aberration",
+    "art": "",
+    "palette": "",
+    "portrait_tier": "",
+    "background": "",
+    "personality": "",
+    "faction": "",
+    "home": "",
+    "disciplines": [],
+    "passives": [],
+    "named_items": [],
+    "keepsake": "",
+    "tuning": {},
+    "dialogue": "",
+    "gone_flags": [],
+    "tags": [
+     "act3"
+    ]
+   },
+   "world": "sunk_ward"
+  },
+  {
+   "op": "upsert",
+   "kind": "characters",
+   "entry": {
+    "id": "arch_prelate_othemar",
+    "name": "Arch-Prelate Othemar",
+    "title": "",
+    "role": "enemy",
+    "base_unit": "arch_prelate_othemar",
+    "art": "",
+    "palette": "",
+    "portrait_tier": "",
+    "background": "",
+    "personality": "",
+    "faction": "",
+    "home": "",
+    "disciplines": [],
+    "passives": [],
+    "named_items": [],
+    "keepsake": "",
+    "tuning": {},
+    "dialogue": "",
+    "gone_flags": [],
+    "tags": [
+     "act3"
+    ]
+   },
+   "world": "sunk_ward"
+  },
+  {
+   "op": "upsert",
+   "kind": "characters",
+   "entry": {
+    "id": "dreaming_core",
+    "name": "The Dreaming Core",
+    "title": "",
+    "role": "enemy",
+    "base_unit": "dreaming_core",
+    "art": "",
+    "palette": "",
+    "portrait_tier": "",
+    "background": "",
+    "personality": "",
+    "faction": "",
+    "home": "",
+    "disciplines": [],
+    "passives": [],
+    "named_items": [],
+    "keepsake": "",
+    "tuning": {},
+    "dialogue": "",
+    "gone_flags": [],
+    "tags": [
+     "act3"
+    ]
+   },
+   "world": "sunk_ward"
+  },
+  {
+   "op": "upsert",
+   "kind": "characters",
+   "entry": {
+    "id": "brother_malachi",
+    "name": "Brother Malachi",
+    "title": "",
+    "role": "npc",
+    "base_unit": "priest",
+    "art": "",
+    "palette": "",
+    "portrait_tier": "",
+    "background": "",
+    "personality": "",
+    "faction": "",
+    "home": "",
+    "disciplines": [],
+    "passives": [],
+    "named_items": [],
+    "keepsake": "",
+    "tuning": {},
+    "dialogue": "",
+    "gone_flags": [],
+    "tags": [
+     "act3"
+    ]
+   },
+   "world": "sunk_ward"
+  },
+  {
+   "op": "upsert",
+   "kind": "meters",
+   "entry": {
+    "id": "doom_clock",
+    "rules": [
+     {
+      "id": "d_week",
+      "at": 7,
+      "warn": "Seven days to the Red Tithing."
+     },
+     {
+      "id": "d_zero",
+      "at": 0,
+      "acts": [
+       1,
+       2
+      ],
+      "effects": [
+       {
+        "effect": "meter_add",
+        "meter": "alert",
+        "delta": 10
+       },
+       {
+        "effect": "add_flag",
+        "key": "lesser_tithings",
+        "delta": 1
+       },
+       {
+        "effect": "set_flag",
+        "key": "sunk_ward.ivo_lost",
+        "value": true,
+        "when": [
+         {
+          "key": "sunk_ward.ivo_rescued",
+          "op": "!=",
+          "value": true
+         },
+         {
+          "key": "sunk_ward.ivo_lost",
+          "op": "!=",
+          "value": true
+         }
+        ]
+       },
+       {
+        "effect": "set_flag",
+        "key": "sunk_ward.ida_lost",
+        "value": true,
+        "else": true,
+        "when": [
+         {
+          "key": "sunk_ward.corvo_bribed",
+          "op": "!=",
+          "value": true
+         },
+         {
+          "key": "sunk_ward.ida_lost",
+          "op": "!=",
+          "value": true
+         }
+        ]
+       },
+       {
+        "effect": "add_flag",
+        "key": "sunk_ward.saved_youths",
+        "delta": -2,
+        "min": 0,
+        "else": true
+       }
+      ],
+      "restart_days": 14,
+      "warn": "The Red Tithing falls early: a lesser tithing, and the Inquisition's Alert rises by 10."
+     },
+     {
+      "id": "d_zero_act3",
+      "at": 0,
+      "acts": [
+       3
+      ],
+      "warn": "The Great Tithing bells ring across Cinderreach. The city falls dark.",
+      "effects": [
+       {
+        "effect": "end",
+        "kind": "fail",
+        "card": "extinguished_tithing"
+       }
+      ]
+     }
+    ]
+   },
+   "world": "sunk_ward",
+   "fields": [
+    "rules"
+   ]
+  },
+  {
+   "op": "upsert",
+   "kind": "encounters",
+   "entry": {
+    "id": "enc_act3_01",
+    "name": "Conduit Survey Outpost",
+    "description": "Mission 3.1: Clear the overrun Clerisy survey scaffold and pull Brother Malachi free.",
+    "intro": "Cracked pressure-gauges hiss over the basalt stair. Calcified Husks and Ash-Crawlers swarm the scaffold.",
+    "location": "weeping_basalt_chasm",
+    "zone": "mantle_fissure",
+    "arena": "CLOSED",
+    "exits": [],
+    "rows": [
+     "############",
+     "#..........#",
+     "#..r....r..#",
+     "#..........#",
+     "#..........#",
+     "#..........#",
+     "#..r....r..#",
+     "#..........#",
+     "############"
+    ],
+    "decor": [
+     {
+      "art": "lantern_pole",
+      "x": 1,
+      "y": 1
+     },
+     {
+      "art": "lantern_pole",
+      "x": 10,
+      "y": 1
+     },
+     {
+      "art": "cover/v1",
+      "x": 3,
+      "y": 1
+     },
+     {
+      "art": "cover/v1",
+      "x": 8,
+      "y": 1
+     }
+    ],
+    "arena_hazards": [],
+    "max_rounds": 10,
+    "total_blocks": 6,
+    "ap_regen": 4,
+    "unit_ap": 10,
+    "start_ap": 0,
+    "rng_seed": 3601,
+    "party": [
+     "kaelen",
+     "vesper",
+     "maren",
+     "hollis"
+    ],
+    "enemies": [
+     "calcified_husk",
+     "calcified_husk",
+     "ash_crawler",
+     "chorus_cantor"
+    ],
+    "phases": [],
+    "script": [],
+    "pace": "auto",
+    "start_status": [],
+    "objective": "rout",
+    "objective_tiles": [],
+    "objective_rounds": 3,
+    "objective_unit": "",
+    "objective_count": 1,
+    "objective_text": "Clear the survey outpost and rescue Brother Malachi.",
+    "unkillable": [],
+    "timeout_outcome": "fled",
+    "stay_behind": {},
+    "deployment": "standard",
+    "morale": false,
+    "morale_break": 50,
+    "morale_leader": "",
+    "morale_groups": [],
+    "morale_text": "",
+    "purse": {},
+    "key_loot": [],
+    "objective_reward": {},
+    "guests": [],
+    "party_min": 0,
+    "protect": [],
+    "tags": [
+     "quiet",
+     "act3"
+    ]
+   },
+   "world": "sunk_ward"
+  },
+  {
+   "op": "upsert",
+   "kind": "encounters",
+   "entry": {
+    "id": "enc_act3_02",
+    "name": "The Marrow Conduits",
+    "description": "Mission 3.2: Defeat Warden-Inquisitor Ulric and sever the twin Fourth-Kiln brass conduits (+2 days).",
+    "intro": "Warden-Inquisitor Ulric steps from the pulsing brass manifold. Berek recognizes his own stolen valve stamps.",
+    "location": "marrow_conduits",
+    "zone": "mantle_fissure",
+    "arena": "CLOSED",
+    "exits": [],
+    "rows": [
+     "############",
+     "#..........#",
+     "#..r....r..#",
+     "#..........#",
+     "#..........#",
+     "#..........#",
+     "#..r....r..#",
+     "#..........#",
+     "############"
+    ],
+    "decor": [
+     {
+      "art": "lantern_pole",
+      "x": 1,
+      "y": 1
+     },
+     {
+      "art": "lantern_pole",
+      "x": 10,
+      "y": 1
+     },
+     {
+      "art": "cover/v1",
+      "x": 3,
+      "y": 1
+     },
+     {
+      "art": "cover/v1",
+      "x": 8,
+      "y": 1
+     }
+    ],
+    "arena_hazards": [
+     {
+      "id": "mantle_pulse",
+      "name": "Mantle Resonance Pulse",
+      "every_rounds": 2,
+      "columns": [
+       1,
+       2,
+       3,
+       4,
+       5,
+       6,
+       7,
+       8,
+       9,
+       10
+      ],
+      "blocks": [
+       6
+      ],
+      "effect": {
+       "damage_pct": 10,
+       "meter": {
+        "meter": "strain",
+        "delta": 10
+       },
+       "when_meter": {
+        "id": "strain",
+        "at_least": 50
+       }
+      }
+     }
+    ],
+    "max_rounds": 12,
+    "total_blocks": 6,
+    "ap_regen": 4,
+    "unit_ap": 10,
+    "start_ap": 0,
+    "rng_seed": 3601,
+    "party": [
+     "kaelen",
+     "vesper",
+     "maren",
+     "hollis"
+    ],
+    "enemies": [
+     "warden_inquisitor_ulric",
+     "suture_priest",
+     "inquisitorial_purifier",
+     "calcified_husk"
+    ],
+    "phases": [],
+    "script": [],
+    "pace": "auto",
+    "start_status": [],
+    "objective": "rout",
+    "objective_tiles": [],
+    "objective_rounds": 3,
+    "objective_unit": "",
+    "objective_count": 1,
+    "objective_text": "Slay Ulric and sever the Marrow Conduits (+2 days to Doom Clock).",
+    "unkillable": [],
+    "timeout_outcome": "fled",
+    "stay_behind": {},
+    "deployment": "standard",
+    "morale": false,
+    "morale_break": 50,
+    "morale_leader": "",
+    "morale_groups": [],
+    "morale_text": "",
+    "purse": {},
+    "key_loot": [],
+    "objective_reward": {},
+    "guests": [],
+    "party_min": 0,
+    "protect": [],
+    "tags": [
+     "loud",
+     "act3",
+     "boss"
+    ]
+   },
+   "world": "sunk_ward"
+  },
+  {
+   "op": "upsert",
+   "kind": "encounters",
+   "entry": {
+    "id": "enc_act3_03",
+    "name": "The Chorus Spire",
+    "description": "Mission 3.3 (optional): Silence Cantor Ysolde and the Awakening Chorus to halve Mantle Resonance.",
+    "intro": "Bone tuning-forks hum above the sulfur geyser. Cantor Ysolde raises her choir against you.",
+    "location": "chorus_spire",
+    "zone": "mantle_fissure",
+    "arena": "CLOSED",
+    "exits": [],
+    "rows": [
+     "############",
+     "#..........#",
+     "#..r....r..#",
+     "#..........#",
+     "#..........#",
+     "#..........#",
+     "#..r....r..#",
+     "#..........#",
+     "############"
+    ],
+    "decor": [
+     {
+      "art": "lantern_pole",
+      "x": 1,
+      "y": 1
+     },
+     {
+      "art": "lantern_pole",
+      "x": 10,
+      "y": 1
+     },
+     {
+      "art": "cover/v1",
+      "x": 3,
+      "y": 1
+     },
+     {
+      "art": "cover/v1",
+      "x": 8,
+      "y": 1
+     }
+    ],
+    "arena_hazards": [
+     {
+      "id": "mantle_pulse",
+      "name": "Mantle Resonance Pulse",
+      "every_rounds": 2,
+      "columns": [
+       1,
+       2,
+       3,
+       4,
+       5,
+       6,
+       7,
+       8,
+       9,
+       10
+      ],
+      "blocks": [
+       6
+      ],
+      "effect": {
+       "damage_pct": 10,
+       "meter": {
+        "meter": "strain",
+        "delta": 10
+       },
+       "when_meter": {
+        "id": "strain",
+        "at_least": 50
+       }
+      }
+     }
+    ],
+    "max_rounds": 12,
+    "total_blocks": 6,
+    "ap_regen": 4,
+    "unit_ap": 10,
+    "start_ap": 0,
+    "rng_seed": 3601,
+    "party": [
+     "kaelen",
+     "vesper",
+     "maren",
+     "hollis"
+    ],
+    "enemies": [
+     "cantor_ysolde",
+     "chorus_cantor",
+     "chorus_cantor",
+     "calcified_husk"
+    ],
+    "phases": [],
+    "script": [],
+    "pace": "auto",
+    "start_status": [],
+    "objective": "rout",
+    "objective_tiles": [],
+    "objective_rounds": 3,
+    "objective_unit": "",
+    "objective_count": 1,
+    "objective_text": "Defeat Cantor Ysolde to halve Act 3 Mantle Resonance.",
+    "unkillable": [],
+    "timeout_outcome": "fled",
+    "stay_behind": {},
+    "deployment": "standard",
+    "morale": false,
+    "morale_break": 50,
+    "morale_leader": "",
+    "morale_groups": [],
+    "morale_text": "",
+    "purse": {},
+    "key_loot": [],
+    "objective_reward": {},
+    "guests": [],
+    "party_min": 0,
+    "protect": [],
+    "tags": [
+     "quiet",
+     "act3",
+     "boss"
+    ]
+   },
+   "world": "sunk_ward"
+  },
+  {
+   "op": "upsert",
+   "kind": "encounters",
+   "entry": {
+    "id": "enc_act3_04",
+    "name": "The Silent Ossuary",
+    "description": "Mission 3.4 (optional): Confront Prelate Nemeth and the Crucible captive remade as a gilded Saint-Weapon.",
+    "intro": "Nemeth stands beside the gilded Saint-Weapon forged from your Crucible captive. Its cranial pins shiver at your voices.",
+    "location": "silent_ossuary",
+    "zone": "mantle_fissure",
+    "arena": "CLOSED",
+    "exits": [],
+    "rows": [
+     "############",
+     "#..........#",
+     "#..r....r..#",
+     "#..........#",
+     "#..........#",
+     "#..........#",
+     "#..r....r..#",
+     "#..........#",
+     "############"
+    ],
+    "decor": [
+     {
+      "art": "lantern_pole",
+      "x": 1,
+      "y": 1
+     },
+     {
+      "art": "lantern_pole",
+      "x": 10,
+      "y": 1
+     },
+     {
+      "art": "cover/v1",
+      "x": 3,
+      "y": 1
+     },
+     {
+      "art": "cover/v1",
+      "x": 8,
+      "y": 1
+     }
+    ],
+    "arena_hazards": [],
+    "max_rounds": 12,
+    "total_blocks": 6,
+    "ap_regen": 4,
+    "unit_ap": 10,
+    "start_ap": 0,
+    "rng_seed": 3601,
+    "party": [
+     "kaelen",
+     "vesper",
+     "maren",
+     "hollis"
+    ],
+    "enemies": [
+     "inquisitor_prelate_nemeth",
+     "$captive_unit",
+     "inquisitorial_purifier",
+     "suture_priest"
+    ],
+    "phases": [
+     {
+      "id": "ossuary_break",
+      "name": "The Yoke Shatters",
+      "trigger": {
+       "kind": "hp_below",
+       "unit": "inquisitor_prelate_nemeth",
+       "pct": 50,
+       "or_round": 4
+      },
+      "effects": [
+       {
+        "type": "line",
+        "text": "The cranial pins snap! Your fallen comrade turns on Nemeth and everyone in the Ossuary!"
+       },
+       {
+        "type": "side",
+        "units": [
+         "$captive_unit"
+        ],
+        "to": "hostile_all"
+       },
+       {
+        "type": "swap",
+        "unit": "$captive_unit",
+        "to": "saint_aberration",
+        "hp": "full"
+       },
+       {
+        "type": "shake",
+        "preset": "tremor"
+       }
+      ],
+      "pause_autoplay": false
+     }
+    ],
+    "script": [],
+    "pace": "auto",
+    "start_status": [],
+    "objective": "rout",
+    "objective_tiles": [],
+    "objective_rounds": 3,
+    "objective_unit": "",
+    "objective_count": 1,
+    "objective_text": "Survive the Ossuary break and release the fallen Founder.",
+    "unkillable": [],
+    "timeout_outcome": "fled",
+    "stay_behind": {},
+    "deployment": "standard",
+    "morale": false,
+    "morale_break": 50,
+    "morale_leader": "",
+    "morale_groups": [],
+    "morale_text": "",
+    "purse": {},
+    "key_loot": [],
+    "objective_reward": {},
+    "guests": [],
+    "party_min": 0,
+    "protect": [],
+    "tags": [
+     "loud",
+     "act3",
+     "boss"
+    ],
+    "captive_fallback": "calcified_husk"
+   },
+   "world": "sunk_ward"
+  },
+  {
+   "op": "upsert",
+   "kind": "encounters",
+   "entry": {
+    "id": "enc_act3_05",
+    "name": "The High Altar",
+    "description": "Mission 3.5 (Point of No Return): Slay Arch-Prelate Othemar above the sacrificial basins.",
+    "intro": "Arch-Prelate Othemar rises from his gilded reliquary throne as the caldera trembles beneath the stone.",
+    "location": "high_altar",
+    "zone": "mantle_fissure",
+    "arena": "CLOSED",
+    "exits": [],
+    "rows": [
+     "############",
+     "#..........#",
+     "#..r....r..#",
+     "#..........#",
+     "#..........#",
+     "#..........#",
+     "#..r....r..#",
+     "#..........#",
+     "############"
+    ],
+    "decor": [
+     {
+      "art": "lantern_pole",
+      "x": 1,
+      "y": 1
+     },
+     {
+      "art": "lantern_pole",
+      "x": 10,
+      "y": 1
+     },
+     {
+      "art": "cover/v1",
+      "x": 3,
+      "y": 1
+     },
+     {
+      "art": "cover/v1",
+      "x": 8,
+      "y": 1
+     }
+    ],
+    "arena_hazards": [
+     {
+      "id": "mantle_pulse",
+      "name": "Mantle Resonance Pulse",
+      "every_rounds": 2,
+      "columns": [
+       1,
+       2,
+       3,
+       4,
+       5,
+       6,
+       7,
+       8,
+       9,
+       10
+      ],
+      "blocks": [
+       6
+      ],
+      "effect": {
+       "damage_pct": 10,
+       "meter": {
+        "meter": "strain",
+        "delta": 10
+       },
+       "when_meter": {
+        "id": "strain",
+        "at_least": 50
+       }
+      }
+     }
+    ],
+    "max_rounds": 12,
+    "total_blocks": 6,
+    "ap_regen": 4,
+    "unit_ap": 10,
+    "start_ap": 0,
+    "rng_seed": 3601,
+    "party": [
+     "kaelen",
+     "vesper",
+     "maren",
+     "hollis"
+    ],
+    "enemies": [
+     "arch_prelate_othemar",
+     "inquisitorial_purifier",
+     "inquisitorial_purifier",
+     "bailiff_enforcer"
+    ],
+    "phases": [],
+    "script": [],
+    "pace": "auto",
+    "start_status": [],
+    "objective": "rout",
+    "objective_tiles": [],
+    "objective_rounds": 3,
+    "objective_unit": "",
+    "objective_count": 1,
+    "objective_text": "Slay Arch-Prelate Othemar to halt the Great Tithing.",
+    "unkillable": [],
+    "timeout_outcome": "fled",
+    "stay_behind": {},
+    "deployment": "standard",
+    "morale": false,
+    "morale_break": 50,
+    "morale_leader": "",
+    "morale_groups": [],
+    "morale_text": "",
+    "purse": {},
+    "key_loot": [],
+    "objective_reward": {},
+    "guests": [],
+    "party_min": 0,
+    "protect": [],
+    "tags": [
+     "loud",
+     "act3",
+     "boss"
+    ]
+   },
+   "world": "sunk_ward"
+  },
+  {
+   "op": "upsert",
+   "kind": "encounters",
+   "entry": {
+    "id": "enc_act3_06",
+    "name": "The Dreaming Core",
+    "description": "Mission 3.6: Descend beneath the cracked Altar and confront the waking 2x2 Dreaming Core.",
+    "intro": "Black stone splits like ribs around a glowing geological heart. Stop the awakening before Cinderreach falls!",
+    "location": "dreaming_core_chamber",
+    "zone": "mantle_fissure",
+    "arena": "CLOSED",
+    "exits": [],
+    "rows": [
+     "############",
+     "#..........#",
+     "#..r....r..#",
+     "#..........#",
+     "#..........#",
+     "#..........#",
+     "#..r....r..#",
+     "#..........#",
+     "############"
+    ],
+    "decor": [
+     {
+      "art": "lantern_pole",
+      "x": 1,
+      "y": 1
+     },
+     {
+      "art": "lantern_pole",
+      "x": 10,
+      "y": 1
+     },
+     {
+      "art": "cover/v1",
+      "x": 3,
+      "y": 1
+     },
+     {
+      "art": "cover/v1",
+      "x": 8,
+      "y": 1
+     }
+    ],
+    "arena_hazards": [
+     {
+      "id": "mantle_pulse",
+      "name": "Mantle Resonance Pulse",
+      "every_rounds": 2,
+      "columns": [
+       1,
+       2,
+       3,
+       4,
+       5,
+       6,
+       7,
+       8,
+       9,
+       10
+      ],
+      "blocks": [
+       6
+      ],
+      "effect": {
+       "damage_pct": 10,
+       "meter": {
+        "meter": "strain",
+        "delta": 10
+       },
+       "when_meter": {
+        "id": "strain",
+        "at_least": 50
+       }
+      }
+     }
+    ],
+    "max_rounds": 12,
+    "total_blocks": 6,
+    "ap_regen": 4,
+    "unit_ap": 10,
+    "start_ap": 0,
+    "rng_seed": 3601,
+    "party": [
+     "kaelen",
+     "vesper",
+     "maren",
+     "hollis"
+    ],
+    "enemies": [
+     "dreaming_core",
+     "chorus_cantor",
+     "calcified_husk"
+    ],
+    "phases": [],
+    "script": [],
+    "pace": "auto",
+    "start_status": [],
+    "objective": "rout",
+    "objective_tiles": [],
+    "objective_rounds": 3,
+    "objective_unit": "",
+    "objective_count": 1,
+    "objective_text": "Subdue the Dreaming Core to choose Cinderreach's fate.",
+    "unkillable": [],
+    "timeout_outcome": "fled",
+    "stay_behind": {},
+    "deployment": "standard",
+    "morale": false,
+    "morale_break": 50,
+    "morale_leader": "",
+    "morale_groups": [],
+    "morale_text": "",
+    "purse": {},
+    "key_loot": [],
+    "objective_reward": {},
+    "guests": [],
+    "party_min": 0,
+    "protect": [],
+    "tags": [
+     "act3",
+     "boss"
+    ]
+   },
+   "world": "sunk_ward"
+  },
+  {
+   "op": "upsert",
+   "kind": "encounters",
+   "entry": {
+    "id": "enc_siege_a3_grate",
+    "name": "Act 3 Siege: Purifier Breach",
+    "description": "Act 3 Alert Breach: Chorus Cantors and Purifiers storm the outer grate.",
+    "intro": "Resonant chimes rattle the iron grate. Hold the perimeter!",
+    "location": "sluice_undercroft",
+    "zone": "undercroft",
+    "arena": "CLOSED",
+    "exits": [],
+    "rows": [
+     "############",
+     "#..........#",
+     "#..r....r..#",
+     "#..........#",
+     "#..........#",
+     "#..........#",
+     "#..r....r..#",
+     "#..........#",
+     "############"
+    ],
+    "decor": [
+     {
+      "art": "lantern_pole",
+      "x": 1,
+      "y": 1
+     },
+     {
+      "art": "lantern_pole",
+      "x": 10,
+      "y": 1
+     },
+     {
+      "art": "cover/v1",
+      "x": 3,
+      "y": 1
+     },
+     {
+      "art": "cover/v1",
+      "x": 8,
+      "y": 1
+     }
+    ],
+    "arena_hazards": [],
+    "max_rounds": 8,
+    "total_blocks": 6,
+    "ap_regen": 4,
+    "unit_ap": 10,
+    "start_ap": 0,
+    "rng_seed": 3601,
+    "party": [
+     "kaelen",
+     "vesper",
+     "maren",
+     "hollis"
+    ],
+    "enemies": [
+     "inquisitorial_purifier",
+     "chorus_cantor",
+     "calcified_husk"
+    ],
+    "phases": [],
+    "script": [],
+    "pace": "auto",
+    "start_status": [],
+    "objective": "rout",
+    "objective_tiles": [],
+    "objective_rounds": 3,
+    "objective_unit": "",
+    "objective_count": 1,
+    "objective_text": "Hold the Drain Grate.",
+    "unkillable": [],
+    "timeout_outcome": "fled",
+    "stay_behind": {},
+    "deployment": "standard",
+    "morale": false,
+    "morale_break": 50,
+    "morale_leader": "",
+    "morale_groups": [],
+    "morale_text": "",
+    "purse": {},
+    "key_loot": [],
+    "objective_reward": {},
+    "guests": [],
+    "party_min": 0,
+    "protect": [],
+    "tags": [
+     "siege",
+     "act3"
+    ]
+   },
+   "world": "sunk_ward"
+  },
+  {
+   "op": "upsert",
+   "kind": "encounters",
+   "entry": {
+    "id": "enc_siege_a3_hearth",
+    "name": "Act 3 Siege: Heart of the Sluice",
+    "description": "Act 3 Alert Breach: Heavy Saint-Wardens push straight for Berek's Hearth.",
+    "intro": "Black-stone boots hammer down the hall toward the Hearth!",
+    "location": "sluice_undercroft",
+    "zone": "undercroft",
+    "arena": "CLOSED",
+    "exits": [],
+    "rows": [
+     "############",
+     "#..........#",
+     "#..r....r..#",
+     "#..........#",
+     "#..........#",
+     "#..........#",
+     "#..r....r..#",
+     "#..........#",
+     "############"
+    ],
+    "decor": [
+     {
+      "art": "lantern_pole",
+      "x": 1,
+      "y": 1
+     },
+     {
+      "art": "lantern_pole",
+      "x": 10,
+      "y": 1
+     },
+     {
+      "art": "cover/v1",
+      "x": 3,
+      "y": 1
+     },
+     {
+      "art": "cover/v1",
+      "x": 8,
+      "y": 1
+     }
+    ],
+    "arena_hazards": [],
+    "max_rounds": 10,
+    "total_blocks": 6,
+    "ap_regen": 4,
+    "unit_ap": 10,
+    "start_ap": 0,
+    "rng_seed": 3601,
+    "party": [
+     "kaelen",
+     "vesper",
+     "maren",
+     "hollis"
+    ],
+    "enemies": [
+     "first_apostle_saint_warden",
+     "suture_priest",
+     "inquisitorial_purifier"
+    ],
+    "phases": [],
+    "script": [],
+    "pace": "auto",
+    "start_status": [],
+    "objective": "rout",
+    "objective_tiles": [],
+    "objective_rounds": 3,
+    "objective_unit": "",
+    "objective_count": 1,
+    "objective_text": "Break the Act 3 breach column.",
+    "unkillable": [],
+    "timeout_outcome": "fled",
+    "stay_behind": {},
+    "deployment": "standard",
+    "morale": false,
+    "morale_break": 50,
+    "morale_leader": "",
+    "morale_groups": [],
+    "morale_text": "",
+    "purse": {},
+    "key_loot": [],
+    "objective_reward": {},
+    "guests": [],
+    "party_min": 0,
+    "protect": [],
+    "tags": [
+     "siege",
+     "act3",
+     "boss"
+    ]
+   },
+   "world": "sunk_ward"
+  },
+  {
+   "op": "upsert",
+   "kind": "locations",
+   "entry": {
+    "id": "weeping_basalt_chasm",
+    "encounters": [
+     "enc_act3_01"
+    ]
+   },
+   "world": "sunk_ward",
+   "fields": [
+    "encounters"
+   ]
+  },
+  {
+   "op": "upsert",
+   "kind": "locations",
+   "entry": {
+    "id": "marrow_conduits",
+    "encounters": [
+     "enc_act3_02"
+    ]
+   },
+   "world": "sunk_ward",
+   "fields": [
+    "encounters"
+   ]
+  },
+  {
+   "op": "upsert",
+   "kind": "locations",
+   "entry": {
+    "id": "chorus_spire",
+    "encounters": [
+     "enc_act3_03"
+    ]
+   },
+   "world": "sunk_ward",
+   "fields": [
+    "encounters"
+   ]
+  },
+  {
+   "op": "upsert",
+   "kind": "locations",
+   "entry": {
+    "id": "silent_ossuary",
+    "encounters": [
+     "enc_act3_04"
+    ]
+   },
+   "world": "sunk_ward",
+   "fields": [
+    "encounters"
+   ]
+  },
+  {
+   "op": "upsert",
+   "kind": "locations",
+   "entry": {
+    "id": "high_altar",
+    "encounters": [
+     "enc_act3_05"
+    ]
+   },
+   "world": "sunk_ward",
+   "fields": [
+    "encounters"
+   ]
+  },
+  {
+   "op": "upsert",
+   "kind": "locations",
+   "entry": {
+    "id": "dreaming_core_chamber",
+    "encounters": [
+     "enc_act3_06"
+    ]
+   },
+   "world": "sunk_ward",
+   "fields": [
+    "encounters"
+   ]
+  },
+  {
+   "op": "upsert",
+   "kind": "sieges",
+   "entry": {
+    "id": "sluice_siege_act3",
+    "name": "The Abyssal Breach",
+    "rooms": [
+     {
+      "encounter": "enc_siege_a3_grate",
+      "name": "Drain Grate",
+      "facility": "fac_slab"
+     },
+     {
+      "encounter": "enc_siege_a3_hearth",
+      "name": "Vault Hearth",
+      "facility": "fac_hearth"
+     }
+    ],
+    "carry_hp": true,
+    "carry_downed": true,
+    "carry_pouch": true,
+    "no_camp": true,
+    "restocks": 1,
+    "win_effects": [
+     {
+      "effect": "meter_set",
+      "meter": "alert",
+      "value": 30
+     },
+     {
+      "effect": "set_flag",
+      "key": "sunk_ward.siege_act3_held",
+      "value": true
+     }
+    ],
+    "loss_effects": [
+     {
+      "effect": "meter_set",
+      "meter": "alert",
+      "value": 50
+     },
+     {
+      "effect": "set_flag",
+      "key": "sunk_ward.relocated_weeping_redoubt",
+      "value": true
+     }
+    ]
+   },
+   "world": "sunk_ward"
+  },
+  {
+   "op": "upsert",
+   "kind": "meters",
+   "entry": {
+    "id": "alert",
+    "rules": [
+     {
+      "id": "a_suspicious",
+      "at": "suspicious",
+      "warn": "The Inquisition is Suspicious: the ward gates are watched. Loud fights raise Alert most; a toll paid to Bailiff Corvo at the Third Ward gate lowers it."
+     },
+     {
+      "id": "a_lockdown",
+      "at": "lockdown",
+      "warn": "Lockdown: Inquisition hunter packs and Castellan Watch sweeps hold the main roads."
+     },
+     {
+      "id": "a_last",
+      "at": 90,
+      "acts": [
+       1
+      ],
+      "warn": "One more loud job and the Inquisition finds the grate. The run would end."
+     },
+     {
+      "id": "a_breach_1",
+      "at": "breach",
+      "acts": [
+       1
+      ],
+      "effects": [
+       {
+        "effect": "end",
+        "kind": "fail",
+        "card": "extinguished_breach"
+       }
+      ]
+     },
+     {
+      "id": "a_breach_act2",
+      "at": "breach",
+      "acts": [
+       2
+      ],
+      "warn": "Breach! Inquisitor-General Ruthven's breach teams are forcing the Sluice Undercroft grates!",
+      "effects": [
+       {
+        "effect": "start_siege",
+        "siege": "sluice_siege_act2"
+       }
+      ]
+     },
+     {
+      "id": "a_breach_act3",
+      "at": "breach",
+      "acts": [
+       3
+      ],
+      "warn": "Breach! Act 3 Inquisition purifiers are storming the Sluice Undercroft!",
+      "effects": [
+       {
+        "effect": "start_siege",
+        "siege": "sluice_siege_act3"
+       }
+      ]
+     }
+    ]
+   },
+   "world": "sunk_ward",
+   "fields": [
+    "rules"
+   ]
+  },
+  {
+   "op": "upsert",
+   "kind": "quests",
+   "entry": {
+    "id": "q_a3_m1",
+    "name": "3.1 Conduit Survey Outpost",
+    "description": "Clear the overrun Clerisy survey scaffold in Weeping Basalt Chasm and rescue Brother Malachi.",
+    "giver": "",
+    "faction": "",
+    "region": "mantle_fissure",
+    "requires": [],
+    "steps": [
+     {
+      "text": "3.1 Conduit Survey Outpost",
+      "location": "weeping_basalt_chasm",
+      "encounter": "enc_act3_01"
+     }
+    ],
+    "reward": "Rescues Brother Malachi and opens routes to the Conduits, Chorus Spire, and Ossuary.",
+    "template": "a1_main_raid",
+    "turn_in": "talia_rusk",
+    "requires_flags": [
+     {
+      "key": "campaign.act",
+      "op": ">=",
+      "value": 3
+     }
+    ],
+    "complete_flags": [
+     {
+      "key": "sunk_ward.a3_m1_turned_in",
+      "value": true
+     }
+    ],
+    "auto_start": false,
+    "links": {},
+    "variants": [],
+    "loot_pool": [],
+    "loot_picks": 1,
+    "reputation": {},
+    "tags": [
+     "act3"
+    ],
+    "board": "talia_board",
+    "track": "main",
+    "show_locked": true,
+    "closed_text": "Claim the Key of the Mantle Chasm first.",
+    "rec_level": 11
+   },
+   "world": "sunk_ward"
+  },
+  {
+   "op": "upsert",
+   "kind": "quests",
+   "entry": {
+    "id": "q_a3_m2",
+    "name": "3.2 The Marrow Conduits",
+    "description": "Defeat Warden-Inquisitor Ulric and sever the twin Fourth-Kiln brass conduits (+2 days to the Great Tithing clock).",
+    "giver": "",
+    "faction": "",
+    "region": "mantle_fissure",
+    "requires": [],
+    "steps": [
+     {
+      "text": "3.2 The Marrow Conduits",
+      "location": "marrow_conduits",
+      "encounter": "enc_act3_02"
+     }
+    ],
+    "reward": "+2 days on the Great Tithing clock; opens the High Altar approach.",
+    "template": "a1_main_raid",
+    "turn_in": "talia_rusk",
+    "requires_flags": [
+     {
+      "key": "sunk_ward.a3_m1_done",
+      "value": true
+     }
+    ],
+    "complete_flags": [
+     {
+      "key": "sunk_ward.a3_m2_turned_in",
+      "value": true
+     }
+    ],
+    "auto_start": false,
+    "links": {},
+    "variants": [],
+    "loot_pool": [],
+    "loot_picks": 1,
+    "reputation": {},
+    "tags": [
+     "act3"
+    ],
+    "board": "talia_board",
+    "track": "main",
+    "show_locked": true,
+    "closed_text": "Clear the Survey Outpost first.",
+    "rec_level": 11
+   },
+   "world": "sunk_ward"
+  },
+  {
+   "op": "upsert",
+   "kind": "quests",
+   "entry": {
+    "id": "q_a3_m3",
+    "name": "3.3 The Chorus Spire (Optional)",
+    "description": "Resolve Cantor Ysolde's Awakening Chorus before crossing the High Altar to halve Act 3 Mantle Resonance.",
+    "giver": "",
+    "faction": "",
+    "region": "mantle_fissure",
+    "requires": [],
+    "steps": [
+     {
+      "text": "3.3 The Chorus Spire (Optional)",
+      "location": "chorus_spire",
+      "encounter": "enc_act3_03"
+     }
+    ],
+    "reward": "Halves Act 3 Mantle Resonance (+15 -> +8 Strain).",
+    "template": "a1_main_raid",
+    "turn_in": "talia_rusk",
+    "requires_flags": [
+     {
+      "key": "sunk_ward.a3_m1_done",
+      "value": true
+     }
+    ],
+    "complete_flags": [
+     {
+      "key": "pk6.chorus_halved",
+      "value": true
+     }
+    ],
+    "auto_start": false,
+    "links": {},
+    "variants": [],
+    "loot_pool": [],
+    "loot_picks": 1,
+    "reputation": {},
+    "tags": [
+     "act3"
+    ],
+    "board": "talia_board",
+    "track": "side",
+    "show_locked": true,
+    "closed_text": "Speak with Brother Malachi at the Survey Outpost first.",
+    "rec_level": 11
+   },
+   "world": "sunk_ward"
+  },
+  {
+   "op": "upsert",
+   "kind": "quests",
+   "entry": {
+    "id": "q_a3_m4",
+    "name": "3.4 The Silent Ossuary (Optional)",
+    "description": "Confront Prelate Nemeth and free your fallen Crucible comrade before crossing the High Altar.",
+    "giver": "",
+    "faction": "",
+    "region": "mantle_fissure",
+    "requires": [],
+    "steps": [
+     {
+      "text": "3.4 The Silent Ossuary (Optional)",
+      "location": "silent_ossuary",
+      "encounter": "enc_act3_04"
+     }
+    ],
+    "reward": "Nemeth's Warded Cassock and the Founder's Transcendent Relic.",
+    "template": "a1_main_raid",
+    "turn_in": "talia_rusk",
+    "requires_flags": [
+     {
+      "key": "sunk_ward.a3_m1_done",
+      "value": true
+     }
+    ],
+    "complete_flags": [
+     {
+      "key": "sunk_ward.a3_m4_turned_in",
+      "value": true
+     }
+    ],
+    "auto_start": false,
+    "links": {},
+    "variants": [],
+    "loot_pool": [],
+    "loot_picks": 1,
+    "reputation": {},
+    "tags": [
+     "act3"
+    ],
+    "board": "talia_board",
+    "track": "side",
+    "show_locked": true,
+    "closed_text": "Reach the Mantle Fissure first.",
+    "rec_level": 12
+   },
+   "world": "sunk_ward"
+  },
+  {
+   "op": "upsert",
+   "kind": "quests",
+   "entry": {
+    "id": "q_a3_m5",
+    "name": "3.5 The High Altar (Point of No Return)",
+    "description": "Slay Arch-Prelate Othemar to halt the Great Tithing and descend to the Dreaming Core. Optional Act 3 jobs close once begun.",
+    "giver": "",
+    "faction": "",
+    "region": "mantle_fissure",
+    "requires": [],
+    "steps": [
+     {
+      "text": "3.5 The High Altar (Point of No Return)",
+      "location": "high_altar",
+      "encounter": "enc_act3_05"
+     }
+    ],
+    "reward": "Halts the Great Tithing and leads directly to the Altar-lip camp prep and Dreaming Core climax.",
+    "template": "a1_main_raid",
+    "turn_in": "talia_rusk",
+    "requires_flags": [
+     {
+      "key": "sunk_ward.a3_m2_done",
+      "value": true
+     }
+    ],
+    "complete_flags": [
+     {
+      "key": "sunk_ward.a3_m5_turned_in",
+      "value": true
+     }
+    ],
+    "auto_start": false,
+    "links": {},
+    "variants": [],
+    "loot_pool": [],
+    "loot_picks": 1,
+    "reputation": {},
+    "tags": [
+     "act3"
+    ],
+    "board": "talia_board",
+    "track": "main",
+    "show_locked": true,
+    "closed_text": "Sever the Marrow Conduits first.",
+    "rec_level": 12
+   },
+   "world": "sunk_ward"
+  },
+  {
+   "op": "upsert",
+   "kind": "vignettes",
+   "entry": {
+    "id": "vg_ending_a",
+    "name": "Black-Iron Severance",
+    "music": "story_goodbye",
+    "frame": "#0a0b10",
+    "skippable": true,
+    "once": false,
+    "cards": [
+     {
+      "style": "title",
+      "title": "BLACK-IRON SEVERANCE",
+      "text": "The Slumbering Root dies cold beneath Cinderreach. The Perpetual Ash-Shroud endures, and no child will ever be tithed again."
+     }
+    ]
+   },
+   "world": "sunk_ward"
+  },
+  {
+   "op": "upsert",
+   "kind": "vignettes",
+   "entry": {
+    "id": "vg_ending_b",
+    "name": "The Living Conduit",
+    "music": "story_goodbye",
+    "frame": "#0a0b10",
+    "skippable": true,
+    "once": false,
+    "cards": [
+     {
+      "style": "title",
+      "title": "THE LIVING CONDUIT",
+      "text": "The grafted wardens bind the titan's sleep without child blood. Warmth endures under the unbroken Ash-Shroud\u2014at a vigil with no end."
+     }
+    ]
+   },
+   "world": "sunk_ward"
+  },
+  {
+   "op": "upsert",
+   "kind": "vignettes",
+   "entry": {
+    "id": "vg_ending_c",
+    "name": "Stone Martyrdom",
+    "music": "story_goodbye",
+    "frame": "#0a0b10",
+    "skippable": true,
+    "once": false,
+    "cards": [
+     {
+      "style": "title",
+      "title": "STONE MARTYRDOM",
+      "text": "Four black-stone pillars lock the waking abyss in silence. Above them, Cinderreach breathes on under the unbroken Ash-Shroud."
+     }
+    ]
+   },
+   "world": "sunk_ward"
+  },
+  {
+   "op": "upsert",
+   "kind": "endings",
+   "entry": {
+    "id": "ending_a_severance",
+    "name": "Black-Iron Severance",
+    "title": "Ending A: Black-Iron Severance",
+    "tone": "calm",
+    "art": "vg_ending_a",
+    "requires_flags": [],
+    "requires_meter": [
+     {
+      "id": "doctrine",
+      "op": "<=",
+      "value": 40
+     }
+    ],
+    "epilogue_paragraphs": [
+     "Berek drives the quenched black-iron spikes into the Dreaming Core's brainstem. A single deafening crack rolls through the basalt, and the Slumbering Root dies cold.",
+     "The Red Tithing and the Lullaby Houses end forever. Every installed bone-pin petrifies harmlessly, raw marrow dries up across Cinderreach, and geothermal vents cool into a bitter soot-winter.",
+     "Above the chimneys, the Perpetual Ash-Shroud does not part\u2014but the survivors rebuild Cinderreach by honest iron, tallow, and sweat alone."
+    ],
+    "world_outcomes": [
+     {
+      "flag": "sunk_ward.lucan_rescued",
+      "value": true,
+      "text_if_true": "Lucan returns to Berek's Hearth, tending the quenched iron fires for a generation that knows no Tithing.",
+      "text_if_false": "Berek keeps an extra hammer hanging by the cold forge for an apprentice who never made it home."
+     },
+     {
+      "flag": "sunk_ward.wren_rescued",
+      "value": true,
+      "text_if_true": "Wren grows up free beneath Talia's Basin rafters, carrying chalk messages instead of ward brands.",
+      "text_if_false": "The viaduct decoy wagon's empty chains remain a warning on Talia's cipher wall."
+     },
+     {
+      "flag": "sunk_ward.ivo_rescued",
+      "value": true,
+      "text_if_true": "Ivo and Widow Varka turn the Sluice Undercroft into a free ward clinic and trade dock.",
+      "text_if_false": "The Water-Lock Basin stays quiet, its chalk marks fading into damp brick."
+     },
+     {
+      "flag": "pk6.chorus_halved",
+      "value": true,
+      "text_if_true": "The Awakening Chorus's bone-forks fall silent across the Mantle Fissure.",
+      "text_if_false": "Faint resonant chimes still echo up the deep shafts on winter nights."
+     }
+    ],
+    "member_fates_template": {
+     "track": "calcification",
+     "member": "{name} endured under the Ash-Shroud ({stage}).",
+     "departed": "{name} is remembered on the Sluice wall ({cause}).",
+     "causes": {
+      "stayed": "{name} held the Slag Gate winch so the cell could escape.",
+      "story": "{name} turned to black stone holding the Mantle Fissure shut.",
+      "calcified": "{name} crossed Terminal Drift in service to Cinderreach."
+     }
+    }
+   },
+   "world": "sunk_ward"
+  },
+  {
+   "op": "upsert",
+   "kind": "endings",
+   "entry": {
+    "id": "ending_b_conduit",
+    "name": "The Living Conduit",
+    "title": "Ending B: The Living Conduit",
+    "tone": "warn",
+    "art": "vg_ending_b",
+    "requires_flags": [],
+    "requires_meter": [
+     {
+      "id": "doctrine",
+      "op": ">=",
+      "value": 41
+     }
+    ],
+    "epilogue_paragraphs": [
+     "Chirurgeon Sabina binds refined bone-pins into the Core's crown, turning willing grafted wardens into living regulators of the Slumbering Root's dreams.",
+     "Geothermal warmth and marrow medicine survive across Cinderreach without another child ever stepping into a Lullaby House.",
+     "The Perpetual Ash-Shroud stays unbroken overhead, while far below the city the immortal wardens keep their silent, calcifying vigil."
+    ],
+    "world_outcomes": [
+     {
+      "flag": "sunk_ward.lucan_rescued",
+      "value": true,
+      "text_if_true": "Lucan returns to Berek's Hearth, tending the quenched iron fires for a generation that knows no Tithing.",
+      "text_if_false": "Berek keeps an extra hammer hanging by the cold forge for an apprentice who never made it home."
+     },
+     {
+      "flag": "sunk_ward.wren_rescued",
+      "value": true,
+      "text_if_true": "Wren grows up free beneath Talia's Basin rafters, carrying chalk messages instead of ward brands.",
+      "text_if_false": "The viaduct decoy wagon's empty chains remain a warning on Talia's cipher wall."
+     },
+     {
+      "flag": "sunk_ward.ivo_rescued",
+      "value": true,
+      "text_if_true": "Ivo and Widow Varka turn the Sluice Undercroft into a free ward clinic and trade dock.",
+      "text_if_false": "The Water-Lock Basin stays quiet, its chalk marks fading into damp brick."
+     },
+     {
+      "flag": "pk6.chorus_halved",
+      "value": true,
+      "text_if_true": "The Awakening Chorus's bone-forks fall silent across the Mantle Fissure.",
+      "text_if_false": "Faint resonant chimes still echo up the deep shafts on winter nights."
+     }
+    ],
+    "member_fates_template": {
+     "track": "calcification",
+     "member": "{name} endured under the Ash-Shroud ({stage}).",
+     "departed": "{name} is remembered on the Sluice wall ({cause}).",
+     "causes": {
+      "stayed": "{name} held the Slag Gate winch so the cell could escape.",
+      "story": "{name} turned to black stone holding the Mantle Fissure shut.",
+      "calcified": "{name} crossed Terminal Drift in service to Cinderreach."
+     }
+    }
+   },
+   "world": "sunk_ward"
+  },
+  {
+   "op": "upsert",
+   "kind": "endings",
+   "entry": {
+    "id": "ending_c_martyrdom",
+    "name": "Stone Martyrdom",
+    "title": "Ending C: Stone Martyrdom",
+    "tone": "danger",
+    "art": "vg_ending_c",
+    "requires_flags": [],
+    "requires_meter": [],
+    "epilogue_paragraphs": [
+     "Inside the ruptured caldera, the active strike team channels a final ossification surge straight through the wounded Dreaming Core.",
+     "Both the leviathan and the operatives petrify into towering black-stone pillars propping up the vault of Cinderreach, ending the Great Tithing at the price of their own lives.",
+     "The Perpetual Ash-Shroud stays dark above the spires, and down in the Sluice Undercroft, Berek, Talia, and the surviving cell keep their bunks swept forever."
+    ],
+    "world_outcomes": [
+     {
+      "flag": "sunk_ward.lucan_rescued",
+      "value": true,
+      "text_if_true": "Lucan returns to Berek's Hearth, tending the quenched iron fires for a generation that knows no Tithing.",
+      "text_if_false": "Berek keeps an extra hammer hanging by the cold forge for an apprentice who never made it home."
+     },
+     {
+      "flag": "sunk_ward.wren_rescued",
+      "value": true,
+      "text_if_true": "Wren grows up free beneath Talia's Basin rafters, carrying chalk messages instead of ward brands.",
+      "text_if_false": "The viaduct decoy wagon's empty chains remain a warning on Talia's cipher wall."
+     },
+     {
+      "flag": "sunk_ward.ivo_rescued",
+      "value": true,
+      "text_if_true": "Ivo and Widow Varka turn the Sluice Undercroft into a free ward clinic and trade dock.",
+      "text_if_false": "The Water-Lock Basin stays quiet, its chalk marks fading into damp brick."
+     },
+     {
+      "flag": "pk6.chorus_halved",
+      "value": true,
+      "text_if_true": "The Awakening Chorus's bone-forks fall silent across the Mantle Fissure.",
+      "text_if_false": "Faint resonant chimes still echo up the deep shafts on winter nights."
+     }
+    ],
+    "member_fates_template": {
+     "track": "calcification",
+     "member": "{name} endured under the Ash-Shroud ({stage}).",
+     "departed": "{name} is remembered on the Sluice wall ({cause}).",
+     "causes": {
+      "stayed": "{name} held the Slag Gate winch so the cell could escape.",
+      "story": "{name} turned to black stone holding the Mantle Fissure shut.",
+      "calcified": "{name} crossed Terminal Drift in service to Cinderreach."
+     }
+    }
+   },
+   "world": "sunk_ward"
+  },
+  {
+   "op": "upsert",
+   "kind": "dialogues",
+   "entry": {
+    "id": "dlg_malachi_chorus",
+    "name": "Brother Malachi at the Chasm",
+    "speaker": "brother_malachi",
+    "start": "n0",
+    "nodes": [
+     {
+      "id": "n0",
+      "text": "Brother Malachi steadies a cracked pressure-gauge. \"Ulric guards the twin brass conduits ahead. And Ysolde's Chorus sings across the rift\u2014if your cell walks the Flesh-Broker path, she will listen to me instead of fighting.\"",
+      "choices": [
+       {
+        "text": "Have Malachi mediate with Cantor Ysolde (Flesh-Broker Doctrine >= +41).",
+        "to": "mediated",
+        "requires": [
+         {
+          "key": "meter.doctrine",
+          "op": ">=",
+          "value": 41
+         }
+        ],
+        "unless": [
+         {
+          "key": "pk6.chorus_halved",
+          "value": true
+         }
+        ],
+        "effects": [
+         {
+          "effect": "set_flag",
+          "key": "pk6.chorus_halved",
+          "value": true
+         },
+         {
+          "effect": "set_flag",
+          "key": "sunk_ward.ysolde_mediated",
+          "value": true
+         }
+        ]
+       },
+       {
+        "text": "We will cut Ulric's conduits first.",
+        "to": "bye"
+       }
+      ]
+     },
+     {
+      "id": "mediated",
+      "text": "\"It is done. Ysolde bends the bone-forks toward Othemar's Altar. The Mantle's hum drops to half.\"",
+      "end": true
+     },
+     {
+      "id": "bye",
+      "text": "\"Mind your Tallow down here, and finish any errands before you step onto the High Altar.\"",
+      "end": true
+     }
+    ]
+   },
+   "world": "sunk_ward"
+  },
+  {
+   "op": "upsert",
+   "kind": "characters",
+   "entry": {
+    "id": "brother_malachi",
+    "dialogue": "dlg_malachi_chorus"
+   },
+   "world": "sunk_ward",
+   "fields": [
+    "dialogue"
+   ]
+  },
+  {
+   "op": "upsert",
+   "kind": "dialogues",
+   "entry": {
+    "id": "dlg_core_ending_choice",
+    "name": "The Fate of Cinderreach",
+    "speaker": "berek_dorn",
+    "start": "n0",
+    "nodes": [
+     {
+      "id": "n0",
+      "text": "The Dreaming Core shudders wide open beneath the cracked High Altar, raw magma and grey ash swirling above Cinderreach's dark sky. The Perpetual Ash-Shroud does not part\u2014the choice is only how the city survives tonight.",
+      "choices": [
+       {
+        "text": "[Ending A] Black-Iron Severance \u2014 Drive Berek's black-iron spikes into the Core's brainstem (Doctrine <= +40).",
+        "to": "end_a",
+        "requires": [
+         {
+          "key": "meter.doctrine",
+          "op": "<=",
+          "value": 40
+         }
+        ],
+        "effects": [
+         {
+          "effect": "set_flag",
+          "key": "sunk_ward.ending_chosen",
+          "value": "A"
+         },
+         {
+          "effect": "end",
+          "kind": "ending",
+          "ending": "ending_a_severance"
+         }
+        ]
+       },
+       {
+        "text": "[Ending B] The Living Conduit \u2014 Bind grafted wardens into the Core's crown with Sabina (Flesh-Broker Doctrine >= +41).",
+        "to": "end_b",
+        "requires": [
+         {
+          "key": "meter.doctrine",
+          "op": ">=",
+          "value": 41
+         }
+        ],
+        "effects": [
+         {
+          "effect": "set_flag",
+          "key": "sunk_ward.ending_chosen",
+          "value": "B"
+         },
+         {
+          "effect": "end",
+          "kind": "ending",
+          "ending": "ending_b_conduit"
+         }
+        ]
+       },
+       {
+        "text": "[Ending C] Stone Martyrdom \u2014 Channel a final ossification surge from inside the Core (always open).",
+        "to": "end_c",
+        "effects": [
+         {
+          "effect": "set_flag",
+          "key": "sunk_ward.ending_chosen",
+          "value": "C"
+         },
+         {
+          "effect": "end",
+          "kind": "ending",
+          "ending": "ending_c_martyrdom"
+         }
+        ]
+       }
+      ]
+     },
+     {
+      "id": "end_a",
+      "text": "Berek slams the quenched black-iron spike home. The rumble dies forever.",
+      "end": true
+     },
+     {
+      "id": "end_b",
+      "text": "Sabina locks the refined pins into the crown. The titan exhales and sleeps.",
+      "end": true
+     },
+     {
+      "id": "end_c",
+      "text": "Grey stone climbs your arms and holds the ceiling of the world upright.",
+      "end": true
+     }
+    ]
+   },
+   "world": "sunk_ward"
+  },
+  {
+   "op": "upsert",
+   "kind": "sequences",
+   "entry": {
+    "id": "seq_act3_climax",
+    "name": "Descent to the Dreaming Core",
+    "steps": [
+     {
+      "kind": "camp_prep",
+      "text": "Othemar lies dead, and the High Altar floor splits open above the waking Core. Beyond this lip there is no return to the Sluice. Rest once, repair gear, and prepare pouches.",
+      "keeper": "berek_dorn"
+     },
+     {
+      "kind": "fight",
+      "encounter": "enc_act3_06",
+      "on_lost": "retry",
+      "on_fled": "retry",
+      "retry_day_cost": 2,
+      "echo_fallen": true,
+      "music": "boss"
+     },
+     {
+      "kind": "end"
+     }
+    ],
+    "tags": [
+     "act3",
+     "climax"
+    ]
+   },
+   "world": "sunk_ward"
+  },
+  {
+   "op": "upsert",
+   "kind": "triggers",
+   "entry": {
+    "id": "t_a3_m1_won",
+    "name": "Survey Outpost cleared",
+    "on": "battle",
+    "encounter": "enc_act3_01",
+    "outcome": "won",
+    "location": "",
+    "when": [],
+    "once": true,
+    "effects": [
+     {
+      "effect": "set_flag",
+      "key": "sunk_ward.a3_m1_done",
+      "value": true
+     }
+    ],
+    "then": [
+     {
+      "dialogue": "dlg_malachi_chorus",
+      "speaker": "brother_malachi"
+     }
+    ],
+    "tags": [
+     "act3"
+    ]
+   },
+   "world": "sunk_ward"
+  },
+  {
+   "op": "upsert",
+   "kind": "triggers",
+   "entry": {
+    "id": "t_a3_m2_won",
+    "name": "Marrow Conduits severed",
+    "on": "battle",
+    "encounter": "enc_act3_02",
+    "outcome": "won",
+    "location": "",
+    "when": [],
+    "once": true,
+    "effects": [
+     {
+      "effect": "set_flag",
+      "key": "sunk_ward.a3_m2_done",
+      "value": true
+     },
+     {
+      "effect": "meter_add",
+      "meter": "doom_clock",
+      "delta": 2
+     }
+    ],
+    "then": [],
+    "tags": [
+     "act3"
+    ]
+   },
+   "world": "sunk_ward"
+  },
+  {
+   "op": "upsert",
+   "kind": "triggers",
+   "entry": {
+    "id": "t_a3_m3_won",
+    "name": "Chorus Spire silenced",
+    "on": "battle",
+    "encounter": "enc_act3_03",
+    "outcome": "won",
+    "location": "",
+    "when": [],
+    "once": true,
+    "effects": [
+     {
+      "effect": "set_flag",
+      "key": "sunk_ward.a3_m3_done",
+      "value": true
+     },
+     {
+      "effect": "set_flag",
+      "key": "pk6.chorus_halved",
+      "value": true
+     }
+    ],
+    "then": [],
+    "tags": [
+     "act3"
+    ]
+   },
+   "world": "sunk_ward"
+  },
+  {
+   "op": "upsert",
+   "kind": "triggers",
+   "entry": {
+    "id": "t_a3_m4_won",
+    "name": "Silent Ossuary resolved",
+    "on": "battle",
+    "encounter": "enc_act3_04",
+    "outcome": "won",
+    "location": "",
+    "when": [],
+    "once": true,
+    "effects": [
+     {
+      "effect": "set_flag",
+      "key": "sunk_ward.a3_m4_done",
+      "value": true
+     },
+     {
+      "effect": "give",
+      "items": {
+       "nemeths_warded_cassock": 1,
+       "transcendent_relic": 1
+      }
+     }
+    ],
+    "then": [],
+    "tags": [
+     "act3"
+    ]
+   },
+   "world": "sunk_ward"
+  },
+  {
+   "op": "upsert",
+   "kind": "triggers",
+   "entry": {
+    "id": "t_a3_m5_won",
+    "name": "Arch-Prelate Othemar falls \u2014 High Altar cracks",
+    "on": "battle",
+    "encounter": "enc_act3_05",
+    "outcome": "won",
+    "location": "",
+    "when": [],
+    "once": true,
+    "effects": [
+     {
+      "effect": "set_flag",
+      "key": "sunk_ward.a3_m5_done",
+      "value": true
+     },
+     {
+      "effect": "sequence",
+      "sequence": "seq_act3_climax"
+     }
+    ],
+    "then": [],
+    "tags": [
+     "act3"
+    ]
+   },
+   "world": "sunk_ward"
+  },
+  {
+   "op": "upsert",
+   "kind": "triggers",
+   "entry": {
+    "id": "t_a3_m6_won",
+    "name": "The Dreaming Core yields \u2014 choose Cinderreach's fate",
+    "on": "battle",
+    "encounter": "enc_act3_06",
+    "outcome": "won",
+    "location": "",
+    "when": [],
+    "once": true,
+    "effects": [
+     {
+      "effect": "set_flag",
+      "key": "sunk_ward.a3_m6_done",
+      "value": true
+     }
+    ],
+    "then": [
+     {
+      "dialogue": "dlg_core_ending_choice",
+      "speaker": "berek_dorn"
+     }
+    ],
+    "tags": [
+     "act3"
+    ]
+   },
+   "world": "sunk_ward"
+  }
+ ]
+}

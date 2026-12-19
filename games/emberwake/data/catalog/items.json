@@ -4137,6 +4137,73 @@
 			"icon_id": "",
 			"starter_stash": false,
 			"max_stack": 1
+		},
+		{
+			"id": "nemeths_warded_cassock",
+			"name": "Nemeth's Warded Cassock",
+			"family": "heavy",
+			"rarity": "RARE",
+			"weight": 6.0,
+			"value": 0,
+			"description": "Lead-lined inquisitorial vestments stripped from Prelate Nemeth (+2 CONS, +20% bleed & poison resist).",
+			"damage_type": "",
+			"icon_id": "",
+			"starter_stash": false,
+			"special": true,
+			"special_note": "Relic: never sold.",
+			"slot": "BODY",
+			"modifiers": [
+				{
+					"kind": "stat_bonus",
+					"stat": "CONS",
+					"value": 2
+				},
+				{
+					"kind": "effect",
+					"effect": {
+						"type": "resist",
+						"status": "bleed",
+						"value": 20
+					}
+				},
+				{
+					"kind": "effect",
+					"effect": {
+						"type": "resist",
+						"status": "poison",
+						"value": 20
+					}
+				}
+			],
+			"tiers": []
+		},
+		{
+			"id": "transcendent_relic",
+			"name": "Founder's Transcendent Relic",
+			"family": "accessory",
+			"rarity": "RARE",
+			"weight": 0.2,
+			"value": 0,
+			"description": "Sanctified keepsake recovered in the Silent Ossuary (+3 STR, +3 CONS).",
+			"damage_type": "",
+			"icon_id": "",
+			"starter_stash": false,
+			"special": true,
+			"special_note": "Relic: never sold.",
+			"slot": "ACCESSORY_1",
+			"modifiers": [
+				{
+					"kind": "stat_bonus",
+					"stat": "STR",
+					"value": 3
+				},
+				{
+					"kind": "stat_bonus",
+					"stat": "CONS",
+					"value": 3
+				}
+			],
+			"tiers": []
 		}
 	]
 }

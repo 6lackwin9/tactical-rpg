@@ -1142,6 +1142,232 @@
 			"show_locked": true,
 			"closed_text": "Reach the Tallow Reservoir.",
 			"rec_level": 9
+		},
+		{
+			"id": "q_a3_m1",
+			"name": "3.1 Conduit Survey Outpost",
+			"description": "Clear the overrun Clerisy survey scaffold in Weeping Basalt Chasm and rescue Brother Malachi.",
+			"giver": "",
+			"faction": "",
+			"region": "mantle_fissure",
+			"requires": [],
+			"steps": [
+				{
+					"text": "3.1 Conduit Survey Outpost",
+					"location": "weeping_basalt_chasm",
+					"encounter": "enc_act3_01"
+				}
+			],
+			"reward": "Rescues Brother Malachi and opens routes to the Conduits, Chorus Spire, and Ossuary.",
+			"template": "a1_main_raid",
+			"turn_in": "talia_rusk",
+			"requires_flags": [
+				{
+					"key": "campaign.act",
+					"op": ">=",
+					"value": 3
+				}
+			],
+			"complete_flags": [
+				{
+					"key": "sunk_ward.a3_m1_turned_in",
+					"value": true
+				}
+			],
+			"auto_start": false,
+			"links": {},
+			"variants": [],
+			"loot_pool": [],
+			"loot_picks": 1,
+			"reputation": {},
+			"tags": [
+				"act3"
+			],
+			"board": "talia_board",
+			"track": "main",
+			"show_locked": true,
+			"closed_text": "Claim the Key of the Mantle Chasm first.",
+			"rec_level": 11
+		},
+		{
+			"id": "q_a3_m2",
+			"name": "3.2 The Marrow Conduits",
+			"description": "Defeat Warden-Inquisitor Ulric and sever the twin Fourth-Kiln brass conduits (+2 days to the Great Tithing clock).",
+			"giver": "",
+			"faction": "",
+			"region": "mantle_fissure",
+			"requires": [],
+			"steps": [
+				{
+					"text": "3.2 The Marrow Conduits",
+					"location": "marrow_conduits",
+					"encounter": "enc_act3_02"
+				}
+			],
+			"reward": "+2 days on the Great Tithing clock; opens the High Altar approach.",
+			"template": "a1_main_raid",
+			"turn_in": "talia_rusk",
+			"requires_flags": [
+				{
+					"key": "sunk_ward.a3_m1_done",
+					"value": true
+				}
+			],
+			"complete_flags": [
+				{
+					"key": "sunk_ward.a3_m2_turned_in",
+					"value": true
+				}
+			],
+			"auto_start": false,
+			"links": {},
+			"variants": [],
+			"loot_pool": [],
+			"loot_picks": 1,
+			"reputation": {},
+			"tags": [
+				"act3"
+			],
+			"board": "talia_board",
+			"track": "main",
+			"show_locked": true,
+			"closed_text": "Clear the Survey Outpost first.",
+			"rec_level": 11
+		},
+		{
+			"id": "q_a3_m3",
+			"name": "3.3 The Chorus Spire (Optional)",
+			"description": "Resolve Cantor Ysolde's Awakening Chorus before crossing the High Altar to halve Act 3 Mantle Resonance.",
+			"giver": "",
+			"faction": "",
+			"region": "mantle_fissure",
+			"requires": [],
+			"steps": [
+				{
+					"text": "3.3 The Chorus Spire (Optional)",
+					"location": "chorus_spire",
+					"encounter": "enc_act3_03"
+				}
+			],
+			"reward": "Halves Act 3 Mantle Resonance (+15 -> +8 Strain).",
+			"template": "a1_main_raid",
+			"turn_in": "talia_rusk",
+			"requires_flags": [
+				{
+					"key": "sunk_ward.a3_m1_done",
+					"value": true
+				}
+			],
+			"complete_flags": [
+				{
+					"key": "pk6.chorus_halved",
+					"value": true
+				}
+			],
+			"auto_start": false,
+			"links": {},
+			"variants": [],
+			"loot_pool": [],
+			"loot_picks": 1,
+			"reputation": {},
+			"tags": [
+				"act3"
+			],
+			"board": "talia_board",
+			"track": "side",
+			"show_locked": true,
+			"closed_text": "Speak with Brother Malachi at the Survey Outpost first.",
+			"rec_level": 11
+		},
+		{
+			"id": "q_a3_m4",
+			"name": "3.4 The Silent Ossuary (Optional)",
+			"description": "Confront Prelate Nemeth and free your fallen Crucible comrade before crossing the High Altar.",
+			"giver": "",
+			"faction": "",
+			"region": "mantle_fissure",
+			"requires": [],
+			"steps": [
+				{
+					"text": "3.4 The Silent Ossuary (Optional)",
+					"location": "silent_ossuary",
+					"encounter": "enc_act3_04"
+				}
+			],
+			"reward": "Nemeth's Warded Cassock and the Founder's Transcendent Relic.",
+			"template": "a1_main_raid",
+			"turn_in": "talia_rusk",
+			"requires_flags": [
+				{
+					"key": "sunk_ward.a3_m1_done",
+					"value": true
+				}
+			],
+			"complete_flags": [
+				{
+					"key": "sunk_ward.a3_m4_turned_in",
+					"value": true
+				}
+			],
+			"auto_start": false,
+			"links": {},
+			"variants": [],
+			"loot_pool": [],
+			"loot_picks": 1,
+			"reputation": {},
+			"tags": [
+				"act3"
+			],
+			"board": "talia_board",
+			"track": "side",
+			"show_locked": true,
+			"closed_text": "Reach the Mantle Fissure first.",
+			"rec_level": 12
+		},
+		{
+			"id": "q_a3_m5",
+			"name": "3.5 The High Altar (Point of No Return)",
+			"description": "Slay Arch-Prelate Othemar to halt the Great Tithing and descend to the Dreaming Core. Optional Act 3 jobs close once begun.",
+			"giver": "",
+			"faction": "",
+			"region": "mantle_fissure",
+			"requires": [],
+			"steps": [
+				{
+					"text": "3.5 The High Altar (Point of No Return)",
+					"location": "high_altar",
+					"encounter": "enc_act3_05"
+				}
+			],
+			"reward": "Halts the Great Tithing and leads directly to the Altar-lip camp prep and Dreaming Core climax.",
+			"template": "a1_main_raid",
+			"turn_in": "talia_rusk",
+			"requires_flags": [
+				{
+					"key": "sunk_ward.a3_m2_done",
+					"value": true
+				}
+			],
+			"complete_flags": [
+				{
+					"key": "sunk_ward.a3_m5_turned_in",
+					"value": true
+				}
+			],
+			"auto_start": false,
+			"links": {},
+			"variants": [],
+			"loot_pool": [],
+			"loot_picks": 1,
+			"reputation": {},
+			"tags": [
+				"act3"
+			],
+			"board": "talia_board",
+			"track": "main",
+			"show_locked": true,
+			"closed_text": "Sever the Marrow Conduits first.",
+			"rec_level": 12
 		}
 	]
 }
