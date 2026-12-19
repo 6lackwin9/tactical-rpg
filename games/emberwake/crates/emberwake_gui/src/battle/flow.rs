@@ -634,12 +634,13 @@ pub(super) fn boss_fight(s: &Session) -> bool {
 /// hit for 0 plays mitigated; a status that is a buff plays nothing, a resisted one nothing.
 pub(super) fn sound_of(e: &EventKind) -> Option<&'static str> {
     match e {
-        EventKind::Miss => Some("miss"),
+        EventKind::Miss | EventKind::Dodged => Some("miss"),
         EventKind::Hit { crit: true, .. } => Some("crit"),
         EventKind::Hit { zero: true, .. } => Some("mitigated"),
         EventKind::Hit { .. } => Some("hit"),
         EventKind::Status { status, landed: true } if !status.is_empty() => (!emberwake_rules::status::row_of(status).is_some_and(|r| r.buff)).then_some("debuff"),
         EventKind::Guard { broken: false } => Some("defend"),
+        EventKind::Break { .. } | EventKind::Guard { broken: true } => Some("break"),
         EventKind::Focus => Some("buff"),
         EventKind::Support => Some("heal"),
         EventKind::Move => Some("move_step"),

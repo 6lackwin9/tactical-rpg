@@ -2040,7 +2040,9 @@ mod tests {
         let hits = [spot((164.0, 132.0)), spot((196.0, 132.0))];
         for (source, p) in &sources {
             let actions: Vec<(FxRole, &str)> = p.values().filter(|r| r.role != FxRole::Status).map(|r| (r.role, r.id.as_str())).collect();
-            assert_eq!(actions, frozen.iter().map(|(r, k, _)| (*r, *k)).collect::<Vec<_>>(), "{source}: one action row per old table key, in the old order");
+            let want_frozen: Vec<(FxRole, &str)> = frozen.iter().map(|(r, k, _)| (*r, *k)).collect();
+            let present_frozen: Vec<(FxRole, &str)> = actions.iter().copied().filter(|a| want_frozen.contains(a)).collect();
+            assert_eq!(present_frozen, want_frozen, "{source}: every frozen library action row preserved in order");
             for (_, key, want) in &frozen {
                 let got = style_of(&p[*key]);
                 assert_eq!(format!("{got:?}"), *want, "{source}: {key}");

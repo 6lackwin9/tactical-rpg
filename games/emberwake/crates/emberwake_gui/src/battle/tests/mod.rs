@@ -787,18 +787,18 @@ fn log_lines_pick_their_sounds() {
     assert_eq!(sound_of(&E::Hit { crit: true, zero: true }), Some("crit"), "a crit for 0 is a crit");
     assert_eq!(sound_of(&E::Hit { crit: false, zero: true }), Some("mitigated"));
     assert_eq!(sound_of(&E::Miss), Some("miss"));
-    assert_eq!(sound_of(&E::Dodged), None);
+    assert_eq!(sound_of(&E::Dodged), Some("miss"));
     assert_eq!(sound_of(&status("poison", true)), Some("debuff"));
     assert_eq!(sound_of(&status("poison", false)), None, "resisted");
     assert_eq!(sound_of(&status("haste", true)), None, "a buff");
     assert_eq!(sound_of(&status("", false)), None, "no roll");
     assert_eq!(sound_of(&E::LostBlock { status: "stun".into() }), None);
     assert_eq!(sound_of(&E::Guard { broken: false }), Some("defend"));
-    assert_eq!(sound_of(&E::Guard { broken: true }), None);
+    assert_eq!(sound_of(&E::Guard { broken: true }), Some("break"));
     assert_eq!(sound_of(&E::Focus), Some("buff"));
     assert_eq!(sound_of(&E::Support), Some("heal"));
     assert_eq!(sound_of(&E::Move), Some("move_step"));
-    assert_eq!(sound_of(&E::Break { unit: 0 }), None);
+    assert_eq!(sound_of(&E::Break { unit: 0 }), Some("break"));
 }
 
 /// FX1-L1: plays the ambush step by step (the party on the aggressive preset) until a single step leaves a pending

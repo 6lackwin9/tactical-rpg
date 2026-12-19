@@ -1000,7 +1000,7 @@
 			"keystone": "polearm_cordon",
 			"durability": 40,
 			"art": "",
-			"fx": "slash"
+			"fx": "cleave"
 		},
 		{
 			"id": "scourge",
@@ -1090,7 +1090,7 @@
 			"keystone": "scourge_flay",
 			"durability": 40,
 			"art": "scourge",
-			"fx": "slash"
+			"fx": "bleed_cleave"
 		},
 		{
 			"id": "censer",
@@ -1174,7 +1174,7 @@
 			"keystone": "censer_pyre",
 			"durability": 40,
 			"art": "censer",
-			"fx": "slash"
+			"fx": "censer_flare"
 		},
 		{
 			"id": "bone_saw",
@@ -1258,7 +1258,7 @@
 			"keystone": "saw_dissect",
 			"durability": 40,
 			"art": "bone_saw",
-			"fx": "slash"
+			"fx": "bleed_cleave"
 		},
 		{
 			"id": "sprayer",
@@ -1345,7 +1345,7 @@
 			"keystone": "sprayer_deluge",
 			"durability": 40,
 			"art": "sprayer",
-			"fx": "arrow"
+			"fx": "caustic_spray"
 		},
 		{
 			"id": "graft",

@@ -1,1 +1,184 @@
-{"frame":[224,192],"foot":189,"painted":true,"clips":[{"id":"idle","frames":4,"ms":[220,220,220,220],"loop":true},{"id":"walk","frames":6,"ms":[110,110,110,110,110,110],"loop":true},{"id":"attack","frames":6,"ms":[110,140,90,140,130,130],"loop":false,"impact":3,"strike":2},{"id":"cast","frames":4,"ms":[140,160,180,150],"loop":false,"impact":2,"strike":1},{"id":"hurt","frames":2,"ms":[90,160],"loop":false},{"id":"death","frames":2,"ms":[160,800],"loop":false}]}
+{
+  "frame": [
+    224,
+    192
+  ],
+  "foot": 189,
+  "painted": true,
+  "clips": [
+    {
+      "id": "idle",
+      "frames": 4,
+      "ms": [
+        220,
+        220,
+        220,
+        220
+      ],
+      "loop": true
+    },
+    {
+      "id": "walk",
+      "frames": 6,
+      "ms": [
+        105,
+        105,
+        105,
+        105,
+        105,
+        105
+      ],
+      "loop": true
+    },
+    {
+      "id": "attack",
+      "frames": 6,
+      "ms": [
+        100,
+        145,
+        45,
+        135,
+        110,
+        100
+      ],
+      "loop": false,
+      "impact": 3,
+      "strike": 2
+    },
+    {
+      "id": "cast",
+      "frames": 4,
+      "ms": [
+        120,
+        150,
+        150,
+        130
+      ],
+      "loop": false,
+      "impact": 2,
+      "strike": 1
+    },
+    {
+      "id": "defend",
+      "frames": 3,
+      "ms": [
+        80,
+        120,
+        140
+      ],
+      "loop": false
+    },
+    {
+      "id": "idle_guarded",
+      "frames": 4,
+      "ms": [
+        200,
+        200,
+        200,
+        200
+      ],
+      "loop": true
+    },
+    {
+      "id": "hurt",
+      "frames": 3,
+      "ms": [
+        60,
+        110,
+        90
+      ],
+      "loop": false
+    },
+    {
+      "id": "death",
+      "frames": 3,
+      "ms": [
+        100,
+        150,
+        700
+      ],
+      "loop": false
+    },
+    {
+      "id": "dash",
+      "frames": 4,
+      "ms": [
+        65,
+        65,
+        65,
+        65
+      ],
+      "loop": true
+    },
+    {
+      "id": "windup",
+      "frames": 4,
+      "ms": [
+        90,
+        110,
+        180,
+        180
+      ],
+      "loop": true,
+      "loop_from": 2
+    },
+    {
+      "id": "windup_heavy",
+      "frames": 4,
+      "ms": [
+        100,
+        130,
+        170,
+        170
+      ],
+      "loop": true,
+      "loop_from": 2
+    },
+    {
+      "id": "windup_buff",
+      "frames": 4,
+      "ms": [
+        100,
+        120,
+        180,
+        180
+      ],
+      "loop": true,
+      "loop_from": 2
+    },
+    {
+      "id": "windup_debuff",
+      "frames": 4,
+      "ms": [
+        100,
+        120,
+        180,
+        180
+      ],
+      "loop": true,
+      "loop_from": 2
+    },
+    {
+      "id": "stagger",
+      "frames": 4,
+      "ms": [
+        60,
+        95,
+        115,
+        140
+      ],
+      "loop": false
+    },
+    {
+      "id": "dazed",
+      "frames": 4,
+      "ms": [
+        180,
+        180,
+        180,
+        180
+      ],
+      "loop": true
+    }
+  ]
+}
