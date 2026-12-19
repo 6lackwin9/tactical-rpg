@@ -204,6 +204,573 @@
 			],
 			"then": [],
 			"tags": []
+		},
+		{
+			"id": "t_act2_open",
+			"name": "Act 2 Slab & Hearth briefing",
+			"on": "enter",
+			"encounter": "",
+			"outcome": "any",
+			"location": "watch_ramparts",
+			"when": [
+				{
+					"key": "campaign.act",
+					"op": ">=",
+					"value": 2
+				}
+			],
+			"once": true,
+			"effects": [
+				{
+					"effect": "sequence",
+					"sequence": "seq_act2_open"
+				}
+			],
+			"then": [],
+			"tags": [
+				"act2"
+			]
+		},
+		{
+			"id": "t_a2_m1_won",
+			"name": "Gilded Boulevard breached",
+			"on": "battle",
+			"encounter": "enc_act2_01",
+			"outcome": "won",
+			"location": "",
+			"when": [],
+			"once": true,
+			"effects": [
+				{
+					"effect": "set_flag",
+					"key": "sunk_ward.a2_m1_done",
+					"value": true
+				}
+			],
+			"then": [],
+			"tags": [
+				"act2"
+			]
+		},
+		{
+			"id": "t_a2_m2_won",
+			"name": "Culling Stockades broken",
+			"on": "battle",
+			"encounter": "enc_act2_02",
+			"outcome": "won",
+			"location": "",
+			"when": [],
+			"once": true,
+			"effects": [
+				{
+					"effect": "set_flag",
+					"key": "sunk_ward.a2_m2_done",
+					"value": true
+				},
+				{
+					"effect": "set_flag",
+					"key": "sunk_ward.lucan_rescued",
+					"value": true
+				},
+				{
+					"effect": "set_flag",
+					"key": "pk2.masterwork_quest",
+					"value": true
+				},
+				{
+					"effect": "add_flag",
+					"key": "sunk_ward.saved_youths",
+					"delta": 3
+				},
+				{
+					"effect": "give",
+					"items": {
+						"black_iron_ingot": 1
+					}
+				},
+				{
+					"effect": "rescue",
+					"template": "cohort_bolt",
+					"count": 1
+				},
+				{
+					"effect": "rescue",
+					"template": "martyr_vanguard",
+					"count": 1
+				}
+			],
+			"then": [],
+			"tags": [
+				"act2"
+			]
+		},
+		{
+			"id": "t_a2_m3_won",
+			"name": "Tallow Reservoir ruptured",
+			"on": "battle",
+			"encounter": "enc_act2_03",
+			"outcome": "won",
+			"location": "",
+			"when": [],
+			"once": true,
+			"effects": [
+				{
+					"effect": "set_flag",
+					"key": "sunk_ward.a2_m3_done",
+					"value": true
+				},
+				{
+					"effect": "meter_add",
+					"meter": "alert",
+					"delta": -30
+				},
+				{
+					"effect": "give",
+					"supplies": 20
+				}
+			],
+			"then": [],
+			"tags": [
+				"act2"
+			]
+		},
+		{
+			"id": "t_a2_m4_won",
+			"name": "Chief Anatomist Lazar slain",
+			"on": "battle",
+			"encounter": "enc_act2_04",
+			"outcome": "won",
+			"location": "",
+			"when": [],
+			"once": true,
+			"effects": [
+				{
+					"effect": "set_flag",
+					"key": "sunk_ward.a2_m4_done",
+					"value": true
+				},
+				{
+					"effect": "give",
+					"items": {
+						"sabinas_prosector_crook": 1
+					}
+				},
+				{
+					"effect": "rescue",
+					"template": "martyr_acolyte",
+					"count": 1
+				},
+				{
+					"effect": "sequence",
+					"sequence": "seq_act2_debate4"
+				}
+			],
+			"then": [],
+			"tags": [
+				"act2"
+			]
+		},
+		{
+			"id": "t_a2_m5_won",
+			"name": "Grand Belltower silenced",
+			"on": "battle",
+			"encounter": "enc_act2_05",
+			"outcome": "won",
+			"location": "",
+			"when": [],
+			"once": true,
+			"effects": [
+				{
+					"effect": "set_flag",
+					"key": "sunk_ward.a2_m5_done",
+					"value": true
+				},
+				{
+					"effect": "set_flag",
+					"key": "pk6.belltower_cleared",
+					"value": true
+				}
+			],
+			"then": [],
+			"tags": [
+				"act2"
+			]
+		},
+		{
+			"id": "t_a2_m6_won",
+			"name": "Reliquary Crypts cleared",
+			"on": "battle",
+			"encounter": "enc_act2_06",
+			"outcome": "won",
+			"location": "",
+			"when": [],
+			"once": true,
+			"effects": [
+				{
+					"effect": "set_flag",
+					"key": "sunk_ward.a2_m6_done",
+					"value": true
+				},
+				{
+					"effect": "give",
+					"items": {
+						"key_of_the_mantle_chasm": 1
+					}
+				},
+				{
+					"effect": "sequence",
+					"sequence": "seq_act2_to_act3"
+				}
+			],
+			"then": [],
+			"tags": [
+				"act2"
+			]
+		},
+		{
+			"id": "t_a2_loy_kaelen",
+			"name": "Captain Vane falls",
+			"on": "battle",
+			"encounter": "enc_a2_loy_kaelen",
+			"outcome": "won",
+			"location": "",
+			"when": [],
+			"once": true,
+			"effects": [
+				{
+					"effect": "set_flag",
+					"key": "pk2.rite_warrior",
+					"value": true
+				},
+				{
+					"effect": "set_flag",
+					"key": "sunk_ward.loy_kaelen_done",
+					"value": true
+				},
+				{
+					"effect": "give",
+					"items": {
+						"deserters_kettle_helm": 1
+					}
+				}
+			],
+			"then": [],
+			"tags": [
+				"act2"
+			]
+		},
+		{
+			"id": "t_a2_loy_vesper",
+			"name": "Guild-Master Orlov falls",
+			"on": "battle",
+			"encounter": "enc_a2_loy_vesper",
+			"outcome": "won",
+			"location": "",
+			"when": [],
+			"once": true,
+			"effects": [
+				{
+					"effect": "set_flag",
+					"key": "pk2.rite_rogue",
+					"value": true
+				},
+				{
+					"effect": "set_flag",
+					"key": "sunk_ward.loy_vesper_done",
+					"value": true
+				},
+				{
+					"effect": "give",
+					"supplies": 10
+				}
+			],
+			"then": [],
+			"tags": [
+				"act2"
+			]
+		},
+		{
+			"id": "t_a2_loy_maren",
+			"name": "Scriptorium Vault unsealed",
+			"on": "battle",
+			"encounter": "enc_a2_loy_maren",
+			"outcome": "won",
+			"location": "",
+			"when": [],
+			"once": true,
+			"effects": [
+				{
+					"effect": "set_flag",
+					"key": "pk2.rite_priest",
+					"value": true
+				},
+				{
+					"effect": "set_flag",
+					"key": "sunk_ward.loy_maren_done",
+					"value": true
+				}
+			],
+			"then": [],
+			"tags": [
+				"act2"
+			]
+		},
+		{
+			"id": "t_a2_loy_hollis",
+			"name": "Wren rescued from convoy",
+			"on": "battle",
+			"encounter": "enc_a2_loy_hollis",
+			"outcome": "won",
+			"location": "",
+			"when": [],
+			"once": true,
+			"effects": [
+				{
+					"effect": "set_flag",
+					"key": "pk2.rite_ranger",
+					"value": true
+				},
+				{
+					"effect": "set_flag",
+					"key": "sunk_ward.wren_rescued",
+					"value": true
+				},
+				{
+					"effect": "set_flag",
+					"key": "sunk_ward.loy_hollis_done",
+					"value": true
+				},
+				{
+					"effect": "add_flag",
+					"key": "sunk_ward.saved_youths",
+					"delta": 1
+				}
+			],
+			"then": [],
+			"tags": [
+				"act2"
+			]
+		},
+		{
+			"id": "t_a2_loy_dunstan",
+			"name": "Foundry-Master Jessop slain",
+			"on": "battle",
+			"encounter": "enc_a2_loy_dunstan",
+			"outcome": "won",
+			"location": "",
+			"when": [],
+			"once": true,
+			"effects": [
+				{
+					"effect": "set_flag",
+					"key": "pk2.rite_brawler",
+					"value": true
+				},
+				{
+					"effect": "set_flag",
+					"key": "pk2.minor_quest",
+					"value": true
+				},
+				{
+					"effect": "set_flag",
+					"key": "sunk_ward.loy_dunstan_done",
+					"value": true
+				},
+				{
+					"effect": "give",
+					"items": {
+						"conduit_valve_blueprints": 1,
+						"black_iron_ingot": 1
+					}
+				}
+			],
+			"then": [],
+			"tags": [
+				"act2"
+			]
+		},
+		{
+			"id": "t_a2_loy_elyse",
+			"name": "Sedative Cisterns ruined",
+			"on": "battle",
+			"encounter": "enc_a2_loy_elyse",
+			"outcome": "won",
+			"location": "",
+			"when": [],
+			"once": true,
+			"effects": [
+				{
+					"effect": "set_flag",
+					"key": "pk2.rite_mage",
+					"value": true
+				},
+				{
+					"effect": "set_flag",
+					"key": "sunk_ward.loy_elyse_done",
+					"value": true
+				}
+			],
+			"then": [],
+			"tags": [
+				"act2"
+			]
+		},
+		{
+			"id": "t_a3_m1_won",
+			"name": "Survey Outpost cleared",
+			"on": "battle",
+			"encounter": "enc_act3_01",
+			"outcome": "won",
+			"location": "",
+			"when": [],
+			"once": true,
+			"effects": [
+				{
+					"effect": "set_flag",
+					"key": "sunk_ward.a3_m1_done",
+					"value": true
+				}
+			],
+			"then": [
+				{
+					"dialogue": "dlg_malachi_chorus",
+					"speaker": "brother_malachi"
+				}
+			],
+			"tags": [
+				"act3"
+			]
+		},
+		{
+			"id": "t_a3_m2_won",
+			"name": "Marrow Conduits severed",
+			"on": "battle",
+			"encounter": "enc_act3_02",
+			"outcome": "won",
+			"location": "",
+			"when": [],
+			"once": true,
+			"effects": [
+				{
+					"effect": "set_flag",
+					"key": "sunk_ward.a3_m2_done",
+					"value": true
+				},
+				{
+					"effect": "meter_add",
+					"meter": "doom_clock",
+					"delta": 2
+				}
+			],
+			"then": [],
+			"tags": [
+				"act3"
+			]
+		},
+		{
+			"id": "t_a3_m3_won",
+			"name": "Chorus Spire silenced",
+			"on": "battle",
+			"encounter": "enc_act3_03",
+			"outcome": "won",
+			"location": "",
+			"when": [],
+			"once": true,
+			"effects": [
+				{
+					"effect": "set_flag",
+					"key": "sunk_ward.a3_m3_done",
+					"value": true
+				},
+				{
+					"effect": "set_flag",
+					"key": "pk6.chorus_halved",
+					"value": true
+				}
+			],
+			"then": [],
+			"tags": [
+				"act3"
+			]
+		},
+		{
+			"id": "t_a3_m4_won",
+			"name": "Silent Ossuary resolved",
+			"on": "battle",
+			"encounter": "enc_act3_04",
+			"outcome": "won",
+			"location": "",
+			"when": [],
+			"once": true,
+			"effects": [
+				{
+					"effect": "set_flag",
+					"key": "sunk_ward.a3_m4_done",
+					"value": true
+				},
+				{
+					"effect": "give",
+					"items": {
+						"nemeths_warded_cassock": 1,
+						"transcendent_relic": 1
+					}
+				}
+			],
+			"then": [],
+			"tags": [
+				"act3"
+			]
+		},
+		{
+			"id": "t_a3_m5_won",
+			"name": "Arch-Prelate Othemar falls — High Altar cracks",
+			"on": "battle",
+			"encounter": "enc_act3_05",
+			"outcome": "won",
+			"location": "",
+			"when": [],
+			"once": true,
+			"effects": [
+				{
+					"effect": "set_flag",
+					"key": "sunk_ward.a3_m5_done",
+					"value": true
+				},
+				{
+					"effect": "sequence",
+					"sequence": "seq_act3_climax"
+				}
+			],
+			"then": [],
+			"tags": [
+				"act3"
+			]
+		},
+		{
+			"id": "t_a3_m6_won",
+			"name": "The Dreaming Core yields — choose Cinderreach's fate",
+			"on": "battle",
+			"encounter": "enc_act3_06",
+			"outcome": "won",
+			"location": "",
+			"when": [],
+			"once": true,
+			"effects": [
+				{
+					"effect": "set_flag",
+					"key": "sunk_ward.a3_m6_done",
+					"value": true
+				}
+			],
+			"then": [
+				{
+					"dialogue": "dlg_core_ending_choice",
+					"speaker": "berek_dorn"
+				}
+			],
+			"tags": [
+				"act3"
+			]
 		}
 	]
 }

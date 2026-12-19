@@ -7,6 +7,8 @@
 mod act1_hooks;
 #[path = "suite/act1_story.rs"]
 mod act1_story;
+#[path = "suite/act23_walkthrough.rs"]
+mod act23_walkthrough;
 #[path = "suite/auto_plan_cages.rs"]
 mod auto_plan_cages;
 #[path = "suite/big_units.rs"]

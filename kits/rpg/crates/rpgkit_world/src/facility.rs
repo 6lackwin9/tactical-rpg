@@ -71,11 +71,54 @@ pub fn next(gs: &GameState, fac: &Dict) -> Option<FacilityLevel> {
     level_row(fac, now + 1)
 }
 
+/// PR7-18: whether facility effect `fx`'s optional `requires_flags` hold now.
+pub fn effect_active(gs: &GameState, fx: &Dict) -> bool {
+    match fx.get("requires_flags") {
+        Some(cond) => quest::all_hold(gs, cond),
+        None => true,
+    }
+}
+
+/// PR7-18: the factor in percent on `scrap_cost` for upgrading facility `fqid` (100 = none).
+pub fn upgrade_pct(d: &Data, gs: &GameState, fqid: &str) -> i64 {
+    if facilities(d, gs).is_empty() {
+        return 100;
+    }
+    let id_only = fqid.split_once(':').map_or(fqid, |(_, id)| id);
+    let all = effects_with_facility(d, gs);
+    pct_of(
+        all.iter()
+            .filter(|(fac_qid, _, fx)| {
+                if json::s(fx, "effect") != f::FX_UPGRADE_PCT {
+                    return false;
+                }
+                let target = json::s(fx, "facility");
+                if target.is_empty() {
+                    fac_qid == fqid
+                } else {
+                    target == fqid || target == id_only || d.resolve(&gs.world_id, FACILITIES_KIND, &target).get("_qid").and_then(Value::as_str) == Some(fqid)
+                }
+            })
+            .map(|(_, _, fx)| fx),
+    )
+}
+
+/// PR7-18: the effective purse cost to buy level `lv` of facility `fqid` after any active `upgrade_pct` discounts.
+pub fn upgrade_cost(d: &Data, gs: &GameState, fqid: &str, lv: &FacilityLevel) -> i64 {
+    scaled(lv.scrap_cost, upgrade_pct(d, gs, fqid))
+}
+
 /// A level's cost as lines ("40 <currency>", "<material> x2"), purse first.
 pub fn cost_lines(d: &Data, gs: &GameState, lv: &FacilityLevel) -> Vec<String> {
+    cost_lines_for(d, gs, "", lv)
+}
+
+/// A level's cost as lines for facility `fqid`, applying any active `upgrade_pct` discounts.
+pub fn cost_lines_for(d: &Data, gs: &GameState, fqid: &str, lv: &FacilityLevel) -> Vec<String> {
     let mut out = Vec::new();
-    if lv.scrap_cost > 0 {
-        out.push(format!("{} {}", lv.scrap_cost, terms::word(d, &gs.world_id, terms::CURRENCY)));
+    let cost = if fqid.is_empty() { lv.scrap_cost } else { upgrade_cost(d, gs, fqid, lv) };
+    if cost > 0 {
+        out.push(format!("{cost} {}", terms::word(d, &gs.world_id, terms::CURRENCY)));
     }
     out.extend(lv.materials.iter().map(|(id, n)| format!("{} x{n}", d.item_name(id))));
     out
@@ -92,6 +135,26 @@ pub fn effect_text(d: &Data, gs: &GameState, fx: &Dict) -> String {
             format!("Work costs -{}%{on}", 100 - pct)
         }
         f::FX_REST_UPKEEP => format!("Rest {} {:+}", terms::word(d, &gs.world_id, terms::UPKEEP), json::i(fx, "delta", 0)),
+        f::FX_BUNKS => format!("Bunks {:+}", json::i(fx, "delta", 0)),
+        f::FX_ALERT_PCT => {
+            let m = json::s(fx, "meter");
+            let label = if m.is_empty() || m == f::DEFAULT_ALERT_METER { "Alert".to_string() } else { m };
+            format!("{label} gain -{}%", 100 - pct)
+        }
+        f::FX_REST_REFUND => {
+            let every = json::i(fx, "every", 2).max(1);
+            let count = json::i(fx, "count", 1).max(1);
+            let item = json::s(fx, "item");
+            let name = if item == f::SUPPLIES_ITEM { terms::word(d, &gs.world_id, terms::UPKEEP) } else { d.item_name(&item) };
+            let ord = match every {
+                1 => "every rest".to_string(),
+                2 => "every 2nd rest".to_string(),
+                3 => "every 3rd rest".to_string(),
+                n => format!("every {n}th rest"),
+            };
+            format!("Refund +{count} {name} {ord}")
+        }
+        f::FX_UPGRADE_PCT => format!("Upgrade cost -{}%", 100 - pct),
         _ => String::new(),
     }
 }
@@ -110,7 +173,9 @@ pub fn refusal(d: &Data, gs: &GameState, fqid: &str) -> Option<String> {
     if !quest::all_hold(gs, &lv.requires_flags) {
         return Some(NOT_YET_TEXT.into());
     }
-    if lv.scrap_cost > gs.party.gold {
+    let qid = json::s(fac, "_qid");
+    let cost = upgrade_cost(d, gs, &qid, &lv);
+    if cost > gs.party.gold {
         return Some(terms::not_enough_currency(d, &gs.world_id));
     }
     for (item, n) in &lv.materials {
@@ -130,16 +195,19 @@ pub fn upgrade(d: &Data, gs: &mut GameState, fqid: &str) -> Dict {
     let fac = facility_of(d, gs, fqid).clone();
     let Some(lv) = next(gs, &fac) else { return json::fail(TOP_TEXT) };
     let qid = json::s(&fac, "_qid");
-    gs.party.gold -= lv.scrap_cost;
+    let cost = upgrade_cost(d, gs, &qid, &lv);
+    gs.party.gold -= cost;
     for (item, n) in &lv.materials {
         gs.party.remove_from_stash(item, *n);
     }
     gs.facilities.insert(qid, lv.level);
     let mut notes = vec![format!("{} is now level {}: {}.", json::s_or(&fac, "name", fqid), lv.level, lv.name)];
-    for fx in lv.effects.iter().filter(|fx| json::s(fx, "effect") == f::FX_SET_FLAG) {
-        let why = gs.set_flag(&json::s(fx, "key"), fx.get("value").cloned().unwrap_or(Value::Bool(true)));
-        if !why.is_empty() {
-            notes.push(why);
+    for fx in &lv.effects {
+        if json::s(fx, "effect") == f::FX_SET_FLAG && effect_active(gs, fx) {
+            let why = gs.set_flag(&json::s(fx, "key"), fx.get("value").cloned().unwrap_or(Value::Bool(true)));
+            if !why.is_empty() {
+                notes.push(why);
+            }
         }
     }
     let mut out = json::ok_result(true, &[]);
@@ -148,18 +216,29 @@ pub fn upgrade(d: &Data, gs: &mut GameState, fqid: &str) -> Dict {
     out
 }
 
-/// The effects in force: (the keeper's qid, the effect) of every level reached of every facility, in row then level
-/// order.
-pub fn effects(d: &Data, gs: &GameState) -> Vec<(String, Dict)> {
+/// Internal: (facility qid, keeper qid, active effect) of every level reached of every facility whose `requires_flags`
+/// hold, in row then level order.
+fn effects_with_facility(d: &Data, gs: &GameState) -> Vec<(String, String, Dict)> {
     let mut out = Vec::new();
     for fac in facilities(d, gs) {
-        let now = level(gs, &json::s(fac, "_qid"));
+        let qid = json::s(fac, "_qid");
+        let now = level(gs, &qid);
         let keeper = keeper_qid(d, gs, fac);
         for lv in f::levels(fac).into_iter().filter(|l| l.level <= now) {
-            out.extend(lv.effects.into_iter().map(|fx| (keeper.clone(), fx)));
+            for fx in lv.effects {
+                if effect_active(gs, &fx) {
+                    out.push((qid.clone(), keeper.clone(), fx));
+                }
+            }
         }
     }
     out
+}
+
+/// The effects in force: (the keeper's qid, the effect) of every level reached of every facility whose `requires_flags`
+/// hold, in row then level order.
+pub fn effects(d: &Data, gs: &GameState) -> Vec<(String, Dict)> {
+    effects_with_facility(d, gs).into_iter().map(|(_, k, fx)| (k, fx)).collect()
 }
 
 /// The product of the `pct` of `list`'s effects, in percent (100 = none).
@@ -201,6 +280,51 @@ pub fn rest_upkeep_delta(d: &Data, gs: &GameState) -> i64 {
     effects(d, gs).iter().filter(|(_, fx)| json::s(fx, "effect") == f::FX_REST_UPKEEP).map(|(_, fx)| json::i(fx, "delta", 0)).sum()
 }
 
+/// PR7-18: `bunks`: the sum of active bunk-cap deltas in force from facilities.
+pub fn bunks_delta(d: &Data, gs: &GameState) -> i64 {
+    if facilities(d, gs).is_empty() {
+        return 0;
+    }
+    effects(d, gs).iter().filter(|(_, fx)| json::s(fx, "effect") == f::FX_BUNKS).map(|(_, fx)| json::i(fx, "delta", 0)).sum()
+}
+
+/// PR7-18: `alert_pct`: the factor in percent on positive gauge input gains for `meter_id` (100 = none).
+pub fn alert_pct(d: &Data, gs: &GameState, meter_id: &str) -> i64 {
+    if facilities(d, gs).is_empty() {
+        return 100;
+    }
+    let all = effects(d, gs);
+    pct_of(
+        all.iter()
+            .filter(|(_, fx)| {
+                if json::s(fx, "effect") != f::FX_ALERT_PCT {
+                    return false;
+                }
+                let m = json::s(fx, "meter");
+                let target = if m.is_empty() { f::DEFAULT_ALERT_METER } else { m.as_str() };
+                target == meter_id
+            })
+            .map(|(_, fx)| fx),
+    )
+}
+
+/// PR7-18: `rest_refund`: active `(every, item, count)` refund rules from facilities.
+pub fn rest_refunds(d: &Data, gs: &GameState) -> Vec<(i64, String, i64)> {
+    if facilities(d, gs).is_empty() {
+        return Vec::new();
+    }
+    effects(d, gs)
+        .into_iter()
+        .filter(|(_, fx)| json::s(fx, "effect") == f::FX_REST_REFUND)
+        .filter_map(|(_, fx)| {
+            let every = json::i(&fx, "every", 0);
+            let item = json::s(&fx, "item");
+            let count = json::i(&fx, "count", 0);
+            (every >= 1 && !item.is_empty() && count >= 1).then_some((every, item, count))
+        })
+        .collect()
+}
+
 /// `price` after the factor `pct` (percent): ceil(price x pct / 100), at least 1; the price itself at 100 or for 0.
 pub fn scaled(price: i64, pct: i64) -> i64 {
     if pct >= 100 || price <= 0 {
@@ -209,33 +333,50 @@ pub fn scaled(price: i64, pct: i64) -> i64 {
     ((price * pct + 99) / 100).max(1)
 }
 
-/// The pane's reading of character `npc_qid`'s facilities: [{id, name, level, top, levels: [{level, name, effects:
-/// [line], reached}], next: {level, name, cost: [line], effects: [line]} | null, ready, reason}] in row order.
+/// The pane's reading of character `npc_qid`'s facilities: [{id, name, level, top, levels: [{level, name, desc?,
+/// effects: [line], reached}], next: {level, name, desc?, cost: [line], effects: [line]} | null, ready, reason}] in
+/// row order.
 pub fn view(d: &Data, gs: &GameState, npc_qid: &str) -> Vec<Value> {
     kept_by(d, gs, npc_qid)
         .into_iter()
         .map(|fac| {
             let qid = json::s(fac, "_qid");
             let now = level(gs, &qid);
-            let lines = |lv: &FacilityLevel| -> Vec<String> { lv.effects.iter().map(|fx| effect_text(d, gs, fx)).filter(|t| !t.is_empty()).collect() };
+            let lines = |lv: &FacilityLevel, only_active: bool| -> Vec<String> {
+                lv.effects
+                    .iter()
+                    .filter(|fx| !only_active || effect_active(gs, fx))
+                    .map(|fx| effect_text(d, gs, fx))
+                    .filter(|t| !t.is_empty())
+                    .collect()
+            };
             let levels: Vec<Value> = f::levels(fac)
                 .iter()
                 .map(|lv| {
-                    Value::Object(json::obj([
+                    let reached = lv.level <= now;
+                    let mut row = json::obj([
                         ("level", int(lv.level)),
                         ("name", lv.name.clone().into()),
-                        ("effects", json::strs(&lines(lv))),
-                        ("reached", Value::Bool(lv.level <= now)),
-                    ]))
+                        ("effects", json::strs(&lines(lv, reached))),
+                        ("reached", Value::Bool(reached)),
+                    ]);
+                    if !lv.desc.is_empty() {
+                        row.insert("desc".into(), lv.desc.clone().into());
+                    }
+                    Value::Object(row)
                 })
                 .collect();
             let next_row = next(gs, fac).map_or(Value::Null, |lv| {
-                Value::Object(json::obj([
+                let mut row = json::obj([
                     ("level", int(lv.level)),
                     ("name", lv.name.clone().into()),
-                    ("cost", json::strs(&cost_lines(d, gs, &lv))),
-                    ("effects", json::strs(&lines(&lv))),
-                ]))
+                    ("cost", json::strs(&cost_lines_for(d, gs, &qid, &lv))),
+                    ("effects", json::strs(&lines(&lv, false))),
+                ]);
+                if !lv.desc.is_empty() {
+                    row.insert("desc".into(), lv.desc.clone().into());
+                }
+                Value::Object(row)
             });
             let why = refusal(d, gs, &qid).unwrap_or_default();
             Value::Object(json::obj([

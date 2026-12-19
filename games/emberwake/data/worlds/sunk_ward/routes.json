@@ -234,6 +234,442 @@
 			"tags": [
 				"siphon"
 			]
+		},
+		{
+			"id": "slag_gate_to_ramparts",
+			"name": "The breached Slag portcullis",
+			"from": "slag_gate",
+			"to": "watch_ramparts",
+			"two_way": true,
+			"time": 1,
+			"zone": "",
+			"encounter_pct": 0,
+			"repeat_pct": -1,
+			"encounters": [],
+			"elites": [],
+			"elite_pct": 5,
+			"scripted": [],
+			"requires_flags": [
+				{
+					"key": "campaign.act",
+					"op": ">=",
+					"value": 2
+				}
+			],
+			"unless_flags": [],
+			"tags": []
+		},
+		{
+			"id": "siphon_return_a2",
+			"name": "Concealed siphon runoff",
+			"from": "watch_ramparts",
+			"to": "sluice_undercroft",
+			"two_way": true,
+			"time": 1,
+			"zone": "",
+			"encounter_pct": 0,
+			"repeat_pct": -1,
+			"encounters": [],
+			"elites": [],
+			"elite_pct": 5,
+			"scripted": [],
+			"requires_flags": [
+				{
+					"key": "campaign.act",
+					"op": ">=",
+					"value": 2
+				}
+			],
+			"unless_flags": [],
+			"tags": []
+		},
+		{
+			"id": "ramparts_to_blvd",
+			"name": "Bastion stair",
+			"from": "watch_ramparts",
+			"to": "gilded_boulevard",
+			"two_way": true,
+			"time": 1,
+			"zone": "",
+			"encounter_pct": 0,
+			"repeat_pct": -1,
+			"encounters": [],
+			"elites": [],
+			"elite_pct": 5,
+			"scripted": [],
+			"requires_flags": [
+				{
+					"key": "campaign.act",
+					"op": ">=",
+					"value": 2
+				}
+			],
+			"unless_flags": [],
+			"tags": []
+		},
+		{
+			"id": "blvd_to_stockades",
+			"name": "Gallows Avenue",
+			"from": "gilded_boulevard",
+			"to": "culling_stockades",
+			"two_way": true,
+			"time": 1,
+			"zone": "",
+			"encounter_pct": 0,
+			"repeat_pct": -1,
+			"encounters": [],
+			"elites": [],
+			"elite_pct": 5,
+			"scripted": [],
+			"requires_flags": [
+				{
+					"key": "sunk_ward.a2_m1_done",
+					"value": true
+				}
+			],
+			"unless_flags": [],
+			"tags": []
+		},
+		{
+			"id": "blvd_to_reservoir",
+			"name": "Viaduct Aqueduct",
+			"from": "gilded_boulevard",
+			"to": "tallow_reservoir",
+			"two_way": true,
+			"time": 1,
+			"zone": "",
+			"encounter_pct": 0,
+			"repeat_pct": -1,
+			"encounters": [],
+			"elites": [],
+			"elite_pct": 5,
+			"scripted": [],
+			"requires_flags": [
+				{
+					"key": "sunk_ward.a2_m1_done",
+					"value": true
+				}
+			],
+			"unless_flags": [],
+			"tags": []
+		},
+		{
+			"id": "stockades_to_belltower",
+			"name": "Gargoyle Rafters",
+			"from": "culling_stockades",
+			"to": "grand_belltower",
+			"two_way": true,
+			"time": 1,
+			"zone": "",
+			"encounter_pct": 0,
+			"repeat_pct": -1,
+			"encounters": [],
+			"elites": [],
+			"elite_pct": 5,
+			"scripted": [],
+			"requires_flags": [
+				{
+					"key": "sunk_ward.a2_m2_done",
+					"value": true
+				}
+			],
+			"unless_flags": [],
+			"tags": []
+		},
+		{
+			"id": "reservoir_to_cloisters",
+			"name": "Scriptorium Duct",
+			"from": "tallow_reservoir",
+			"to": "embalming_cloisters",
+			"two_way": true,
+			"time": 1,
+			"zone": "",
+			"encounter_pct": 0,
+			"repeat_pct": -1,
+			"encounters": [],
+			"elites": [],
+			"elite_pct": 5,
+			"scripted": [],
+			"requires_flags": [
+				{
+					"key": "sunk_ward.a2_m3_done",
+					"value": true
+				}
+			],
+			"unless_flags": [],
+			"tags": []
+		},
+		{
+			"id": "belltower_to_reliquary",
+			"name": "Spire Buttress",
+			"from": "grand_belltower",
+			"to": "reliquary_crypts",
+			"two_way": true,
+			"time": 1,
+			"zone": "",
+			"encounter_pct": 0,
+			"repeat_pct": -1,
+			"encounters": [],
+			"elites": [],
+			"elite_pct": 5,
+			"scripted": [],
+			"requires_flags": [
+				{
+					"key": "sunk_ward.a2_m4_done",
+					"value": true
+				}
+			],
+			"unless_flags": [],
+			"tags": []
+		},
+		{
+			"id": "cloisters_to_reliquary",
+			"name": "Catacomb Flue",
+			"from": "embalming_cloisters",
+			"to": "reliquary_crypts",
+			"two_way": true,
+			"time": 1,
+			"zone": "",
+			"encounter_pct": 0,
+			"repeat_pct": -1,
+			"encounters": [],
+			"elites": [],
+			"elite_pct": 5,
+			"scripted": [],
+			"requires_flags": [
+				{
+					"key": "sunk_ward.a2_m4_done",
+					"value": true
+				}
+			],
+			"unless_flags": [],
+			"tags": []
+		},
+		{
+			"id": "reliquary_to_spire_gate",
+			"name": "Sacred Chancel",
+			"from": "reliquary_crypts",
+			"to": "grand_spire_gate",
+			"two_way": true,
+			"time": 1,
+			"zone": "",
+			"encounter_pct": 0,
+			"repeat_pct": -1,
+			"encounters": [],
+			"elites": [],
+			"elite_pct": 5,
+			"scripted": [],
+			"requires_flags": [
+				{
+					"key": "sunk_ward.a2_m6_done",
+					"value": true
+				}
+			],
+			"unless_flags": [],
+			"tags": []
+		},
+		{
+			"id": "spire_gate_to_chasm",
+			"name": "The Mantle Chasm lift",
+			"from": "grand_spire_gate",
+			"to": "chasm_ingress",
+			"two_way": true,
+			"time": 1,
+			"zone": "",
+			"encounter_pct": 0,
+			"repeat_pct": -1,
+			"encounters": [],
+			"elites": [],
+			"elite_pct": 5,
+			"scripted": [],
+			"requires_flags": [
+				{
+					"key": "campaign.act",
+					"op": ">=",
+					"value": 3
+				}
+			],
+			"unless_flags": [],
+			"tags": [
+				"act3"
+			]
+		},
+		{
+			"id": "siphon_return_a3",
+			"name": "Siphon lift to the Sluice",
+			"from": "chasm_ingress",
+			"to": "sluice_undercroft",
+			"two_way": true,
+			"time": 1,
+			"zone": "",
+			"encounter_pct": 0,
+			"repeat_pct": -1,
+			"encounters": [],
+			"elites": [],
+			"elite_pct": 5,
+			"scripted": [],
+			"requires_flags": [
+				{
+					"key": "campaign.act",
+					"op": ">=",
+					"value": 3
+				}
+			],
+			"unless_flags": [],
+			"tags": [
+				"act3"
+			]
+		},
+		{
+			"id": "ingress_to_outpost",
+			"name": "Basalt Stair",
+			"from": "chasm_ingress",
+			"to": "weeping_basalt_chasm",
+			"two_way": true,
+			"time": 1,
+			"zone": "",
+			"encounter_pct": 0,
+			"repeat_pct": -1,
+			"encounters": [],
+			"elites": [],
+			"elite_pct": 5,
+			"scripted": [],
+			"requires_flags": [
+				{
+					"key": "campaign.act",
+					"op": ">=",
+					"value": 3
+				}
+			],
+			"unless_flags": [],
+			"tags": [
+				"act3"
+			]
+		},
+		{
+			"id": "ingress_to_chorus",
+			"name": "Cavern Siphon",
+			"from": "chasm_ingress",
+			"to": "chorus_spire",
+			"two_way": true,
+			"time": 1,
+			"zone": "",
+			"encounter_pct": 0,
+			"repeat_pct": -1,
+			"encounters": [],
+			"elites": [],
+			"elite_pct": 5,
+			"scripted": [],
+			"requires_flags": [
+				{
+					"key": "sunk_ward.a3_m1_done",
+					"value": true
+				}
+			],
+			"unless_flags": [],
+			"tags": [
+				"act3"
+			]
+		},
+		{
+			"id": "outpost_to_conduits",
+			"name": "Fissure Bridges",
+			"from": "weeping_basalt_chasm",
+			"to": "marrow_conduits",
+			"two_way": true,
+			"time": 1,
+			"zone": "",
+			"encounter_pct": 0,
+			"repeat_pct": -1,
+			"encounters": [],
+			"elites": [],
+			"elite_pct": 5,
+			"scripted": [],
+			"requires_flags": [
+				{
+					"key": "sunk_ward.a3_m1_done",
+					"value": true
+				}
+			],
+			"unless_flags": [],
+			"tags": [
+				"act3"
+			]
+		},
+		{
+			"id": "chorus_to_ossuary",
+			"name": "Chasm Rift",
+			"from": "chorus_spire",
+			"to": "silent_ossuary",
+			"two_way": true,
+			"time": 1,
+			"zone": "",
+			"encounter_pct": 0,
+			"repeat_pct": -1,
+			"encounters": [],
+			"elites": [],
+			"elite_pct": 5,
+			"scripted": [],
+			"requires_flags": [
+				{
+					"key": "sunk_ward.a3_m1_done",
+					"value": true
+				}
+			],
+			"unless_flags": [],
+			"tags": [
+				"act3"
+			]
+		},
+		{
+			"id": "conduits_to_altar",
+			"name": "Pulsing Vein Chasm",
+			"from": "marrow_conduits",
+			"to": "high_altar",
+			"two_way": true,
+			"time": 1,
+			"zone": "",
+			"encounter_pct": 0,
+			"repeat_pct": -1,
+			"encounters": [],
+			"elites": [],
+			"elite_pct": 5,
+			"scripted": [],
+			"requires_flags": [
+				{
+					"key": "sunk_ward.a3_m2_done",
+					"value": true
+				}
+			],
+			"unless_flags": [],
+			"tags": [
+				"act3"
+			]
+		},
+		{
+			"id": "ossuary_to_altar",
+			"name": "Silent Ossuary Bridge",
+			"from": "silent_ossuary",
+			"to": "high_altar",
+			"two_way": true,
+			"time": 1,
+			"zone": "",
+			"encounter_pct": 0,
+			"repeat_pct": -1,
+			"encounters": [],
+			"elites": [],
+			"elite_pct": 5,
+			"scripted": [],
+			"requires_flags": [
+				{
+					"key": "sunk_ward.a3_m2_done",
+					"value": true
+				}
+			],
+			"unless_flags": [],
+			"tags": [
+				"act3"
+			]
 		}
 	]
 }

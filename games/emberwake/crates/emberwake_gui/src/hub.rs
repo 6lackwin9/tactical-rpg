@@ -1729,7 +1729,7 @@ mod tests {
     /// The played world gets a `roster` block with `bunks` (BK1: a scratch block on the party's caps, no data edit).
     fn with_bunks(cx: &mut Cx, bunks: i64) {
         let max = cx.gs().party.roster.party_max;
-        cx.gs_mut().party.roster = RosterCaps { party_max: max, manifest: emberwake_data::RosterManifest::from_obj(json!({"bunks": bunks}).as_object().unwrap()) };
+        cx.gs_mut().party.roster = RosterCaps { party_max: max, manifest: emberwake_data::RosterManifest::from_obj(json!({"bunks": bunks}).as_object().unwrap()), ..Default::default() };
     }
 
     fn texts(recs: &[aegis_ui::painter::TextRec]) -> Vec<String> {
@@ -1916,7 +1916,7 @@ mod portrait_tests {
             }
             let mut cx = roster_cx(cx, &format!("hub_r{n}"), rows.clone(), [200, 80, 40]);
             let max = cx.gs().party.roster.party_max;
-            cx.gs_mut().party.roster = RosterCaps { party_max: max, manifest: emberwake_data::RosterManifest::from_obj(json!({"bunks": 6}).as_object().unwrap()) };
+            cx.gs_mut().party.roster = RosterCaps { party_max: max, manifest: emberwake_data::RosterManifest::from_obj(json!({"bunks": 6}).as_object().unwrap()), ..Default::default() };
             let members: Vec<UnitState> = cx.gs().party.members.clone();
             let wounded = members[0].id.clone();
             cx.gs_mut().party.member_mut(&wounded).unwrap().add_condition(roster::WOUNDED);

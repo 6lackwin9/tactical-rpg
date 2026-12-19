@@ -565,6 +565,809 @@
 			"show_locked": true,
 			"closed_text": "Cut through the Tallow Vats first.",
 			"rec_level": 6
+		},
+		{
+			"id": "q_a2_m1",
+			"name": "2.1 Gilded Boulevard Breach",
+			"description": "Push past the Watch Ramparts and shatter Ruthven's Bastion curfew cordon on Gilded Boulevard.",
+			"giver": "",
+			"faction": "",
+			"region": "high_bastion",
+			"requires": [],
+			"steps": [
+				{
+					"text": "2.1 Gilded Boulevard Breach",
+					"location": "gilded_boulevard",
+					"encounter": "enc_act2_01"
+				}
+			],
+			"reward": "Opens Upper Cinderreach routes to the Stockades and Reservoir.",
+			"template": "a1_main_raid",
+			"turn_in": "talia_rusk",
+			"requires_flags": [
+				{
+					"key": "campaign.act",
+					"op": ">=",
+					"value": 2
+				}
+			],
+			"complete_flags": [
+				{
+					"key": "sunk_ward.a2_m1_turned_in",
+					"value": true
+				}
+			],
+			"auto_start": false,
+			"links": {},
+			"variants": [],
+			"loot_pool": [],
+			"loot_picks": 1,
+			"reputation": {},
+			"tags": [
+				"act2"
+			],
+			"board": "talia_board",
+			"track": "main",
+			"show_locked": true,
+			"closed_text": "Cross the Slag Gate into Act 2 first.",
+			"rec_level": 8
+		},
+		{
+			"id": "q_a2_m2",
+			"name": "2.2 Culling Stockades Jailbreak",
+			"description": "Raid the iron culling pens before the Cloisters wagon departs. Rescues Lucan (-20% Bunk upgrade) and opens Masterwork drills.",
+			"giver": "",
+			"faction": "",
+			"region": "high_bastion",
+			"requires": [],
+			"steps": [
+				{
+					"text": "2.2 Culling Stockades Jailbreak",
+					"location": "culling_stockades",
+					"encounter": "enc_act2_02"
+				}
+			],
+			"reward": "Rescues Lucan, grants a Black-Iron Bar, and unlocks Berek's Masterwork projects.",
+			"template": "a1_main_raid",
+			"turn_in": "talia_rusk",
+			"requires_flags": [
+				{
+					"key": "sunk_ward.a2_m1_done",
+					"value": true
+				}
+			],
+			"complete_flags": [
+				{
+					"key": "sunk_ward.lucan_rescued",
+					"value": true
+				},
+				{
+					"key": "pk2.masterwork_quest",
+					"value": true
+				}
+			],
+			"auto_start": false,
+			"links": {},
+			"variants": [],
+			"loot_pool": [],
+			"loot_picks": 1,
+			"reputation": {},
+			"tags": [
+				"act2"
+			],
+			"board": "talia_board",
+			"track": "main",
+			"show_locked": true,
+			"closed_text": "Clear Gilded Boulevard first.",
+			"rec_level": 8
+		},
+		{
+			"id": "q_a2_m3",
+			"name": "2.3 Tallow Reservoir Sabotage",
+			"description": "Rupture Upper Cinderreach's three Guild tallow silos to dim the curfew lamps (-30% Alert, +20 Tallow).",
+			"giver": "",
+			"faction": "",
+			"region": "high_bastion",
+			"requires": [],
+			"steps": [
+				{
+					"text": "2.3 Tallow Reservoir Sabotage",
+					"location": "tallow_reservoir",
+					"encounter": "enc_act2_03"
+				}
+			],
+			"reward": "Cuts Inquisition Alert by 30 and refills Warded Tallow stores.",
+			"template": "a1_main_raid",
+			"turn_in": "talia_rusk",
+			"requires_flags": [
+				{
+					"key": "sunk_ward.a2_m1_done",
+					"value": true
+				}
+			],
+			"complete_flags": [
+				{
+					"key": "sunk_ward.a2_m3_turned_in",
+					"value": true
+				}
+			],
+			"auto_start": false,
+			"links": {},
+			"variants": [],
+			"loot_pool": [],
+			"loot_picks": 1,
+			"reputation": {},
+			"tags": [
+				"act2"
+			],
+			"board": "talia_board",
+			"track": "main",
+			"show_locked": true,
+			"closed_text": "Clear Gilded Boulevard first.",
+			"rec_level": 9
+		},
+		{
+			"id": "q_a2_m4",
+			"name": "2.4 St. Lyra's Embalming Cloisters",
+			"description": "Confront Sabina's former mentor Chief Anatomist Lazar and uncover the ledger of the Lullaby Houses.",
+			"giver": "",
+			"faction": "",
+			"region": "high_bastion",
+			"requires": [],
+			"steps": [
+				{
+					"text": "2.4 St. Lyra's Embalming Cloisters",
+					"location": "embalming_cloisters",
+					"encounter": "enc_act2_04"
+				}
+			],
+			"reward": "Sabina's Prosector Crook, Tier III Apex Surgery, Bone-Scraping, and Hub Debate 4.",
+			"template": "a1_main_raid",
+			"turn_in": "talia_rusk",
+			"requires_flags": [
+				{
+					"key": "sunk_ward.a2_m3_done",
+					"value": true
+				}
+			],
+			"complete_flags": [
+				{
+					"key": "sunk_ward.a2_m4_turned_in",
+					"value": true
+				}
+			],
+			"auto_start": false,
+			"links": {},
+			"variants": [],
+			"loot_pool": [],
+			"loot_picks": 1,
+			"reputation": {},
+			"tags": [
+				"act2"
+			],
+			"board": "talia_board",
+			"track": "main",
+			"show_locked": true,
+			"closed_text": "Sabotage the Tallow Reservoir first.",
+			"rec_level": 9
+		},
+		{
+			"id": "q_a2_m5",
+			"name": "2.5 The Grand Belltower",
+			"description": "Slay the Stage IV Penitent Bell-Warden chained to St. Lyra's bronze bell to silence Upper Cinderreach's +10 Strain resonance.",
+			"giver": "",
+			"faction": "",
+			"region": "high_bastion",
+			"requires": [],
+			"steps": [
+				{
+					"text": "2.5 The Grand Belltower",
+					"location": "grand_belltower",
+					"encounter": "enc_act2_05"
+				}
+			],
+			"reward": "Permanently silences High Bastion Curfew Bell Strain resonance.",
+			"template": "a1_main_raid",
+			"turn_in": "talia_rusk",
+			"requires_flags": [
+				{
+					"key": "sunk_ward.a2_m2_done",
+					"value": true
+				}
+			],
+			"complete_flags": [
+				{
+					"key": "pk6.belltower_cleared",
+					"value": true
+				}
+			],
+			"auto_start": false,
+			"links": {},
+			"variants": [],
+			"loot_pool": [],
+			"loot_picks": 1,
+			"reputation": {},
+			"tags": [
+				"act2"
+			],
+			"board": "talia_board",
+			"track": "main",
+			"show_locked": true,
+			"closed_text": "Raid the Culling Stockades first.",
+			"rec_level": 10
+		},
+		{
+			"id": "q_a2_m6",
+			"name": "2.6 The Reliquary Crypts",
+			"description": "Defeat Inquisitor-General Ruthven and the First Apostle Saint-Warden beneath St. Lyra's nave to seize the Key of the Mantle Chasm.",
+			"giver": "",
+			"faction": "",
+			"region": "high_bastion",
+			"requires": [],
+			"steps": [
+				{
+					"text": "2.6 The Reliquary Crypts",
+					"location": "reliquary_crypts",
+					"encounter": "enc_act2_06"
+				}
+			],
+			"reward": "Key of the Mantle Chasm — unseals the Grand Spire Gate into Act 3.",
+			"template": "a1_main_raid",
+			"turn_in": "talia_rusk",
+			"requires_flags": [
+				{
+					"key": "sunk_ward.a2_m4_done",
+					"value": true
+				}
+			],
+			"complete_flags": [
+				{
+					"key": "sunk_ward.a2_m6_turned_in",
+					"value": true
+				}
+			],
+			"auto_start": false,
+			"links": {},
+			"variants": [],
+			"loot_pool": [],
+			"loot_picks": 1,
+			"reputation": {},
+			"tags": [
+				"act2"
+			],
+			"board": "talia_board",
+			"track": "main",
+			"show_locked": true,
+			"closed_text": "Clear the Embalming Cloisters first.",
+			"rec_level": 10
+		},
+		{
+			"id": "q_a2_loy_kaelen",
+			"name": "Oath of the Seventh Ward (Kaelen / Berek)",
+			"description": "Hunt Captain Vane in his Bastion garrison to settle Kaelen's Watch debt—or inherit the raid with Berek if Kaelen fell.",
+			"giver": "",
+			"faction": "",
+			"region": "high_bastion",
+			"requires": [],
+			"steps": [
+				{
+					"text": "Oath of the Seventh Ward (Kaelen / Berek)",
+					"location": "gilded_boulevard",
+					"encounter": "enc_a2_loy_kaelen"
+				}
+			],
+			"reward": "Deserter's Kettle Helm & unlocks Vanguard Rite (`pk2.rite_warrior`).",
+			"template": "a1_main_raid",
+			"turn_in": "talia_rusk",
+			"requires_flags": [
+				{
+					"key": "sunk_ward.a2_m1_done",
+					"value": true
+				}
+			],
+			"complete_flags": [
+				{
+					"key": "pk2.rite_warrior",
+					"value": true
+				},
+				{
+					"key": "sunk_ward.loy_kaelen_done",
+					"value": true
+				}
+			],
+			"auto_start": false,
+			"links": {},
+			"variants": [],
+			"loot_pool": [],
+			"loot_picks": 1,
+			"reputation": {},
+			"tags": [
+				"act2"
+			],
+			"board": "talia_board",
+			"track": "side",
+			"show_locked": true,
+			"closed_text": "Establish a foothold on Gilded Boulevard.",
+			"rec_level": 9
+		},
+		{
+			"id": "q_a2_loy_vesper",
+			"name": "Ledger of the Rendered (Vesper / Talia)",
+			"description": "Corner Guild-Master Orlov in his Counting-House—or finish Vesper's vendetta under Talia's banner.",
+			"giver": "",
+			"faction": "",
+			"region": "high_bastion",
+			"requires": [],
+			"steps": [
+				{
+					"text": "Ledger of the Rendered (Vesper / Talia)",
+					"location": "gilded_boulevard",
+					"encounter": "enc_a2_loy_vesper"
+				}
+			],
+			"reward": "Seizes Orlov's ledgers & unlocks Gutter-Stalker Rite (`pk2.rite_rogue`).",
+			"template": "a1_main_raid",
+			"turn_in": "talia_rusk",
+			"requires_flags": [
+				{
+					"key": "sunk_ward.a2_m1_done",
+					"value": true
+				}
+			],
+			"complete_flags": [
+				{
+					"key": "pk2.rite_rogue",
+					"value": true
+				},
+				{
+					"key": "sunk_ward.loy_vesper_done",
+					"value": true
+				}
+			],
+			"auto_start": false,
+			"links": {},
+			"variants": [],
+			"loot_pool": [],
+			"loot_picks": 1,
+			"reputation": {},
+			"tags": [
+				"act2"
+			],
+			"board": "talia_board",
+			"track": "side",
+			"show_locked": true,
+			"closed_text": "Establish a foothold on Gilded Boulevard.",
+			"rec_level": 9
+		},
+		{
+			"id": "q_a2_loy_maren",
+			"name": "The Chained Presses (Maren / Sabina)",
+			"description": "Break into St. Lyra's Forbidden Scriptorium Vault—or let Sabina inherit Maren's cipher rubbings.",
+			"giver": "",
+			"faction": "",
+			"region": "high_bastion",
+			"requires": [],
+			"steps": [
+				{
+					"text": "The Chained Presses (Maren / Sabina)",
+					"location": "embalming_cloisters",
+					"encounter": "enc_a2_loy_maren"
+				}
+			],
+			"reward": "Unseals the forbidden texts & unlocks Heretic Acolyte Rite (`pk2.rite_priest`).",
+			"template": "a1_main_raid",
+			"turn_in": "talia_rusk",
+			"requires_flags": [
+				{
+					"key": "sunk_ward.a2_m3_done",
+					"value": true
+				}
+			],
+			"complete_flags": [
+				{
+					"key": "pk2.rite_priest",
+					"value": true
+				},
+				{
+					"key": "sunk_ward.loy_maren_done",
+					"value": true
+				}
+			],
+			"auto_start": false,
+			"links": {},
+			"variants": [],
+			"loot_pool": [],
+			"loot_picks": 1,
+			"reputation": {},
+			"tags": [
+				"act2"
+			],
+			"board": "talia_board",
+			"track": "side",
+			"show_locked": true,
+			"closed_text": "Reach the Embalming Cloisters approach.",
+			"rec_level": 9
+		},
+		{
+			"id": "q_a2_loy_hollis",
+			"name": "The Viaduct Decoy (Hollis / Talia)",
+			"description": "Intercept Ruthven's decoy wagon to rescue Hollis's sister Wren into Basin shelter—or let Talia lead the ambush.",
+			"giver": "",
+			"faction": "",
+			"region": "high_bastion",
+			"requires": [],
+			"steps": [
+				{
+					"text": "The Viaduct Decoy (Hollis / Talia)",
+					"location": "culling_stockades",
+					"encounter": "enc_a2_loy_hollis"
+				}
+			],
+			"reward": "Rescues Wren into Basin shelter & unlocks Arbalestier Rite (`pk2.rite_ranger`).",
+			"template": "a1_main_raid",
+			"turn_in": "talia_rusk",
+			"requires_flags": [
+				{
+					"key": "sunk_ward.a2_m1_done",
+					"value": true
+				}
+			],
+			"complete_flags": [
+				{
+					"key": "pk2.rite_ranger",
+					"value": true
+				},
+				{
+					"key": "sunk_ward.wren_rescued",
+					"value": true
+				},
+				{
+					"key": "sunk_ward.loy_hollis_done",
+					"value": true
+				}
+			],
+			"auto_start": false,
+			"links": {},
+			"variants": [],
+			"loot_pool": [],
+			"loot_picks": 1,
+			"reputation": {},
+			"tags": [
+				"act2"
+			],
+			"board": "talia_board",
+			"track": "side",
+			"show_locked": true,
+			"closed_text": "Establish a foothold on Gilded Boulevard.",
+			"rec_level": 9
+		},
+		{
+			"id": "q_a2_loy_dunstan",
+			"name": "The Fourth Kiln Moulds (Dunstan / Berek)",
+			"description": "Storm the inner foundry, slay Foundry-Master Jessop, and seize the Conduit Valve Blueprints for Berek.",
+			"giver": "",
+			"faction": "",
+			"region": "high_bastion",
+			"requires": [],
+			"steps": [
+				{
+					"text": "The Fourth Kiln Moulds (Dunstan / Berek)",
+					"location": "culling_stockades",
+					"encounter": "enc_a2_loy_dunstan"
+				}
+			],
+			"reward": "Conduit Valve Blueprints, Black-Iron Bar, `pk2.minor_quest` & Slag-Brute Rite (`pk2.rite_brawler`).",
+			"template": "a1_main_raid",
+			"turn_in": "talia_rusk",
+			"requires_flags": [
+				{
+					"key": "sunk_ward.a2_m2_done",
+					"value": true
+				}
+			],
+			"complete_flags": [
+				{
+					"key": "pk2.rite_brawler",
+					"value": true
+				},
+				{
+					"key": "pk2.minor_quest",
+					"value": true
+				},
+				{
+					"key": "sunk_ward.loy_dunstan_done",
+					"value": true
+				}
+			],
+			"auto_start": false,
+			"links": {},
+			"variants": [],
+			"loot_pool": [],
+			"loot_picks": 1,
+			"reputation": {},
+			"tags": [
+				"act2"
+			],
+			"board": "talia_board",
+			"track": "side",
+			"show_locked": true,
+			"closed_text": "Open the route through the Stockades.",
+			"rec_level": 9
+		},
+		{
+			"id": "q_a2_loy_elyse",
+			"name": "The Lullaby Cisterns (Elyse / Sabina)",
+			"description": "Ruin the Cathedral sedative cisterns feeding the Lullaby Houses—or let Sabina finish Elyse's formula.",
+			"giver": "",
+			"faction": "",
+			"region": "high_bastion",
+			"requires": [],
+			"steps": [
+				{
+					"text": "The Lullaby Cisterns (Elyse / Sabina)",
+					"location": "tallow_reservoir",
+					"encounter": "enc_a2_loy_elyse"
+				}
+			],
+			"reward": "Disrupts the sedative stills & unlocks Ichor Alchemist Rite (`pk2.rite_mage`).",
+			"template": "a1_main_raid",
+			"turn_in": "talia_rusk",
+			"requires_flags": [
+				{
+					"key": "sunk_ward.a2_m3_done",
+					"value": true
+				}
+			],
+			"complete_flags": [
+				{
+					"key": "pk2.rite_mage",
+					"value": true
+				},
+				{
+					"key": "sunk_ward.loy_elyse_done",
+					"value": true
+				}
+			],
+			"auto_start": false,
+			"links": {},
+			"variants": [],
+			"loot_pool": [],
+			"loot_picks": 1,
+			"reputation": {},
+			"tags": [
+				"act2"
+			],
+			"board": "talia_board",
+			"track": "side",
+			"show_locked": true,
+			"closed_text": "Reach the Tallow Reservoir.",
+			"rec_level": 9
+		},
+		{
+			"id": "q_a3_m1",
+			"name": "3.1 Conduit Survey Outpost",
+			"description": "Clear the overrun Clerisy survey scaffold in Weeping Basalt Chasm and rescue Brother Malachi.",
+			"giver": "",
+			"faction": "",
+			"region": "mantle_fissure",
+			"requires": [],
+			"steps": [
+				{
+					"text": "3.1 Conduit Survey Outpost",
+					"location": "weeping_basalt_chasm",
+					"encounter": "enc_act3_01"
+				}
+			],
+			"reward": "Rescues Brother Malachi and opens routes to the Conduits, Chorus Spire, and Ossuary.",
+			"template": "a1_main_raid",
+			"turn_in": "talia_rusk",
+			"requires_flags": [
+				{
+					"key": "campaign.act",
+					"op": ">=",
+					"value": 3
+				}
+			],
+			"complete_flags": [
+				{
+					"key": "sunk_ward.a3_m1_turned_in",
+					"value": true
+				}
+			],
+			"auto_start": false,
+			"links": {},
+			"variants": [],
+			"loot_pool": [],
+			"loot_picks": 1,
+			"reputation": {},
+			"tags": [
+				"act3"
+			],
+			"board": "talia_board",
+			"track": "main",
+			"show_locked": true,
+			"closed_text": "Claim the Key of the Mantle Chasm first.",
+			"rec_level": 11
+		},
+		{
+			"id": "q_a3_m2",
+			"name": "3.2 The Marrow Conduits",
+			"description": "Defeat Warden-Inquisitor Ulric and sever the twin Fourth-Kiln brass conduits (+2 days to the Great Tithing clock).",
+			"giver": "",
+			"faction": "",
+			"region": "mantle_fissure",
+			"requires": [],
+			"steps": [
+				{
+					"text": "3.2 The Marrow Conduits",
+					"location": "marrow_conduits",
+					"encounter": "enc_act3_02"
+				}
+			],
+			"reward": "+2 days on the Great Tithing clock; opens the High Altar approach.",
+			"template": "a1_main_raid",
+			"turn_in": "talia_rusk",
+			"requires_flags": [
+				{
+					"key": "sunk_ward.a3_m1_done",
+					"value": true
+				}
+			],
+			"complete_flags": [
+				{
+					"key": "sunk_ward.a3_m2_turned_in",
+					"value": true
+				}
+			],
+			"auto_start": false,
+			"links": {},
+			"variants": [],
+			"loot_pool": [],
+			"loot_picks": 1,
+			"reputation": {},
+			"tags": [
+				"act3"
+			],
+			"board": "talia_board",
+			"track": "main",
+			"show_locked": true,
+			"closed_text": "Clear the Survey Outpost first.",
+			"rec_level": 11
+		},
+		{
+			"id": "q_a3_m3",
+			"name": "3.3 The Chorus Spire (Optional)",
+			"description": "Resolve Cantor Ysolde's Awakening Chorus before crossing the High Altar to halve Act 3 Mantle Resonance.",
+			"giver": "",
+			"faction": "",
+			"region": "mantle_fissure",
+			"requires": [],
+			"steps": [
+				{
+					"text": "3.3 The Chorus Spire (Optional)",
+					"location": "chorus_spire",
+					"encounter": "enc_act3_03"
+				}
+			],
+			"reward": "Halves Act 3 Mantle Resonance (+15 -> +8 Strain).",
+			"template": "a1_main_raid",
+			"turn_in": "talia_rusk",
+			"requires_flags": [
+				{
+					"key": "sunk_ward.a3_m1_done",
+					"value": true
+				}
+			],
+			"complete_flags": [
+				{
+					"key": "pk6.chorus_halved",
+					"value": true
+				}
+			],
+			"auto_start": false,
+			"links": {},
+			"variants": [],
+			"loot_pool": [],
+			"loot_picks": 1,
+			"reputation": {},
+			"tags": [
+				"act3"
+			],
+			"board": "talia_board",
+			"track": "side",
+			"show_locked": true,
+			"closed_text": "Speak with Brother Malachi at the Survey Outpost first.",
+			"rec_level": 11
+		},
+		{
+			"id": "q_a3_m4",
+			"name": "3.4 The Silent Ossuary (Optional)",
+			"description": "Confront Prelate Nemeth and free your fallen Crucible comrade before crossing the High Altar.",
+			"giver": "",
+			"faction": "",
+			"region": "mantle_fissure",
+			"requires": [],
+			"steps": [
+				{
+					"text": "3.4 The Silent Ossuary (Optional)",
+					"location": "silent_ossuary",
+					"encounter": "enc_act3_04"
+				}
+			],
+			"reward": "Nemeth's Warded Cassock and the Founder's Transcendent Relic.",
+			"template": "a1_main_raid",
+			"turn_in": "talia_rusk",
+			"requires_flags": [
+				{
+					"key": "sunk_ward.a3_m1_done",
+					"value": true
+				}
+			],
+			"complete_flags": [
+				{
+					"key": "sunk_ward.a3_m4_turned_in",
+					"value": true
+				}
+			],
+			"auto_start": false,
+			"links": {},
+			"variants": [],
+			"loot_pool": [],
+			"loot_picks": 1,
+			"reputation": {},
+			"tags": [
+				"act3"
+			],
+			"board": "talia_board",
+			"track": "side",
+			"show_locked": true,
+			"closed_text": "Reach the Mantle Fissure first.",
+			"rec_level": 12
+		},
+		{
+			"id": "q_a3_m5",
+			"name": "3.5 The High Altar (Point of No Return)",
+			"description": "Slay Arch-Prelate Othemar to halt the Great Tithing and descend to the Dreaming Core. Optional Act 3 jobs close once begun.",
+			"giver": "",
+			"faction": "",
+			"region": "mantle_fissure",
+			"requires": [],
+			"steps": [
+				{
+					"text": "3.5 The High Altar (Point of No Return)",
+					"location": "high_altar",
+					"encounter": "enc_act3_05"
+				}
+			],
+			"reward": "Halts the Great Tithing and leads directly to the Altar-lip camp prep and Dreaming Core climax.",
+			"template": "a1_main_raid",
+			"turn_in": "talia_rusk",
+			"requires_flags": [
+				{
+					"key": "sunk_ward.a3_m2_done",
+					"value": true
+				}
+			],
+			"complete_flags": [
+				{
+					"key": "sunk_ward.a3_m5_turned_in",
+					"value": true
+				}
+			],
+			"auto_start": false,
+			"links": {},
+			"variants": [],
+			"loot_pool": [],
+			"loot_picks": 1,
+			"reputation": {},
+			"tags": [
+				"act3"
+			],
+			"board": "talia_board",
+			"track": "main",
+			"show_locked": true,
+			"closed_text": "Sever the Marrow Conduits first.",
+			"rec_level": 12
 		}
 	]
 }

@@ -18,15 +18,22 @@ pub const FACILITY_SERVICE: &str = "facility";
 pub const LEVEL_MIN: i64 = 1;
 pub const LEVEL_MAX: i64 = 3;
 /// The keys of a level row.
-pub const LEVEL_KEYS: [&str; 6] = ["level", "name", "scrap_cost", "materials", "requires_flags", "effects"];
+pub const LEVEL_KEYS: [&str; 7] = ["level", "name", "desc", "scrap_cost", "materials", "requires_flags", "effects"];
 /// A level's purse cost and a material count range, and the most effects a level holds.
 pub const SCRAP_COST_MAX: i64 = 99999;
 pub const MATERIAL_COUNT_MAX: i64 = 99;
 pub const LEVEL_EFFECTS_MAX: usize = 8;
-/// A `shop_pct` / `recipe_pct` percent range (a discount: 100 = no change).
+/// A `shop_pct` / `recipe_pct` / `alert_pct` / `upgrade_pct` percent range (a discount/reduction: 100 = no change).
 pub const PCT_RANGE: (i64, i64) = (10, 100);
 /// A `rest_upkeep` delta range (added to the rest's upkeep cost, never below 0).
 pub const REST_DELTA: (i64, i64) = (-9, 9);
+/// PR7-18: a `bunks` delta range (added to the roster bunk cap, up to `bunks_max`).
+pub const BUNKS_DELTA: (i64, i64) = (1, 9);
+/// PR7-18: a `rest_refund` cadence range (every Nth campaign rest returns supplies or a stash item).
+pub const REST_EVERY_RANGE: (i64, i64) = (1, 10);
+/// PR7-18: the default meter id scaled by `alert_pct`, and the `rest_refund` item keyword for campaign upkeep supplies.
+pub const DEFAULT_ALERT_METER: &str = "alert";
+pub const SUPPLIES_ITEM: &str = "supplies";
 
 /// `shop_pct` {pct}: every stock and loot-for-sale price at the shops the keeper runs is ceil(price x pct / 100), at
 /// least 1 (after the shop's own discount; the supply price and the sell prices are unchanged).
@@ -39,14 +46,35 @@ pub const FX_REST_UPKEEP: &str = "rest_upkeep";
 /// `set_flag` {key, value}: the flag is set once, when the level is bought (ties a level to flag-gated rules such as a
 /// roster's `bunks_flag`).
 pub const FX_SET_FLAG: &str = "set_flag";
-/// The level effects with their keys besides `effect` (the optional ones included).
-pub const FACILITY_EFFECTS: [(&str, &[&str]); 4] = [(FX_SHOP_PCT, &["pct"]), (FX_RECIPE_PCT, &["pct", "recipe_tags"]), (FX_REST_UPKEEP, &["delta"]), (FX_SET_FLAG, &["key", "value"])];
+/// PR7-18: `bunks` {delta}: adds `delta` to the roster bunk cap (capped at `bunks_max`).
+pub const FX_BUNKS: &str = "bunks";
+/// PR7-18: `alert_pct` {pct, meter?}: scales positive gauge input gains on `meter` (default `alert`) by `pct` percent.
+pub const FX_ALERT_PCT: &str = "alert_pct";
+/// PR7-18: `rest_refund` {every, item, count}: every `every`-th campaign rest returns `count` of `item` (`supplies`
+/// for campaign upkeep supplies, or a catalog item id added to the stash).
+pub const FX_REST_REFUND: &str = "rest_refund";
+/// PR7-18: `upgrade_pct` {pct, facility?}: scales `scrap_cost` for future upgrades of the declaring facility (or the
+/// named facility id) by `pct` percent.
+pub const FX_UPGRADE_PCT: &str = "upgrade_pct";
+/// The level effects with their keys besides `effect` (the optional ones included; every effect accepts
+/// `requires_flags`).
+pub const FACILITY_EFFECTS: [(&str, &[&str]); 8] = [
+    (FX_SHOP_PCT, &["pct", "requires_flags"]),
+    (FX_RECIPE_PCT, &["pct", "recipe_tags", "requires_flags"]),
+    (FX_REST_UPKEEP, &["delta", "requires_flags"]),
+    (FX_SET_FLAG, &["key", "value", "requires_flags"]),
+    (FX_BUNKS, &["delta", "requires_flags"]),
+    (FX_ALERT_PCT, &["pct", "meter", "requires_flags"]),
+    (FX_REST_REFUND, &["every", "item", "count", "requires_flags"]),
+    (FX_UPGRADE_PCT, &["pct", "facility", "requires_flags"]),
+];
 
 /// One level row, read leniently (the content checks report bad rows).
 #[derive(Debug, Clone, Default, PartialEq)]
 pub struct FacilityLevel {
     pub level: i64,
     pub name: String,
+    pub desc: String,
     pub scrap_cost: i64,
     pub materials: IndexMap<String, i64>,
     pub requires_flags: Value,
@@ -58,6 +86,7 @@ impl FacilityLevel {
         Self {
             level: json::i(o, "level", 0),
             name: json::s(o, "name"),
+            desc: json::s(o, "desc"),
             scrap_cost: json::i(o, "scrap_cost", 0).max(0),
             materials: json::ints(json::get(o, "materials")).into_iter().filter(|(_, n)| *n > 0).collect(),
             requires_flags: o.get("requires_flags").cloned().unwrap_or(Value::Array(Vec::new())),

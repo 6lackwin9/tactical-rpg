@@ -125,7 +125,8 @@ fn a_facility_checks_clean_and_each_bad_field_is_one_error() {
         ("an unknown material", with(&good, &["levels", "1", "materials"], json!({"ghost": 1})), "unknown material item 'ghost'"),
         ("a material count of 0", with(&good, &["levels", "1", "materials", "timber"], json!(0)), "material 'timber' count must be 1..99"),
         ("an unknown level key", with(&good, &["levels", "2", "text"], json!("x")), "unknown key 'text'"),
-        ("an unknown effect", with(&good, &["levels", "2", "effects", "0", "effect"], json!("bunks")), "unknown effect 'bunks'"),
+        ("a non-text level desc", with(&good, &["levels", "2", "desc"], json!(42)), "desc must be text"),
+        ("an unknown effect", with(&good, &["levels", "2", "effects", "0", "effect"], json!("bogus")), "unknown effect 'bogus'"),
         ("a pct past 100", with(&good, &["levels", "2", "effects", "0", "pct"], json!(120)), "pct must be a whole number 10..100"),
         ("a rest delta too large", with(&good, &["levels", "2", "effects", "1", "delta"], json!(10)), "delta must be a whole number -9..9"),
         ("a bad flag key", with(&good, &["levels", "1", "effects", "1", "key"], json!("Bad Key")), "must be a flag key"),
@@ -134,6 +135,33 @@ fn a_facility_checks_clean_and_each_bad_field_is_one_error() {
     ];
     for (tag, bad, needle) in cases {
         one(added(&v, FACILITIES_KIND, &good, &bad), needle, tag);
+    }
+    // PR7-18: desc, per-effect requires_flags, bunks, alert_pct, rest_refund, upgrade_pct check clean and reject bad shapes
+    let fx2 = json!({"id": "bunkhouse", "name": "Bunkhouse", "keeper_character": "smith", "levels": [
+        {"level": 1, "name": "Base", "desc": "Six cots.", "scrap_cost": 0, "effects": [
+            {"effect": "upgrade_pct", "pct": 80, "requires_flags": [{"key": "w.helper_saved", "value": true}]}
+        ]},
+        {"level": 2, "name": "Frames", "desc": "Two extra cots.", "scrap_cost": 50, "effects": [
+            {"effect": "bunks", "delta": 2},
+            {"effect": "alert_pct", "pct": 90}
+        ]},
+        {"level": 3, "name": "Seals", "desc": "Returns supplies every second rest.", "scrap_cost": 80, "effects": [
+            {"effect": "rest_refund", "every": 2, "item": "supplies", "count": 1},
+            {"effect": "rest_refund", "every": 3, "item": "timber", "count": 1, "requires_flags": [{"key": "w.timber_deal", "value": true}]}
+        ]}
+    ]});
+    assert!(errors_of(&v, FACILITIES_KIND, &fx2).is_empty(), "{:?}", errors_of(&v, FACILITIES_KIND, &fx2));
+    let fx2_cases: Vec<(&str, Value, &str)> = vec![
+        ("bunks delta 0", with(&fx2, &["levels", "1", "effects", "0", "delta"], json!(0)), "delta must be a whole number 1..9"),
+        ("alert_pct bad meter", with(&fx2, &["levels", "1", "effects", "1", "meter"], json!("")), "meter must be a non-empty meter id"),
+        ("rest_refund bad every", with(&fx2, &["levels", "2", "effects", "0", "every"], json!(0)), "every must be a whole number 1..10"),
+        ("rest_refund bad item", with(&fx2, &["levels", "2", "effects", "0", "item"], json!("ghost")), "unknown refund item 'ghost'"),
+        ("rest_refund bad count", with(&fx2, &["levels", "2", "effects", "0", "count"], json!(0)), "count must be a whole number 1..99"),
+        ("upgrade_pct bad pct", with(&fx2, &["levels", "0", "effects", "0", "pct"], json!(5)), "pct must be a whole number 10..100"),
+        ("effect bad requires_flags", with(&fx2, &["levels", "0", "effects", "0", "requires_flags"], json!("bad")), "requires flags"),
+    ];
+    for (tag, bad, needle) in fx2_cases {
+        one(added(&v, FACILITIES_KIND, &fx2, &bad), needle, tag);
     }
     let mut four = good.clone();
     four["levels"].as_array_mut().unwrap().push(json!({"level": 4, "name": "Too far", "scrap_cost": 1}));

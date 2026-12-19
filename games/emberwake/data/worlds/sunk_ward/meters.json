@@ -71,6 +71,34 @@
 							"card": "extinguished_breach"
 						}
 					]
+				},
+				{
+					"id": "a_breach_act2",
+					"at": "breach",
+					"acts": [
+						2
+					],
+					"warn": "Breach! Inquisitor-General Ruthven's breach teams are forcing the Sluice Undercroft grates!",
+					"effects": [
+						{
+							"effect": "start_siege",
+							"siege": "sluice_siege_act2"
+						}
+					]
+				},
+				{
+					"id": "a_breach_act3",
+					"at": "breach",
+					"acts": [
+						3
+					],
+					"warn": "Breach! Act 3 Inquisition purifiers are storming the Sluice Undercroft!",
+					"effects": [
+						{
+							"effect": "start_siege",
+							"siege": "sluice_siege_act3"
+						}
+					]
 				}
 			],
 			"inputs": [
@@ -227,6 +255,21 @@
 					],
 					"restart_days": 14,
 					"warn": "The Red Tithing falls early: a lesser tithing, and the Inquisition's Alert rises by 10."
+				},
+				{
+					"id": "d_zero_act3",
+					"at": 0,
+					"acts": [
+						3
+					],
+					"warn": "The Great Tithing bells ring across Cinderreach. The city falls dark.",
+					"effects": [
+						{
+							"effect": "end",
+							"kind": "fail",
+							"card": "extinguished_tithing"
+						}
+					]
 				}
 			],
 			"inputs": [],
@@ -236,6 +279,71 @@
 				"short": "Tithing",
 				"icon": "ui/hud/doom_clock.png",
 				"order": 1
+			},
+			"tags": []
+		},
+		{
+			"id": "doctrine",
+			"name": "Cell Doctrine",
+			"description": "Negative leans Preservationist (Cold Steel, Berek); positive leans Flesh-Broker (Inoculation, Sabina).",
+			"kind": "gauge",
+			"min": -100,
+			"max": 100,
+			"start": 0,
+			"unit": "",
+			"visible": true,
+			"scope": "campaign",
+			"bands": [
+				{
+					"id": "ironclad",
+					"name": "Ironclad",
+					"from": -100,
+					"tone": "calm"
+				},
+				{
+					"id": "preservationist",
+					"name": "Preservationist",
+					"from": -40,
+					"tone": "calm"
+				},
+				{
+					"id": "divided",
+					"name": "Divided",
+					"from": -15,
+					"tone": "warn"
+				},
+				{
+					"id": "pragmatist",
+					"name": "Pragmatist",
+					"from": 16,
+					"tone": "warn"
+				},
+				{
+					"id": "flesh_broker",
+					"name": "Flesh-Broker",
+					"from": 41,
+					"tone": "danger"
+				}
+			],
+			"rules": [],
+			"inputs": [
+				{
+					"on": "battle",
+					"outcomes": [
+						"won"
+					],
+					"delta": 2,
+					"hero": {
+						"strain_end": 50
+					}
+				}
+			],
+			"modifiers": [],
+			"floors": [],
+			"hud": {
+				"short": "Doctrine",
+				"icon": "ui/hud/alert.png",
+				"order": 3
 			},
 			"tags": []
 		}

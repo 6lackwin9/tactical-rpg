@@ -3520,7 +3520,7 @@ mod tests {
         assert!(!t.iter().any(|x| x.starts_with("Bunks") || x == "Wounded"), "classic: {t:?}");
         assert!(!c.w.iter().any(|w| w.id == "stats.wounded"));
         let max = cx.gs().party.roster.party_max;
-        cx.gs_mut().party.roster = emberwake_world::state::RosterCaps { party_max: max, manifest: emberwake_data::RosterManifest::from_obj(json!({"bunks": 6}).as_object().unwrap()) };
+        cx.gs_mut().party.roster = emberwake_world::state::RosterCaps { party_max: max, manifest: emberwake_data::RosterManifest::from_obj(json!({"bunks": 6}).as_object().unwrap()), ..Default::default() };
         cx.gs_mut().party.member_mut(&member).unwrap().add_condition(emberwake_world::roster::WOUNDED);
         let (hp, field, wounded) = crate::hub::field_hp(&cx, cx.gs().party.member(&member).unwrap());
         assert!(wounded && hp <= field);
@@ -3811,7 +3811,7 @@ mod fit_tests {
         let mut cx = game_cx();
         if bunks > 0 {
             let max = cx.gs().party.roster.party_max;
-            cx.gs_mut().party.roster = emberwake_world::state::RosterCaps { party_max: max, manifest: emberwake_data::RosterManifest::from_obj(json!({"bunks": bunks, "bunks_max": bunks}).as_object().unwrap()) };
+            cx.gs_mut().party.roster = emberwake_world::state::RosterCaps { party_max: max, manifest: emberwake_data::RosterManifest::from_obj(json!({"bunks": bunks, "bunks_max": bunks}).as_object().unwrap()), ..Default::default() };
         }
         let cap = if bunks > 0 { emberwake_world::roster::bunk_cap(cx.gs()) } else { cx.gs().party.roster.party_max };
         let max = cap.max(cx.gs().party.members.len() as i64) as usize;

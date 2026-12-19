@@ -265,3 +265,89 @@ fn the_supply_price_follows_the_act_multiplier_in_offers_buy_and_trade() {
     // the stock prices are unchanged by it
     assert_eq!(prices(&shop::offers(&d, &gs, "stall")), prices(&shop::offers(&data(), &state(&data()), "stall")));
 }
+
+#[test]
+fn pr7_18_bunks_alert_pct_rest_refund_conditional_effects_and_desc() {
+    let bunkhouse = json!({"id": "bunkhouse", "name": "Bunkhouse", "keeper_character": "smith", "levels": [
+        {"level": 1, "name": "Dry Cots", "desc": "Six dry cots.", "scrap_cost": 0, "effects": [
+            {"effect": "upgrade_pct", "pct": 80, "requires_flags": [{"key": "w.helper_saved", "value": true}]}
+        ]},
+        {"level": 2, "name": "Timber Frames", "desc": "Two extra bunks and quieter runs.", "scrap_cost": 100, "effects": [
+            {"effect": "bunks", "delta": 2},
+            {"effect": "alert_pct", "pct": 80}
+        ]},
+        {"level": 3, "name": "Smoke Seals", "desc": "Returns 1 supply every 2nd rest.", "scrap_cost": 100, "effects": [
+            {"effect": "rest_refund", "every": 2, "item": "supplies", "count": 1},
+            {"effect": "rest_refund", "every": 2, "item": "timber", "count": 1, "requires_flags": [{"key": "w.timber_deal", "value": true}]}
+        ]}
+    ]});
+    let alert_meter = json!({"id": "alert", "name": "Alert", "kind": "gauge", "min": 0, "max": 100, "start": 0, "inputs": [
+        {"on": "battle", "tags": ["loud"], "outcomes": ["won"], "delta": 10}
+    ]});
+    let worlds = json!({"w": {"manifest": {"id": "w", "start_location": "hub", "start_party": ["hero"], "campaign": {"start_act": 2},
+        "roster": {"bunks": 6, "bunks_max": 8, "rules": []},
+        "rest": {"days": 1, "cost": 1, "where": "rest_places", "on_enter": false, "needs_upkeep": true}}, "own": {
+        "locations": with_ids("w", json!([{"id": "hub", "name": "Hub", "rest": true}])),
+        "characters": with_ids("w", json!([{"id": "smith", "name": "Smith", "role": "npc"}])),
+        "meters": with_ids("w", json!([alert_meter])),
+        "facilities": with_ids("w", json!([bunkhouse]))
+    }}});
+    let catalog = json!({
+        "classes": [{"id": "fighter", "name": "Fighter"}],
+        "units": [{"id": "hero", "name": "Hero", "side": "party", "class_id": "fighter", "level": 1}],
+        "items": [{"id": "timber", "name": "Timber", "item_type": "MATERIAL", "value": 2}]
+    });
+    let d = Data::from_values(&catalog, &worlds, &json!({}));
+    let mut party = PartyState::default();
+    party.members.push(UnitState::create("hero", "hero"));
+    let mut gs = GameState::create(&d, "w", party);
+    gs.party.gold = 500;
+    gs.party.supplies = 10;
+    explore::enter(&d, &mut gs, "hub", explore::SPAWN);
+
+    // Level 1: bunk cap is 6, upgrade_pct inactive before flag, desc surfaces in view
+    assert_eq!(rpgkit_world::roster::bunk_cap(&gs), 6);
+    assert_eq!(facility::upgrade_pct(&d, &gs, "w:bunkhouse"), 100);
+    let v = facility::view(&d, &gs, "w:smith");
+    let row = json::dict(&v[0]);
+    assert_eq!(json::s(json::dget(row, "next"), "desc"), "Two extra bunks and quieter runs.");
+    assert_eq!(json::sget(json::dget(row, "next"), "cost"), ["100 gold"]);
+
+    // Flag sets conditional -20% upgrade_pct on bunkhouse (100 -> 80)
+    gs.set_flag("w.helper_saved", json!(true));
+    assert_eq!(facility::upgrade_pct(&d, &gs, "w:bunkhouse"), 80);
+    let v2 = facility::view(&d, &gs, "w:smith");
+    assert_eq!(json::sget(json::dget(json::dict(&v2[0]), "next"), "cost"), ["80 gold"]);
+
+    // Buy level 2: pays 80 gold, raises bunk cap 6 -> 8, alert_pct scales loud battle gain 10 -> 8
+    let res = facility::upgrade(&d, &mut gs, "w:bunkhouse");
+    assert!(json::b(&res, "ok", false), "{res:?}");
+    assert_eq!(gs.party.gold, 420);
+    assert_eq!(rpgkit_world::roster::bunk_cap(&gs), 8);
+    assert_eq!(gs.read_flag("roster.bunks"), Some(json!(8)));
+    assert_eq!(facility::alert_pct(&d, &gs, "alert"), 80);
+    campaign::tick(&d, &mut gs, &campaign::Cause::Battle { encounter: "w:e".into(), tags: vec!["loud".into()], outcome: "won".into(), heroes: Vec::new() });
+    assert_eq!(gs.read_flag("meter.alert"), Some(json!(8)), "alert_pct 80% scales +10 gain to +8");
+
+    // Buy level 3 (also discounted 100 -> 80): rest_refund refunds 1 supply every 2nd rest
+    let res3 = facility::upgrade(&d, &mut gs, "w:bunkhouse");
+    assert!(json::b(&res3, "ok", false), "{res3:?}");
+    assert_eq!(gs.party.gold, 340);
+    // Rest 1: spends 1 supply (10 -> 9), rests = 1 (no refund yet)
+    gs.party.members[0].hp_lost = 1;
+    let r1 = campaign::purse::rest(&d, &mut gs);
+    assert!(json::b(&r1, "ok", false), "{r1:?}");
+    assert_eq!((gs.party.supplies, gs.campaign.as_ref().unwrap().rests), (9, 1));
+    // Save round-trip preserves campaign.rests
+    let saved = gs.to_value();
+    let reloaded = GameState::from_dict(&d, json::dict(&saved));
+    assert_eq!(reloaded.validate(&d), Vec::<String>::new());
+    assert_eq!(reloaded.campaign.as_ref().unwrap().rests, 1);
+    // Rest 2 with timber_deal flag: spends 1 supply (9 -> 8), refunds 1 supply (8 -> 9) AND 1 timber!
+    gs.set_flag("w.timber_deal", json!(true));
+    gs.party.members[0].hp_lost = 1;
+    let r2 = campaign::purse::rest(&d, &mut gs);
+    assert!(json::b(&r2, "ok", false), "{r2:?}");
+    assert_eq!((gs.party.supplies, gs.party.stash.get("timber").copied(), gs.campaign.as_ref().unwrap().rests), (9, Some(1), 2));
+}
+

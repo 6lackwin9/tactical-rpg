@@ -3301,6 +3301,847 @@
 			],
 			"loot": [],
 			"dojo": "hero"
+		},
+		{
+			"id": "suture_priest",
+			"name": "Cloister Suture-Priest",
+			"short_name": "Suture-Priest",
+			"side": "enemy",
+			"description": "Embalming Cloister surgical attendant armed with bone-saws and caustic phials.",
+			"class_id": "priest",
+			"level": 7,
+			"tier": "elite",
+			"spend": {},
+			"stat_mode": "derived",
+			"ap": 0,
+			"power": 0,
+			"armor": 22,
+			"poise": 48,
+			"art": "mage/inquisitorial_purifier",
+			"palette": "",
+			"portrait_tier": "",
+			"skill_cap": 0,
+			"extra_skills": [
+				"strain_bite",
+				"mend"
+			],
+			"loadout": [],
+			"deck": {
+				"active": [
+					"strain_bite",
+					"mend"
+				],
+				"order": {
+					"assault": [
+						"strain_bite"
+					],
+					"support": [
+						"mend"
+					]
+				},
+				"passive": [
+					"aberrant_strain"
+				]
+			},
+			"default_intent": "",
+			"ai_role": "SUPPORT",
+			"target_pref": "WEAKEST",
+			"flee_ratio": 0.0,
+			"defend_below": 0.35,
+			"prefer_level": 0,
+			"status_resist": {},
+			"reckless": false,
+			"heal_below": 0.65,
+			"tactics": [],
+			"main_hand": "quells_bone_saws",
+			"off_hand": "none",
+			"head": "",
+			"body": "arm_cleric_vestment",
+			"accessory_1": "",
+			"accessory_2": "",
+			"pouch": [
+				"none"
+			],
+			"loot": [
+				{
+					"item": "rock_salt",
+					"chance": 25
+				},
+				{
+					"item": "slot_eye_tissue",
+					"chance": 18
+				}
+			]
+		},
+		{
+			"id": "chief_anatomist_lazar",
+			"name": "Chief Anatomist Lazar",
+			"short_name": "Lazar",
+			"side": "enemy",
+			"description": "Master of St. Lyra's Embalming Cloisters and Sabina Kress's former mentor.",
+			"class_id": "mage",
+			"level": 8,
+			"tier": "boss",
+			"spend": {},
+			"stat_mode": "derived",
+			"ap": 0,
+			"power": 0,
+			"armor": 34,
+			"poise": 85,
+			"art": "mage/inquisitorial_purifier",
+			"palette": "",
+			"portrait_tier": "",
+			"skill_cap": 0,
+			"extra_skills": [
+				"strain_bite",
+				"prelates_censure",
+				"caustic_vomit"
+			],
+			"loadout": [],
+			"deck": {
+				"active": [
+					"strain_bite",
+					"prelates_censure",
+					"caustic_vomit"
+				],
+				"order": {
+					"assault": [
+						"strain_bite",
+						"prelates_censure",
+						"caustic_vomit"
+					]
+				},
+				"passive": [
+					"aberrant_strain"
+				]
+			},
+			"default_intent": "",
+			"ai_role": "SNIPER",
+			"target_pref": "WEAKEST",
+			"flee_ratio": 0.0,
+			"defend_below": 0.35,
+			"prefer_level": 0,
+			"status_resist": {},
+			"reckless": false,
+			"heal_below": 0.65,
+			"tactics": [],
+			"main_hand": "quells_bone_saws",
+			"off_hand": "none",
+			"head": "",
+			"body": "arm_mage_robe",
+			"accessory_1": "",
+			"accessory_2": "",
+			"pouch": [
+				"none"
+			],
+			"loot": [
+				{
+					"item": "slot_eye_tissue",
+					"chance": 50
+				},
+				{
+					"item": "titan_marrow_core",
+					"chance": 25
+				}
+			]
+		},
+		{
+			"id": "penitent_bell_warden",
+			"name": "Penitent Bell-Warden",
+			"short_name": "Bell-Warden",
+			"side": "enemy",
+			"description": "A calcifying Stage IV Living Martyr bolted into the bronze yoke of St. Lyra's curfew bell.",
+			"class_id": "brawler",
+			"level": 9,
+			"tier": "boss",
+			"spend": {},
+			"stat_mode": "derived",
+			"ap": 0,
+			"power": 0,
+			"armor": 48,
+			"poise": 105,
+			"art": "warrior/overseer_grendel",
+			"palette": "",
+			"portrait_tier": "",
+			"skill_cap": 0,
+			"extra_skills": [
+				"strain_bite",
+				"sanctified_decapitation"
+			],
+			"loadout": [],
+			"deck": {
+				"active": [
+					"strain_bite",
+					"slag_charge",
+					"sanctified_decapitation"
+				],
+				"order": {
+					"assault": [
+						"strain_bite",
+						"sanctified_decapitation"
+					],
+					"maneuver": [
+						"slag_charge"
+					]
+				},
+				"passive": [
+					"aberrant_strain"
+				]
+			},
+			"default_intent": "",
+			"ai_role": "AGGRESSOR",
+			"target_pref": "NEAREST",
+			"flee_ratio": 0.0,
+			"defend_below": 0.35,
+			"prefer_level": 0,
+			"status_resist": {},
+			"reckless": false,
+			"heal_below": 0.65,
+			"tactics": [],
+			"main_hand": "grendels_slag_hammer",
+			"off_hand": "none",
+			"head": "",
+			"body": "watch_cuirass",
+			"accessory_1": "",
+			"accessory_2": "",
+			"pouch": [
+				"none"
+			],
+			"loot": [
+				{
+					"item": "slot_bone_spur",
+					"chance": 40
+				},
+				{
+					"item": "titan_marrow_core",
+					"chance": 25
+				}
+			]
+		},
+		{
+			"id": "inquisitor_general_ruthven",
+			"name": "Inquisitor-General Ruthven",
+			"short_name": "Ruthven",
+			"side": "enemy",
+			"description": "The Blind Eye: iron-masked commander of the High Bastion Inquisition.",
+			"class_id": "warrior",
+			"level": 9,
+			"tier": "boss",
+			"spend": {},
+			"stat_mode": "derived",
+			"ap": 0,
+			"power": 0,
+			"armor": 56,
+			"poise": 110,
+			"art": "warrior/inquisitor_prelate_nemeth",
+			"palette": "nemeth",
+			"portrait_tier": "",
+			"skill_cap": 0,
+			"extra_skills": [
+				"sanctified_decapitation",
+				"prelates_censure",
+				"inquisitorial_parry"
+			],
+			"loadout": [],
+			"deck": {
+				"active": [
+					"sanctified_decapitation",
+					"prelates_censure",
+					"inquisitorial_parry"
+				],
+				"order": {
+					"assault": [
+						"sanctified_decapitation",
+						"prelates_censure"
+					],
+					"guard": [
+						"inquisitorial_parry",
+						"active_guard"
+					]
+				}
+			},
+			"default_intent": "",
+			"ai_role": "AGGRESSOR",
+			"target_pref": "TOUGHEST",
+			"flee_ratio": 0.0,
+			"defend_below": 0.35,
+			"prefer_level": 0,
+			"status_resist": {},
+			"reckless": false,
+			"heal_below": 0.65,
+			"tactics": [],
+			"main_hand": "prelates_blade",
+			"off_hand": "none",
+			"head": "",
+			"body": "watch_cuirass",
+			"accessory_1": "",
+			"accessory_2": "",
+			"pouch": [
+				"none"
+			],
+			"loot": [
+				{
+					"item": "black_iron_ingot",
+					"chance": 50
+				}
+			]
+		},
+		{
+			"id": "first_apostle_saint_warden",
+			"name": "First Apostle Saint-Warden",
+			"short_name": "Saint-Warden",
+			"side": "enemy",
+			"description": "An embalmed reliquary corpse-knight awakened beneath St. Lyra's nave.",
+			"class_id": "warrior",
+			"level": 10,
+			"tier": "boss",
+			"spend": {},
+			"stat_mode": "derived",
+			"ap": 0,
+			"power": 0,
+			"armor": 60,
+			"poise": 120,
+			"art": "warrior/calcified_husk",
+			"palette": "",
+			"portrait_tier": "",
+			"skill_cap": 0,
+			"extra_skills": [
+				"strain_bite",
+				"sanctified_decapitation",
+				"inquisitorial_parry"
+			],
+			"loadout": [],
+			"deck": {
+				"active": [
+					"strain_bite",
+					"sanctified_decapitation",
+					"inquisitorial_parry"
+				],
+				"order": {
+					"assault": [
+						"strain_bite",
+						"sanctified_decapitation"
+					],
+					"guard": [
+						"inquisitorial_parry",
+						"active_guard"
+					]
+				},
+				"passive": [
+					"aberrant_strain"
+				]
+			},
+			"default_intent": "",
+			"ai_role": "AGGRESSOR",
+			"target_pref": "NEAREST",
+			"flee_ratio": 0.0,
+			"defend_below": 0.35,
+			"prefer_level": 0,
+			"status_resist": {},
+			"reckless": false,
+			"heal_below": 0.65,
+			"tactics": [],
+			"main_hand": "prelates_blade",
+			"off_hand": "none",
+			"head": "",
+			"body": "watch_cuirass",
+			"accessory_1": "",
+			"accessory_2": "",
+			"pouch": [
+				"none"
+			],
+			"loot": [
+				{
+					"item": "titan_marrow_core",
+					"chance": 50
+				}
+			]
+		},
+		{
+			"id": "foundry_master_jessop",
+			"name": "Foundry-Master Jessop",
+			"short_name": "Jessop",
+			"side": "enemy",
+			"description": "Master of the Fourth Kiln inner foundry who sold apprentices to the Tithing.",
+			"class_id": "brawler",
+			"level": 8,
+			"tier": "boss",
+			"spend": {},
+			"stat_mode": "derived",
+			"ap": 0,
+			"power": 0,
+			"armor": 44,
+			"poise": 90,
+			"art": "brawler/guild_master_orlov",
+			"palette": "",
+			"portrait_tier": "",
+			"skill_cap": 0,
+			"extra_skills": [
+				"pneumatic_hammer_strike",
+				"sanctified_decapitation"
+			],
+			"loadout": [],
+			"deck": {
+				"active": [
+					"pneumatic_hammer_strike",
+					"slag_charge",
+					"sanctified_decapitation"
+				],
+				"order": {
+					"assault": [
+						"pneumatic_hammer_strike",
+						"sanctified_decapitation"
+					],
+					"maneuver": [
+						"slag_charge"
+					]
+				}
+			},
+			"default_intent": "",
+			"ai_role": "AGGRESSOR",
+			"target_pref": "NEAREST",
+			"flee_ratio": 0.0,
+			"defend_below": 0.35,
+			"prefer_level": 0,
+			"status_resist": {},
+			"reckless": false,
+			"heal_below": 0.65,
+			"tactics": [],
+			"main_hand": "grendels_slag_hammer",
+			"off_hand": "none",
+			"head": "",
+			"body": "watch_cuirass",
+			"accessory_1": "",
+			"accessory_2": "",
+			"pouch": [
+				"none"
+			],
+			"loot": [
+				{
+					"item": "black_iron_ingot",
+					"chance": 50
+				}
+			]
+		},
+		{
+			"id": "chorus_cantor",
+			"name": "Awakening Chorus Cantor",
+			"short_name": "Cantor",
+			"side": "enemy",
+			"description": "Gilded bone-fork chanter amplifying the Slumbering Root's pulse.",
+			"class_id": "mage",
+			"level": 10,
+			"tier": "elite",
+			"spend": {},
+			"stat_mode": "derived",
+			"ap": 0,
+			"power": 0,
+			"armor": 28,
+			"poise": 60,
+			"art": "mage/inquisitorial_purifier",
+			"palette": "",
+			"portrait_tier": "",
+			"skill_cap": 0,
+			"extra_skills": [
+				"strain_bite",
+				"caustic_vomit",
+				"prelates_censure"
+			],
+			"loadout": [],
+			"deck": {
+				"active": [
+					"strain_bite",
+					"caustic_vomit",
+					"prelates_censure"
+				],
+				"order": {
+					"assault": [
+						"strain_bite",
+						"caustic_vomit",
+						"prelates_censure"
+					]
+				},
+				"passive": [
+					"aberrant_strain"
+				]
+			},
+			"default_intent": "",
+			"ai_role": "SNIPER",
+			"target_pref": "WEAKEST",
+			"flee_ratio": 0.0,
+			"defend_below": 0.3,
+			"prefer_level": 0,
+			"status_resist": {},
+			"reckless": false,
+			"heal_below": 0.65,
+			"tactics": [],
+			"main_hand": "brass_vitriol_sprayer",
+			"off_hand": "none",
+			"head": "",
+			"body": "arm_mage_robe",
+			"accessory_1": "",
+			"accessory_2": "",
+			"pouch": [
+				"none"
+			],
+			"loot": [
+				{
+					"item": "slot_eye_tissue",
+					"chance": 30
+				},
+				{
+					"item": "rock_salt",
+					"chance": 25
+				}
+			]
+		},
+		{
+			"id": "warden_inquisitor_ulric",
+			"name": "Warden-Inquisitor Ulric",
+			"short_name": "Ulric",
+			"side": "enemy",
+			"description": "Stage IV black-stone Living Saint bolted directly into Fourth-Kiln marrow conduit hoses.",
+			"class_id": "warrior",
+			"level": 10,
+			"tier": "boss",
+			"spend": {},
+			"stat_mode": "derived",
+			"ap": 0,
+			"power": 0,
+			"armor": 62,
+			"poise": 125,
+			"art": "warrior/overseer_grendel",
+			"palette": "",
+			"portrait_tier": "",
+			"skill_cap": 0,
+			"extra_skills": [
+				"strain_bite",
+				"sanctified_decapitation",
+				"inquisitorial_parry"
+			],
+			"loadout": [],
+			"deck": {
+				"active": [
+					"strain_bite",
+					"sanctified_decapitation",
+					"inquisitorial_parry"
+				],
+				"order": {
+					"assault": [
+						"strain_bite",
+						"sanctified_decapitation"
+					],
+					"guard": [
+						"inquisitorial_parry",
+						"active_guard"
+					]
+				},
+				"passive": [
+					"aberrant_strain"
+				]
+			},
+			"default_intent": "",
+			"ai_role": "AGGRESSOR",
+			"target_pref": "NEAREST",
+			"flee_ratio": 0.0,
+			"defend_below": 0.3,
+			"prefer_level": 0,
+			"status_resist": {},
+			"reckless": false,
+			"heal_below": 0.65,
+			"tactics": [],
+			"main_hand": "grendels_slag_hammer",
+			"off_hand": "none",
+			"head": "",
+			"body": "watch_cuirass",
+			"accessory_1": "",
+			"accessory_2": "",
+			"pouch": [
+				"none"
+			],
+			"loot": [
+				{
+					"item": "titan_marrow_core",
+					"chance": 40
+				},
+				{
+					"item": "black_iron_ingot",
+					"chance": 50
+				}
+			]
+		},
+		{
+			"id": "cantor_ysolde",
+			"name": "Cantor Ysolde",
+			"short_name": "Ysolde",
+			"side": "enemy",
+			"description": "Former Lullaby House choir-mistress leading the Awakening Chorus over the resonant geyser.",
+			"class_id": "priest",
+			"level": 10,
+			"tier": "boss",
+			"spend": {},
+			"stat_mode": "derived",
+			"ap": 0,
+			"power": 0,
+			"armor": 40,
+			"poise": 100,
+			"art": "mage/inquisitorial_purifier",
+			"palette": "",
+			"portrait_tier": "",
+			"skill_cap": 0,
+			"extra_skills": [
+				"strain_bite",
+				"prelates_censure",
+				"mend"
+			],
+			"loadout": [],
+			"deck": {
+				"active": [
+					"strain_bite",
+					"prelates_censure",
+					"mend"
+				],
+				"order": {
+					"assault": [
+						"strain_bite",
+						"prelates_censure"
+					],
+					"support": [
+						"mend"
+					]
+				},
+				"passive": [
+					"aberrant_strain"
+				]
+			},
+			"default_intent": "",
+			"ai_role": "SUPPORT",
+			"target_pref": "WEAKEST",
+			"flee_ratio": 0.0,
+			"defend_below": 0.3,
+			"prefer_level": 0,
+			"status_resist": {},
+			"reckless": false,
+			"heal_below": 0.65,
+			"tactics": [],
+			"main_hand": "bronze_censer",
+			"off_hand": "none",
+			"head": "",
+			"body": "watch_cuirass",
+			"accessory_1": "",
+			"accessory_2": "",
+			"pouch": [
+				"none"
+			],
+			"loot": [
+				{
+					"item": "titan_marrow_core",
+					"chance": 40
+				}
+			]
+		},
+		{
+			"id": "saint_aberration",
+			"name": "Unbound Saint-Aberration",
+			"short_name": "Saint-Aberration",
+			"side": "enemy",
+			"description": "The Crucible captive after shattering Lazar's cranial yoke—a 2x2 black-stone monstrosity.",
+			"class_id": "brawler",
+			"level": 10,
+			"tier": "boss",
+			"spend": {},
+			"stat_mode": "derived",
+			"ap": 0,
+			"power": 0,
+			"armor": 55,
+			"poise": 130,
+			"footprint": 2,
+			"art": "brawler/calcified_amalgam",
+			"palette": "",
+			"portrait_tier": "",
+			"skill_cap": 0,
+			"extra_skills": [
+				"strain_bite",
+				"sanctified_decapitation"
+			],
+			"loadout": [],
+			"deck": {
+				"active": [
+					"strain_bite",
+					"slag_charge",
+					"sanctified_decapitation"
+				],
+				"order": {
+					"assault": [
+						"strain_bite",
+						"sanctified_decapitation"
+					],
+					"maneuver": [
+						"slag_charge"
+					]
+				},
+				"passive": [
+					"aberrant_strain"
+				]
+			},
+			"default_intent": "",
+			"ai_role": "AGGRESSOR",
+			"target_pref": "NEAREST",
+			"flee_ratio": 0.0,
+			"defend_below": 0.3,
+			"prefer_level": 0,
+			"status_resist": {},
+			"reckless": false,
+			"heal_below": 0.65,
+			"tactics": [],
+			"main_hand": "grendels_slag_hammer",
+			"off_hand": "none",
+			"head": "",
+			"body": "watch_cuirass",
+			"accessory_1": "",
+			"accessory_2": "",
+			"pouch": [
+				"none"
+			],
+			"loot": [
+				{
+					"item": "titan_marrow_core",
+					"chance": 100
+				}
+			]
+		},
+		{
+			"id": "arch_prelate_othemar",
+			"name": "Arch-Prelate Othemar",
+			"short_name": "Othemar",
+			"side": "enemy",
+			"description": "Sixty-four-year-old half-petrified corpse-king wired into the High Altar's gilded throne.",
+			"class_id": "priest",
+			"level": 10,
+			"tier": "boss",
+			"spend": {},
+			"stat_mode": "derived",
+			"ap": 0,
+			"power": 0,
+			"armor": 54,
+			"poise": 130,
+			"art": "warrior/inquisitor_prelate_nemeth",
+			"palette": "nemeth",
+			"portrait_tier": "",
+			"skill_cap": 0,
+			"extra_skills": [
+				"strain_bite",
+				"prelates_censure",
+				"sanctified_decapitation"
+			],
+			"loadout": [],
+			"deck": {
+				"active": [
+					"strain_bite",
+					"prelates_censure",
+					"sanctified_decapitation"
+				],
+				"order": {
+					"assault": [
+						"strain_bite",
+						"prelates_censure",
+						"sanctified_decapitation"
+					]
+				},
+				"passive": [
+					"aberrant_strain"
+				]
+			},
+			"default_intent": "",
+			"ai_role": "SUPPORT",
+			"target_pref": "WEAKEST",
+			"flee_ratio": 0.0,
+			"defend_below": 0.3,
+			"prefer_level": 0,
+			"status_resist": {},
+			"reckless": false,
+			"heal_below": 0.65,
+			"tactics": [],
+			"main_hand": "bronze_censer",
+			"off_hand": "none",
+			"head": "",
+			"body": "watch_cuirass",
+			"accessory_1": "",
+			"accessory_2": "",
+			"pouch": [
+				"none"
+			],
+			"loot": [
+				{
+					"item": "titan_marrow_core",
+					"chance": 100
+				}
+			]
+		},
+		{
+			"id": "dreaming_core",
+			"name": "The Dreaming Core",
+			"short_name": "Dreaming Core",
+			"side": "enemy",
+			"description": "The waking geological heart of the Slumbering Root beneath Cinderreach (2x2 leviathan).",
+			"class_id": "brawler",
+			"level": 10,
+			"tier": "boss",
+			"spend": {},
+			"stat_mode": "derived",
+			"ap": 0,
+			"power": 0,
+			"armor": 64,
+			"poise": 150,
+			"footprint": 2,
+			"art": "brawler/calcified_amalgam",
+			"palette": "",
+			"portrait_tier": "",
+			"skill_cap": 0,
+			"extra_skills": [
+				"strain_bite",
+				"caustic_vomit"
+			],
+			"loadout": [],
+			"deck": {
+				"active": [
+					"strain_bite",
+					"slag_charge",
+					"caustic_vomit"
+				],
+				"order": {
+					"assault": [
+						"strain_bite",
+						"caustic_vomit"
+					],
+					"maneuver": [
+						"slag_charge"
+					]
+				},
+				"passive": [
+					"aberrant_strain"
+				]
+			},
+			"default_intent": "",
+			"ai_role": "AGGRESSOR",
+			"target_pref": "NEAREST",
+			"flee_ratio": 0.0,
+			"defend_below": 0.3,
+			"prefer_level": 0,
+			"status_resist": {},
+			"reckless": false,
+			"heal_below": 0.65,
+			"tactics": [],
+			"main_hand": "grendels_slag_hammer",
+			"off_hand": "none",
+			"head": "",
+			"body": "watch_cuirass",
+			"accessory_1": "",
+			"accessory_2": "",
+			"pouch": [
+				"none"
+			],
+			"loot": []
 		}
 	]
 }

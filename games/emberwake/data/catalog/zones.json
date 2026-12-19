@@ -57,6 +57,22 @@
 			"rows": [],
 			"backdrop": "",
 			"ground": "floor"
+		},
+		{
+			"id": "high_bastion",
+			"name": "The High Bastion",
+			"description": "Upper Cinderreach: polished basalt boulevards, gothic buttresses, and magnesium curfew lamps.",
+			"rows": [],
+			"backdrop": "",
+			"ground": "stone"
+		},
+		{
+			"id": "mantle_fissure",
+			"name": "The Mantle Fissure",
+			"description": "Sub-basalt volcanic caldera beneath Cinderreach: bone-ivory rib arches, brass conduits, and abyssal resonance.",
+			"rows": [],
+			"backdrop": "",
+			"ground": "stone"
 		}
 	]
 }

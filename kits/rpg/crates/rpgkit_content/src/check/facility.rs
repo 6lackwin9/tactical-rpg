@@ -40,6 +40,9 @@ pub fn facility_errors(v: &View, e: &Dict) -> Vec<String> {
         if json::s(lv, "name").trim().is_empty() {
             errors.push(format!("{label}: name is required."));
         }
+        if lv.get("desc").is_some_and(|d| !d.is_string()) {
+            errors.push(format!("{label}: desc must be text."));
+        }
         errors.extend(int_key(lv, "scrap_cost", 0, SCRAP_COST_MAX, &label));
         match lv.get("materials") {
             None => {}
@@ -58,13 +61,13 @@ pub fn facility_errors(v: &View, e: &Dict) -> Vec<String> {
         if let Some(c) = lv.get("requires_flags") {
             errors.extend(condition_errors(c, &format!("{label} requires flags")));
         }
-        errors.extend(effect_errors(lv.get("effects"), &label));
+        errors.extend(effect_errors(v, lv.get("effects"), &label));
     }
     errors
 }
 
 /// The effects of a level row: a list of at most `LEVEL_EFFECTS_MAX` known effects with their keys.
-fn effect_errors(raw: Option<&Value>, label: &str) -> Vec<String> {
+fn effect_errors(v: &View, raw: Option<&Value>, label: &str) -> Vec<String> {
     let Some(raw) = raw else { return Vec::new() };
     let Some(list) = raw.as_array() else {
         return vec![format!("{label}: effects must be a list of {{effect, ...}}.")];
@@ -88,6 +91,9 @@ fn effect_errors(raw: Option<&Value>, label: &str) -> Vec<String> {
         let mut allowed = vec!["effect"];
         allowed.extend(keys.iter());
         errors.extend(unknown_keys(fx, &allowed, &el));
+        if let Some(c) = fx.get("requires_flags") {
+            errors.extend(condition_errors(c, &format!("{el} requires flags")));
+        }
         match name.as_str() {
             f::FX_SHOP_PCT | f::FX_RECIPE_PCT => {
                 let (lo, hi) = f::PCT_RANGE;
@@ -113,6 +119,43 @@ fn effect_errors(raw: Option<&Value>, label: &str) -> Vec<String> {
                 }
                 if !fx.get("value").is_some_and(|x| x.is_boolean() || x.is_string() || json::is_int(x)) {
                     errors.push(format!("{el}: value must be a bool, int or text."));
+                }
+            }
+            f::FX_BUNKS => {
+                let (lo, hi) = f::BUNKS_DELTA;
+                if !fx.get("delta").is_some_and(|d| int_in(d, lo, hi)) {
+                    errors.push(format!("{el}: delta must be a whole number {lo}..{hi}."));
+                }
+            }
+            f::FX_ALERT_PCT => {
+                let (lo, hi) = f::PCT_RANGE;
+                if !fx.get("pct").is_some_and(|p| int_in(p, lo, hi)) {
+                    errors.push(format!("{el}: pct must be a whole number {lo}..{hi}."));
+                }
+                if fx.get("meter").is_some_and(|m| m.as_str().is_none_or(|s| s.trim().is_empty())) {
+                    errors.push(format!("{el}: meter must be a non-empty meter id."));
+                }
+            }
+            f::FX_REST_REFUND => {
+                let (lo, hi) = f::REST_EVERY_RANGE;
+                if !fx.get("every").is_some_and(|e| int_in(e, lo, hi)) {
+                    errors.push(format!("{el}: every must be a whole number {lo}..{hi}."));
+                }
+                let item = json::s(fx, "item");
+                if item.is_empty() || (item != f::SUPPLIES_ITEM && !v.has("items", &item)) {
+                    errors.push(format!("{el}: unknown refund item '{item}' (use '{}' or a catalog item id).", f::SUPPLIES_ITEM));
+                }
+                if !fx.get("count").is_some_and(|c| int_in(c, 1, MATERIAL_COUNT_MAX)) {
+                    errors.push(format!("{el}: count must be a whole number 1..{MATERIAL_COUNT_MAX}."));
+                }
+            }
+            f::FX_UPGRADE_PCT => {
+                let (lo, hi) = f::PCT_RANGE;
+                if !fx.get("pct").is_some_and(|p| int_in(p, lo, hi)) {
+                    errors.push(format!("{el}: pct must be a whole number {lo}..{hi}."));
+                }
+                if fx.get("facility").is_some_and(|m| m.as_str().is_none_or(|s| s.trim().is_empty())) {
+                    errors.push(format!("{el}: facility must be a non-empty facility id."));
                 }
             }
             _ => {}

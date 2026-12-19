@@ -1,0 +1,171 @@
+{
+	"kind": "endings",
+	"version": 1,
+	"entries": [
+		{
+			"id": "ending_a_severance",
+			"name": "Black-Iron Severance",
+			"title": "Ending A: Black-Iron Severance",
+			"tone": "calm",
+			"art": "vg_ending_a",
+			"requires_flags": [],
+			"requires_meter": [
+				{
+					"id": "doctrine",
+					"op": "<=",
+					"value": 40
+				}
+			],
+			"epilogue_paragraphs": [
+				"Berek drives the quenched black-iron spikes into the Dreaming Core's brainstem. A single deafening crack rolls through the basalt, and the Slumbering Root dies cold.",
+				"The Red Tithing and the Lullaby Houses end forever. Every installed bone-pin petrifies harmlessly, raw marrow dries up across Cinderreach, and geothermal vents cool into a bitter soot-winter.",
+				"Above the chimneys, the Perpetual Ash-Shroud does not part—but the survivors rebuild Cinderreach by honest iron, tallow, and sweat alone."
+			],
+			"world_outcomes": [
+				{
+					"flag": "sunk_ward.lucan_rescued",
+					"value": true,
+					"text_if_true": "Lucan returns to Berek's Hearth, tending the quenched iron fires for a generation that knows no Tithing.",
+					"text_if_false": "Berek keeps an extra hammer hanging by the cold forge for an apprentice who never made it home."
+				},
+				{
+					"flag": "sunk_ward.wren_rescued",
+					"value": true,
+					"text_if_true": "Wren grows up free beneath Talia's Basin rafters, carrying chalk messages instead of ward brands.",
+					"text_if_false": "The viaduct decoy wagon's empty chains remain a warning on Talia's cipher wall."
+				},
+				{
+					"flag": "sunk_ward.ivo_rescued",
+					"value": true,
+					"text_if_true": "Ivo and Widow Varka turn the Sluice Undercroft into a free ward clinic and trade dock.",
+					"text_if_false": "The Water-Lock Basin stays quiet, its chalk marks fading into damp brick."
+				},
+				{
+					"flag": "pk6.chorus_halved",
+					"value": true,
+					"text_if_true": "The Awakening Chorus's bone-forks fall silent across the Mantle Fissure.",
+					"text_if_false": "Faint resonant chimes still echo up the deep shafts on winter nights."
+				}
+			],
+			"member_fates_template": {
+				"track": "calcification",
+				"member": "{name} endured under the Ash-Shroud ({stage}).",
+				"departed": "{name} is remembered on the Sluice wall ({cause}).",
+				"causes": {
+					"stayed": "{name} held the Slag Gate winch so the cell could escape.",
+					"story": "{name} turned to black stone holding the Mantle Fissure shut.",
+					"calcified": "{name} crossed Terminal Drift in service to Cinderreach."
+				}
+			},
+			"tags": []
+		},
+		{
+			"id": "ending_b_conduit",
+			"name": "The Living Conduit",
+			"title": "Ending B: The Living Conduit",
+			"tone": "warn",
+			"art": "vg_ending_b",
+			"requires_flags": [],
+			"requires_meter": [
+				{
+					"id": "doctrine",
+					"op": ">=",
+					"value": 41
+				}
+			],
+			"epilogue_paragraphs": [
+				"Chirurgeon Sabina binds refined bone-pins into the Core's crown, turning willing grafted wardens into living regulators of the Slumbering Root's dreams.",
+				"Geothermal warmth and marrow medicine survive across Cinderreach without another child ever stepping into a Lullaby House.",
+				"The Perpetual Ash-Shroud stays unbroken overhead, while far below the city the immortal wardens keep their silent, calcifying vigil."
+			],
+			"world_outcomes": [
+				{
+					"flag": "sunk_ward.lucan_rescued",
+					"value": true,
+					"text_if_true": "Lucan returns to Berek's Hearth, tending the quenched iron fires for a generation that knows no Tithing.",
+					"text_if_false": "Berek keeps an extra hammer hanging by the cold forge for an apprentice who never made it home."
+				},
+				{
+					"flag": "sunk_ward.wren_rescued",
+					"value": true,
+					"text_if_true": "Wren grows up free beneath Talia's Basin rafters, carrying chalk messages instead of ward brands.",
+					"text_if_false": "The viaduct decoy wagon's empty chains remain a warning on Talia's cipher wall."
+				},
+				{
+					"flag": "sunk_ward.ivo_rescued",
+					"value": true,
+					"text_if_true": "Ivo and Widow Varka turn the Sluice Undercroft into a free ward clinic and trade dock.",
+					"text_if_false": "The Water-Lock Basin stays quiet, its chalk marks fading into damp brick."
+				},
+				{
+					"flag": "pk6.chorus_halved",
+					"value": true,
+					"text_if_true": "The Awakening Chorus's bone-forks fall silent across the Mantle Fissure.",
+					"text_if_false": "Faint resonant chimes still echo up the deep shafts on winter nights."
+				}
+			],
+			"member_fates_template": {
+				"track": "calcification",
+				"member": "{name} endured under the Ash-Shroud ({stage}).",
+				"departed": "{name} is remembered on the Sluice wall ({cause}).",
+				"causes": {
+					"stayed": "{name} held the Slag Gate winch so the cell could escape.",
+					"story": "{name} turned to black stone holding the Mantle Fissure shut.",
+					"calcified": "{name} crossed Terminal Drift in service to Cinderreach."
+				}
+			},
+			"tags": []
+		},
+		{
+			"id": "ending_c_martyrdom",
+			"name": "Stone Martyrdom",
+			"title": "Ending C: Stone Martyrdom",
+			"tone": "danger",
+			"art": "vg_ending_c",
+			"requires_flags": [],
+			"requires_meter": [],
+			"epilogue_paragraphs": [
+				"Inside the ruptured caldera, the active strike team channels a final ossification surge straight through the wounded Dreaming Core.",
+				"Both the leviathan and the operatives petrify into towering black-stone pillars propping up the vault of Cinderreach, ending the Great Tithing at the price of their own lives.",
+				"The Perpetual Ash-Shroud stays dark above the spires, and down in the Sluice Undercroft, Berek, Talia, and the surviving cell keep their bunks swept forever."
+			],
+			"world_outcomes": [
+				{
+					"flag": "sunk_ward.lucan_rescued",
+					"value": true,
+					"text_if_true": "Lucan returns to Berek's Hearth, tending the quenched iron fires for a generation that knows no Tithing.",
+					"text_if_false": "Berek keeps an extra hammer hanging by the cold forge for an apprentice who never made it home."
+				},
+				{
+					"flag": "sunk_ward.wren_rescued",
+					"value": true,
+					"text_if_true": "Wren grows up free beneath Talia's Basin rafters, carrying chalk messages instead of ward brands.",
+					"text_if_false": "The viaduct decoy wagon's empty chains remain a warning on Talia's cipher wall."
+				},
+				{
+					"flag": "sunk_ward.ivo_rescued",
+					"value": true,
+					"text_if_true": "Ivo and Widow Varka turn the Sluice Undercroft into a free ward clinic and trade dock.",
+					"text_if_false": "The Water-Lock Basin stays quiet, its chalk marks fading into damp brick."
+				},
+				{
+					"flag": "pk6.chorus_halved",
+					"value": true,
+					"text_if_true": "The Awakening Chorus's bone-forks fall silent across the Mantle Fissure.",
+					"text_if_false": "Faint resonant chimes still echo up the deep shafts on winter nights."
+				}
+			],
+			"member_fates_template": {
+				"track": "calcification",
+				"member": "{name} endured under the Ash-Shroud ({stage}).",
+				"departed": "{name} is remembered on the Sluice wall ({cause}).",
+				"causes": {
+					"stayed": "{name} held the Slag Gate winch so the cell could escape.",
+					"story": "{name} turned to black stone holding the Mantle Fissure shut.",
+					"calcified": "{name} crossed Terminal Drift in service to Cinderreach."
+				}
+			},
+			"tags": []
+		}
+	]
+}
