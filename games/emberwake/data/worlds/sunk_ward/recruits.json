@@ -199,6 +199,102 @@
 			"level": "",
 			"fuse": {},
 			"tags": []
+		},
+		{
+			"id": "martyr_vanguard",
+			"name": "Calcifying Cage-Breaker",
+			"class_id": "warrior",
+			"base_units": [
+				"warrior"
+			],
+			"names": [
+				"Bramwell",
+				"Corin",
+				"Hal",
+				"Soren",
+				"Derrick"
+			],
+			"age_band": [
+				18,
+				24
+			],
+			"art": "portraits/common/warrior_cohort_levy.png",
+			"origins": [
+				"orig_watch_shield"
+			],
+			"temperaments": [
+				"temper_grim",
+				"temper_steady"
+			],
+			"level": "average",
+			"fuse": {
+				"per_deploy": 1,
+				"stasis_days": 7,
+				"max": 6,
+				"tiers": [
+					{
+						"at": 2,
+						"passive": "calcify_2"
+					},
+					{
+						"at": 4,
+						"passive": "calcify_3"
+					}
+				],
+				"last_passive": "martyr_last_stand"
+			},
+			"tags": [
+				"martyr",
+				"act2"
+			]
+		},
+		{
+			"id": "martyr_acolyte",
+			"name": "Calcifying Cloister Penitent",
+			"class_id": "priest",
+			"base_units": [
+				"priest"
+			],
+			"names": [
+				"Nadia",
+				"Petra",
+				"Ewan",
+				"Milo",
+				"Sera"
+			],
+			"age_band": [
+				18,
+				24
+			],
+			"art": "portraits/common/priest_cohort_novice.png",
+			"origins": [
+				"orig_mortuary_calm"
+			],
+			"temperaments": [
+				"temper_quiet",
+				"temper_grim"
+			],
+			"level": "average",
+			"fuse": {
+				"per_deploy": 1,
+				"stasis_days": 7,
+				"max": 6,
+				"tiers": [
+					{
+						"at": 2,
+						"passive": "calcify_2"
+					},
+					{
+						"at": 4,
+						"passive": "calcify_3"
+					}
+				],
+				"last_passive": "martyr_last_stand"
+			},
+			"tags": [
+				"martyr",
+				"act2"
+			]
 		}
 	]
 }

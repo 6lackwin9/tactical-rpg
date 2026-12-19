@@ -11,6 +11,29 @@
 			"faction": "iron_inquisition",
 			"map_reveal": true,
 			"tags": []
+		},
+		{
+			"id": "high_bastion",
+			"name": "The High Bastion",
+			"description": "Upper Cinderreach and St. Lyra's Cathedral district: gothic spires, magnesium arc-lamps, and iron culling stockades.",
+			"climate": "magnesium glare, curfew bells and cold ash",
+			"parent": "",
+			"faction": "iron_inquisition",
+			"map_reveal": true,
+			"start_meter": [
+				{
+					"meter": "strain",
+					"value": 10,
+					"requires_track": {
+						"id": "calcification",
+						"at_least": 1
+					},
+					"unless_flag": "pk6.belltower_cleared"
+				}
+			],
+			"tags": [
+				"act2"
+			]
 		}
 	]
 }

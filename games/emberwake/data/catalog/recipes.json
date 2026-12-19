@@ -31,9 +31,12 @@
 				},
 				{
 					"effect": "doctrine",
-					"axis": "flesh_broker",
-					"delta": 1
+					"axis": "doctrine",
+					"delta": 4
 				}
+			],
+			"tags": [
+				"surgery"
 			]
 		},
 		{
@@ -65,9 +68,12 @@
 				},
 				{
 					"effect": "doctrine",
-					"axis": "flesh_broker",
-					"delta": 1
+					"axis": "doctrine",
+					"delta": 4
 				}
+			],
+			"tags": [
+				"surgery"
 			]
 		},
 		{
@@ -99,9 +105,12 @@
 				},
 				{
 					"effect": "doctrine",
-					"axis": "flesh_broker",
-					"delta": 1
+					"axis": "doctrine",
+					"delta": 4
 				}
+			],
+			"tags": [
+				"surgery"
 			]
 		},
 		{
@@ -133,9 +142,12 @@
 				},
 				{
 					"effect": "doctrine",
-					"axis": "flesh_broker",
-					"delta": 1
+					"axis": "doctrine",
+					"delta": 4
 				}
+			],
+			"tags": [
+				"surgery"
 			]
 		},
 		{
@@ -167,9 +179,12 @@
 				},
 				{
 					"effect": "doctrine",
-					"axis": "flesh_broker",
-					"delta": 1
+					"axis": "doctrine",
+					"delta": 4
 				}
+			],
+			"tags": [
+				"surgery"
 			]
 		},
 		{
@@ -201,9 +216,12 @@
 				},
 				{
 					"effect": "doctrine",
-					"axis": "flesh_broker",
-					"delta": 1
+					"axis": "doctrine",
+					"delta": 4
 				}
+			],
+			"tags": [
+				"surgery"
 			]
 		},
 		{
@@ -246,9 +264,12 @@
 				},
 				{
 					"effect": "doctrine",
-					"axis": "flesh_broker",
-					"delta": 1
+					"axis": "doctrine",
+					"delta": 8
 				}
+			],
+			"tags": [
+				"surgery"
 			]
 		},
 		{
@@ -291,9 +312,12 @@
 				},
 				{
 					"effect": "doctrine",
-					"axis": "flesh_broker",
-					"delta": 1
+					"axis": "doctrine",
+					"delta": 8
 				}
+			],
+			"tags": [
+				"surgery"
 			]
 		},
 		{
@@ -336,9 +360,12 @@
 				},
 				{
 					"effect": "doctrine",
-					"axis": "flesh_broker",
-					"delta": 1
+					"axis": "doctrine",
+					"delta": 8
 				}
+			],
+			"tags": [
+				"surgery"
 			]
 		},
 		{
@@ -376,9 +403,12 @@
 				},
 				{
 					"effect": "doctrine",
-					"axis": "flesh_broker",
-					"delta": 1
+					"axis": "doctrine",
+					"delta": 4
 				}
+			],
+			"tags": [
+				"surgery"
 			]
 		},
 		{
@@ -427,9 +457,12 @@
 				},
 				{
 					"effect": "doctrine",
-					"axis": "flesh_broker",
-					"delta": 1
+					"axis": "doctrine",
+					"delta": 8
 				}
+			],
+			"tags": [
+				"surgery"
 			]
 		},
 		{
@@ -571,9 +604,12 @@
 				},
 				{
 					"effect": "doctrine",
-					"axis": "preservationist",
-					"delta": 1
+					"axis": "doctrine",
+					"delta": -2
 				}
+			],
+			"tags": [
+				"flush"
 			]
 		},
 		{
@@ -611,7 +647,15 @@
 				{
 					"effect": "max_hp_pct",
 					"pct": -10
+				},
+				{
+					"effect": "doctrine",
+					"axis": "doctrine",
+					"delta": -3
 				}
+			],
+			"tags": [
+				"flush"
 			]
 		},
 		{
@@ -639,8 +683,8 @@
 				},
 				{
 					"effect": "doctrine",
-					"axis": "preservationist",
-					"delta": 1
+					"axis": "doctrine",
+					"delta": -2
 				}
 			]
 		},
@@ -672,8 +716,8 @@
 				},
 				{
 					"effect": "doctrine",
-					"axis": "preservationist",
-					"delta": 1
+					"axis": "doctrine",
+					"delta": -2
 				}
 			]
 		},
@@ -711,8 +755,8 @@
 				},
 				{
 					"effect": "doctrine",
-					"axis": "preservationist",
-					"delta": 1
+					"axis": "doctrine",
+					"delta": -2
 				}
 			]
 		},
@@ -740,8 +784,8 @@
 				},
 				{
 					"effect": "doctrine",
-					"axis": "preservationist",
-					"delta": 1
+					"axis": "doctrine",
+					"delta": -2
 				}
 			]
 		},
@@ -776,8 +820,8 @@
 				},
 				{
 					"effect": "doctrine",
-					"axis": "preservationist",
-					"delta": 1
+					"axis": "doctrine",
+					"delta": -2
 				}
 			]
 		},
@@ -813,9 +857,12 @@
 				},
 				{
 					"effect": "doctrine",
-					"axis": "preservationist",
-					"delta": 1
+					"axis": "doctrine",
+					"delta": -2
 				}
+			],
+			"tags": [
+				"repair"
 			]
 		},
 		{
@@ -851,9 +898,12 @@
 				},
 				{
 					"effect": "doctrine",
-					"axis": "preservationist",
-					"delta": 1
+					"axis": "doctrine",
+					"delta": -5
 				}
+			],
+			"tags": [
+				"repair"
 			]
 		},
 		{
@@ -941,9 +991,12 @@
 				},
 				{
 					"effect": "doctrine",
-					"axis": "flesh_broker",
-					"delta": 1
+					"axis": "doctrine",
+					"delta": 4
 				}
+			],
+			"tags": [
+				"surgery"
 			]
 		},
 		{
@@ -975,9 +1028,12 @@
 				},
 				{
 					"effect": "doctrine",
-					"axis": "flesh_broker",
-					"delta": 1
+					"axis": "doctrine",
+					"delta": 4
 				}
+			],
+			"tags": [
+				"surgery"
 			]
 		},
 		{
@@ -1009,9 +1065,12 @@
 				},
 				{
 					"effect": "doctrine",
-					"axis": "flesh_broker",
-					"delta": 1
+					"axis": "doctrine",
+					"delta": 4
 				}
+			],
+			"tags": [
+				"surgery"
 			]
 		},
 		{
@@ -1043,9 +1102,12 @@
 				},
 				{
 					"effect": "doctrine",
-					"axis": "flesh_broker",
-					"delta": 1
+					"axis": "doctrine",
+					"delta": 4
 				}
+			],
+			"tags": [
+				"surgery"
 			]
 		},
 		{
@@ -1077,9 +1139,12 @@
 				},
 				{
 					"effect": "doctrine",
-					"axis": "flesh_broker",
-					"delta": 1
+					"axis": "doctrine",
+					"delta": 4
 				}
+			],
+			"tags": [
+				"surgery"
 			]
 		},
 		{
@@ -1111,9 +1176,12 @@
 				},
 				{
 					"effect": "doctrine",
-					"axis": "flesh_broker",
-					"delta": 1
+					"axis": "doctrine",
+					"delta": 4
 				}
+			],
+			"tags": [
+				"surgery"
 			]
 		},
 		{
@@ -1145,9 +1213,12 @@
 				},
 				{
 					"effect": "doctrine",
-					"axis": "flesh_broker",
-					"delta": 1
+					"axis": "doctrine",
+					"delta": 4
 				}
+			],
+			"tags": [
+				"surgery"
 			]
 		},
 		{
@@ -1179,9 +1250,12 @@
 				},
 				{
 					"effect": "doctrine",
-					"axis": "flesh_broker",
-					"delta": 1
+					"axis": "doctrine",
+					"delta": 4
 				}
+			],
+			"tags": [
+				"surgery"
 			]
 		},
 		{
@@ -1213,9 +1287,12 @@
 				},
 				{
 					"effect": "doctrine",
-					"axis": "flesh_broker",
-					"delta": 1
+					"axis": "doctrine",
+					"delta": 4
 				}
+			],
+			"tags": [
+				"surgery"
 			]
 		},
 		{
@@ -1253,9 +1330,12 @@
 				},
 				{
 					"effect": "doctrine",
-					"axis": "flesh_broker",
-					"delta": 1
+					"axis": "doctrine",
+					"delta": 4
 				}
+			],
+			"tags": [
+				"surgery"
 			]
 		},
 		{
@@ -1293,9 +1373,12 @@
 				},
 				{
 					"effect": "doctrine",
-					"axis": "flesh_broker",
-					"delta": 1
+					"axis": "doctrine",
+					"delta": 4
 				}
+			],
+			"tags": [
+				"surgery"
 			]
 		},
 		{
@@ -1333,9 +1416,12 @@
 				},
 				{
 					"effect": "doctrine",
-					"axis": "flesh_broker",
-					"delta": 1
+					"axis": "doctrine",
+					"delta": 4
 				}
+			],
+			"tags": [
+				"surgery"
 			]
 		},
 		{
@@ -1373,9 +1459,12 @@
 				},
 				{
 					"effect": "doctrine",
-					"axis": "flesh_broker",
-					"delta": 1
+					"axis": "doctrine",
+					"delta": 4
 				}
+			],
+			"tags": [
+				"surgery"
 			]
 		},
 		{
@@ -1413,9 +1502,12 @@
 				},
 				{
 					"effect": "doctrine",
-					"axis": "flesh_broker",
-					"delta": 1
+					"axis": "doctrine",
+					"delta": 4
 				}
+			],
+			"tags": [
+				"surgery"
 			]
 		},
 		{
@@ -1464,9 +1556,12 @@
 				},
 				{
 					"effect": "doctrine",
-					"axis": "flesh_broker",
-					"delta": 1
+					"axis": "doctrine",
+					"delta": 8
 				}
+			],
+			"tags": [
+				"surgery"
 			]
 		},
 		{
@@ -1515,9 +1610,12 @@
 				},
 				{
 					"effect": "doctrine",
-					"axis": "flesh_broker",
-					"delta": 1
+					"axis": "doctrine",
+					"delta": 8
 				}
+			],
+			"tags": [
+				"surgery"
 			]
 		},
 		{
@@ -1566,9 +1664,12 @@
 				},
 				{
 					"effect": "doctrine",
-					"axis": "flesh_broker",
-					"delta": 1
+					"axis": "doctrine",
+					"delta": 8
 				}
+			],
+			"tags": [
+				"surgery"
 			]
 		},
 		{
@@ -1617,9 +1718,12 @@
 				},
 				{
 					"effect": "doctrine",
-					"axis": "flesh_broker",
-					"delta": 1
+					"axis": "doctrine",
+					"delta": 8
 				}
+			],
+			"tags": [
+				"surgery"
 			]
 		},
 		{
@@ -1668,9 +1772,12 @@
 				},
 				{
 					"effect": "doctrine",
-					"axis": "flesh_broker",
-					"delta": 1
+					"axis": "doctrine",
+					"delta": 8
 				}
+			],
+			"tags": [
+				"surgery"
 			]
 		},
 		{
@@ -1705,9 +1812,12 @@
 				},
 				{
 					"effect": "doctrine",
-					"axis": "preservationist",
-					"delta": 1
+					"axis": "doctrine",
+					"delta": -5
 				}
+			],
+			"tags": [
+				"rite"
 			]
 		}
 	]

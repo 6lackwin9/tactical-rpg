@@ -1087,6 +1087,89 @@
 				"debate",
 				"hub"
 			]
+		},
+		{
+			"id": "vg_act2_open",
+			"name": "Act 2: The First Rupture",
+			"music": "town",
+			"frame": "#0a0b10",
+			"skippable": true,
+			"once": false,
+			"cards": [
+				{
+					"style": "title",
+					"title": "ACT II — THE FIRST RUPTURE",
+					"text": "Upper Cinderreach watches from behind magnesium arc-lamps. Down in the Sluice, both Sabina's Slab and Berek's Hearth stand open."
+				},
+				{
+					"style": "line",
+					"speaker": "sabina_kress",
+					"text": "The marrow dose has settled. Channel burns through Bastion plate, but Strain climbs fast—and at 100 it cracks the bone. Keep this Quenched Cinder Salt for when it bites."
+				},
+				{
+					"style": "line",
+					"speaker": "berek_dorn",
+					"text": "Or keep your veins clean and drill Cold Steel at my Hearth. Honest iron wears down in Upper Cinderreach—bring dulled blades back to my anvil, and we'll reforge them true."
+				},
+				{
+					"style": "line",
+					"speaker": "talia_rusk",
+					"text": "Alert won't drop below 30 above the Slag Gate, and if it hits 100 Ruthven brings the breach straight to our doors. Upgrade the Undercroft, fill the empty bunk, and move."
+				}
+			],
+			"tags": []
+		},
+		{
+			"id": "vg_debate_4",
+			"name": "Hub Debate 4: The Ledger of the Lullaby Houses",
+			"music": "story_goodbye",
+			"frame": "#0a0b10",
+			"skippable": true,
+			"once": false,
+			"cards": [
+				{
+					"style": "title",
+					"title": "THE LEDGER OF THE LULLABY HOUSES",
+					"text": "Lazar's crimson ledger lies open beside the coke-brazier. Two hundred years of tallies—and one terrible equation."
+				},
+				{
+					"style": "line",
+					"speaker": "sabina_kress",
+					"text": "The Lullaby Houses are not mercy. Every tithed youth's blood is steeped in the chasm beneath the High Altar to drug whatever sleeps down there—and our raids starved the sedative."
+				},
+				{
+					"style": "line",
+					"speaker": "berek_dorn",
+					"text": "So Othemar calls a second Great Tithing to drown it back to sleep. Eighteen days at most before the bells ring for thousands."
+				},
+				{
+					"style": "line",
+					"speaker": "talia_rusk",
+					"text": "Then we take the Key of the Mantle Chasm from Ruthven in the Reliquary Crypts—and we finish this beneath the city."
+				}
+			],
+			"tags": []
+		},
+		{
+			"id": "vg_act2_spire_gate",
+			"name": "The Key of the Mantle Chasm",
+			"music": "story_escape",
+			"frame": "#0a0b10",
+			"skippable": true,
+			"once": false,
+			"cards": [
+				{
+					"style": "title",
+					"title": "THE FIRST EXTINGUISHERS' CONFESSION",
+					"text": "Ruthven's blind mask rolls across the marble crypt floor. Inside the tomb lies no miracle—only a black-iron key and the founders' confession."
+				},
+				{
+					"style": "line",
+					"speaker": "berek_dorn",
+					"text": "The Grand Spire Gate answers the key. Once we take the lift into the Mantle Fissure, the Great Tithing clock turns hard—no second chances at zero."
+				}
+			],
+			"tags": []
 		}
 	]
 }

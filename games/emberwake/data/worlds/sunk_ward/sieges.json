@@ -1,0 +1,57 @@
+{
+	"kind": "sieges",
+	"version": 1,
+	"entries": [
+		{
+			"id": "sluice_siege_act2",
+			"name": "The Sluice Breach",
+			"rooms": [
+				{
+					"encounter": "enc_siege_grate",
+					"name": "Drain Grate",
+					"facility": "fac_board"
+				},
+				{
+					"encounter": "enc_siege_lockgate",
+					"name": "Water-Lock",
+					"facility": "fac_slab"
+				},
+				{
+					"encounter": "enc_siege_hearth",
+					"name": "Vault Hearth",
+					"facility": "fac_hearth"
+				}
+			],
+			"carry_hp": true,
+			"carry_downed": true,
+			"carry_pouch": true,
+			"no_camp": true,
+			"restocks": 1,
+			"win_effects": [
+				{
+					"effect": "meter_set",
+					"meter": "alert",
+					"value": 30
+				},
+				{
+					"effect": "set_flag",
+					"key": "sunk_ward.siege_act2_held",
+					"value": true
+				}
+			],
+			"loss_effects": [
+				{
+					"effect": "meter_set",
+					"meter": "alert",
+					"value": 50
+				},
+				{
+					"effect": "set_flag",
+					"key": "sunk_ward.relocated_scribes_crypt",
+					"value": true
+				}
+			],
+			"tags": []
+		}
+	]
+}

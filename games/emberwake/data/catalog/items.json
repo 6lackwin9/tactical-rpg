@@ -4024,6 +4024,119 @@
 				}
 			],
 			"tiers": []
+		},
+		{
+			"id": "sabinas_prosector_crook",
+			"name": "Sabina's Prosector Crook",
+			"family": "accessory",
+			"rarity": "RARE",
+			"weight": 0.4,
+			"value": 0,
+			"description": "Silver-hooked surgical crook wrested from Chief Anatomist Lazar (+2 INT, +2 KNOW).",
+			"damage_type": "",
+			"icon_id": "",
+			"starter_stash": false,
+			"special": true,
+			"special_note": "Relic: never sold.",
+			"slot": "ACCESSORY_1",
+			"modifiers": [
+				{
+					"kind": "stat_bonus",
+					"stat": "INT",
+					"value": 2
+				},
+				{
+					"kind": "stat_bonus",
+					"stat": "KNOW",
+					"value": 2
+				}
+			],
+			"tiers": []
+		},
+		{
+			"id": "deserters_kettle_helm",
+			"name": "Deserter's Kettle Helm",
+			"family": "accessory",
+			"rarity": "RARE",
+			"weight": 1.0,
+			"value": 0,
+			"description": "Watch garrison iron helm stripped of its brass insignia (+2 CONS, +15% stagger resist).",
+			"damage_type": "",
+			"icon_id": "",
+			"starter_stash": false,
+			"special": true,
+			"special_note": "Relic: never sold.",
+			"slot": "ACCESSORY_1",
+			"modifiers": [
+				{
+					"kind": "stat_bonus",
+					"stat": "CONS",
+					"value": 2
+				},
+				{
+					"kind": "effect",
+					"effect": {
+						"type": "resist",
+						"status": "stagger",
+						"value": 15
+					}
+				}
+			],
+			"tiers": []
+		},
+		{
+			"id": "dreamers_marrow_geode",
+			"name": "Dreamer's Marrow Geode",
+			"family": "accessory",
+			"rarity": "RARE",
+			"weight": 0.3,
+			"value": 0,
+			"description": "Crystallized black-stone geode left by a Living Martyr (+2 STR, +2 PERC).",
+			"damage_type": "",
+			"icon_id": "",
+			"starter_stash": false,
+			"special": true,
+			"special_note": "Relic: never sold.",
+			"slot": "ACCESSORY_1",
+			"modifiers": [
+				{
+					"kind": "stat_bonus",
+					"stat": "STR",
+					"value": 2
+				},
+				{
+					"kind": "stat_bonus",
+					"stat": "PERC",
+					"value": 2
+				}
+			],
+			"tiers": []
+		},
+		{
+			"id": "conduit_valve_blueprints",
+			"name": "Conduit Valve Blueprints",
+			"family": "quest",
+			"rarity": "RARE",
+			"weight": 0.1,
+			"value": 0,
+			"description": "Fourth Kiln pressure-valve plates stolen from Jessop's inner foundry. Maps the Act 3 Marrow Conduits.",
+			"damage_type": "",
+			"icon_id": "",
+			"starter_stash": false,
+			"max_stack": 1
+		},
+		{
+			"id": "key_of_the_mantle_chasm",
+			"name": "Key of the Mantle Chasm",
+			"family": "quest",
+			"rarity": "RARE",
+			"weight": 0.5,
+			"value": 0,
+			"description": "Heavy black-iron seal claimed from the First Apostles' tomb. Opens the Grand Spire Gate into the Mantle Fissure.",
+			"damage_type": "",
+			"icon_id": "",
+			"starter_stash": false,
+			"max_stack": 1
 		}
 	]
 }

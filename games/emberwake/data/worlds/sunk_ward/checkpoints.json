@@ -1,5 +1,76 @@
 {
 	"kind": "checkpoints",
 	"version": 1,
-	"entries": []
+	"entries": [
+		{
+			"id": "cp_cloisters_24",
+			"name": "Lazar's Cloister Harvest",
+			"act": 2,
+			"deadline": 28,
+			"quest": "",
+			"met_when": [
+				{
+					"key": "sunk_ward.a2_m4_done",
+					"value": true
+				}
+			],
+			"warn_days": [
+				7,
+				3,
+				1
+			],
+			"mode": "go_on",
+			"card": "",
+			"text": "Lazar completes an unopposed Cloister harvest before you reach him. Inquisition sweeps tighten (+25 Alert).",
+			"effects": [
+				{
+					"effect": "meter_add",
+					"meter": "alert",
+					"delta": 25
+				},
+				{
+					"effect": "set_flag",
+					"key": "sunk_ward.cp_cloisters_missed",
+					"value": true
+				}
+			],
+			"tags": []
+		},
+		{
+			"id": "cp_reliquary_26",
+			"name": "Reliquary Lockdown",
+			"act": 2,
+			"deadline": 42,
+			"after_flag": "sunk_ward.a2_m4_done",
+			"offset_days": 10,
+			"quest": "",
+			"met_when": [
+				{
+					"key": "sunk_ward.a2_m6_done",
+					"value": true
+				}
+			],
+			"warn_days": [
+				5,
+				2,
+				1
+			],
+			"mode": "go_on",
+			"card": "",
+			"text": "Ruthven reinforces the Reliquary Crypts ahead of your breach (+15 Alert).",
+			"effects": [
+				{
+					"effect": "meter_add",
+					"meter": "alert",
+					"delta": 15
+				},
+				{
+					"effect": "set_flag",
+					"key": "sunk_ward.cp_reliquary_missed",
+					"value": true
+				}
+			],
+			"tags": []
+		}
+	]
 }

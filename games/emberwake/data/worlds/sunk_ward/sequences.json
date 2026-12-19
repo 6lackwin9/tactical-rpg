@@ -179,6 +179,117 @@
 			"tags": [
 				"m5"
 			]
+		},
+		{
+			"id": "seq_act2_open",
+			"name": "Act 2: Slab, Hearth & Empty Bunk",
+			"steps": [
+				{
+					"kind": "vignette",
+					"vignette": "vg_act2_open",
+					"music": "town"
+				},
+				{
+					"kind": "effects",
+					"effects": [
+						{
+							"effect": "give",
+							"items": {
+								"con_quenched_salt": 1
+							}
+						},
+						{
+							"effect": "rescue",
+							"template": "cohort_levy",
+							"count": 1
+						},
+						{
+							"effect": "set_flag",
+							"key": "sunk_ward.act2_tutorials_seen",
+							"value": true
+						}
+					]
+				}
+			],
+			"tags": [
+				"act2"
+			]
+		},
+		{
+			"id": "seq_act2_debate4",
+			"name": "Hub Debate 4: The Great Tithing",
+			"steps": [
+				{
+					"kind": "vignette",
+					"vignette": "vg_debate_4",
+					"music": "story_goodbye"
+				},
+				{
+					"kind": "effects",
+					"effects": [
+						{
+							"effect": "set_flag",
+							"key": "pk2.apex_open",
+							"value": true
+						},
+						{
+							"effect": "set_flag",
+							"key": "pk2.bone_scraping",
+							"value": true
+						},
+						{
+							"effect": "set_flag",
+							"key": "sunk_ward.debate4_seen",
+							"value": true
+						},
+						{
+							"effect": "clock_set",
+							"meter": "doom_clock",
+							"days": 18,
+							"keep_longer": true,
+							"label": "The Great Tithing"
+						}
+					]
+				}
+			],
+			"tags": [
+				"act2"
+			]
+		},
+		{
+			"id": "seq_act2_to_act3",
+			"name": "The Spire Gate Unseals",
+			"steps": [
+				{
+					"kind": "vignette",
+					"vignette": "vg_act2_spire_gate",
+					"music": "story_escape"
+				},
+				{
+					"kind": "effects",
+					"effects": [
+						{
+							"effect": "set_flag",
+							"key": "sunk_ward.act2_done",
+							"value": true
+						},
+						{
+							"effect": "set_act",
+							"act": 3
+						},
+						{
+							"effect": "clock_set",
+							"meter": "doom_clock",
+							"days": 12,
+							"keep_longer": true,
+							"label": "The Great Tithing"
+						}
+					]
+				}
+			],
+			"tags": [
+				"act2"
+			]
 		}
 	]
 }

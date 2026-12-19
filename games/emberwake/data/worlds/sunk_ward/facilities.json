@@ -1,0 +1,364 @@
+{
+	"kind": "facilities",
+	"version": 1,
+	"entries": [
+		{
+			"id": "fac_hearth",
+			"name": "Berek's Hearth",
+			"keeper_character": "berek_dorn",
+			"levels": [
+				{
+					"level": 1,
+					"name": "Scrap Salvage",
+					"desc": "Base weapon repair and salvage. Ironclad Doctrine grants -10% repair.",
+					"scrap_cost": 0,
+					"materials": {},
+					"requires_flags": [],
+					"effects": [
+						{
+							"effect": "recipe_pct",
+							"pct": 90,
+							"recipe_tags": [
+								"repair"
+							],
+							"requires_flags": [
+								{
+									"key": "meter.doctrine.band",
+									"value": "ironclad"
+								}
+							]
+						}
+					]
+				},
+				{
+					"level": 2,
+					"name": "Masterwork Drills",
+					"desc": "-15% Hearth repair and reforge Scrap costs.",
+					"scrap_cost": 70,
+					"materials": {
+						"black_iron_ingot": 1
+					},
+					"requires_flags": [
+						{
+							"key": "pk2.hearth_open",
+							"value": true
+						}
+					],
+					"effects": [
+						{
+							"effect": "recipe_pct",
+							"pct": 85,
+							"recipe_tags": [
+								"repair"
+							]
+						},
+						{
+							"effect": "set_flag",
+							"key": "pk2.hearth_lv2",
+							"value": true
+						}
+					]
+				},
+				{
+					"level": 3,
+					"name": "Black-Iron Quench Anvil",
+					"desc": "-25% Cold Steel Rite costs and -10% Hearth shop prices.",
+					"scrap_cost": 140,
+					"materials": {
+						"black_iron_ingot": 2
+					},
+					"requires_flags": [
+						{
+							"key": "pk2.masterwork_quest",
+							"value": true
+						}
+					],
+					"effects": [
+						{
+							"effect": "recipe_pct",
+							"pct": 75,
+							"recipe_tags": [
+								"rite"
+							]
+						},
+						{
+							"effect": "shop_pct",
+							"pct": 90
+						}
+					]
+				}
+			],
+			"tags": []
+		},
+		{
+			"id": "fac_slab",
+			"name": "Sabina's Slab",
+			"keeper_character": "sabina_kress",
+			"levels": [
+				{
+					"level": 1,
+					"name": "Field Triage",
+					"desc": "Act 1 suture bench and emergency stabilization.",
+					"scrap_cost": 0,
+					"materials": {},
+					"requires_flags": [],
+					"effects": []
+				},
+				{
+					"level": 2,
+					"name": "Surgical Theatre",
+					"desc": "Streamlined Monster & Cranial grafting (-10% surgery Scrap).",
+					"scrap_cost": 70,
+					"materials": {
+						"rock_salt": 2
+					},
+					"requires_flags": [
+						{
+							"key": "pk2.slab_open",
+							"value": true
+						}
+					],
+					"effects": [
+						{
+							"effect": "recipe_pct",
+							"pct": 90,
+							"recipe_tags": [
+								"surgery"
+							]
+						}
+					]
+				},
+				{
+					"level": 3,
+					"name": "Apex Cloister Bench",
+					"desc": "-15% Rock Salt flush and bone-scraping costs.",
+					"scrap_cost": 130,
+					"materials": {
+						"rock_salt": 3
+					},
+					"requires_flags": [
+						{
+							"key": "pk2.apex_open",
+							"value": true
+						}
+					],
+					"effects": [
+						{
+							"effect": "recipe_pct",
+							"pct": 85,
+							"recipe_tags": [
+								"flush"
+							]
+						},
+						{
+							"effect": "set_flag",
+							"key": "pk2.bone_scraping",
+							"value": true
+						}
+					]
+				}
+			],
+			"tags": []
+		},
+		{
+			"id": "fac_board",
+			"name": "Talia's Cipher Board",
+			"keeper_character": "talia_rusk",
+			"levels": [
+				{
+					"level": 1,
+					"name": "Chalk Cipher Wall",
+					"desc": "Tracks main jobs, ward debts, and curfew routes.",
+					"scrap_cost": 0,
+					"materials": {},
+					"requires_flags": [],
+					"effects": []
+				},
+				{
+					"level": 2,
+					"name": "Sewer Flank Network",
+					"desc": "Lookouts cut Inquisition Alert gains by 10%.",
+					"scrap_cost": 65,
+					"materials": {},
+					"requires_flags": [
+						{
+							"key": "campaign.act",
+							"op": ">=",
+							"value": 2
+						}
+					],
+					"effects": [
+						{
+							"effect": "alert_pct",
+							"pct": 90
+						}
+					]
+				},
+				{
+					"level": 3,
+					"name": "Bastion Spy-Ring",
+					"desc": "Bribed watch clerks cut Alert gains a further 15%.",
+					"scrap_cost": 120,
+					"materials": {
+						"rock_salt": 2
+					},
+					"requires_flags": [
+						{
+							"key": "sunk_ward.a2_m3_done",
+							"value": true
+						}
+					],
+					"effects": [
+						{
+							"effect": "alert_pct",
+							"pct": 85
+						}
+					]
+				}
+			],
+			"tags": []
+		},
+		{
+			"id": "fac_bunks",
+			"name": "Dry Hollows Bunks",
+			"keeper_character": "berek_dorn",
+			"levels": [
+				{
+					"level": 1,
+					"name": "Six Alcove Cots",
+					"desc": "Six dry cots. Rescuing Lucan discounts bunk upgrades by 20%.",
+					"scrap_cost": 0,
+					"materials": {},
+					"requires_flags": [],
+					"effects": [
+						{
+							"effect": "upgrade_pct",
+							"pct": 80,
+							"requires_flags": [
+								{
+									"key": "sunk_ward.lucan_rescued",
+									"value": true
+								}
+							]
+						}
+					]
+				},
+				{
+					"level": 2,
+					"name": "Expanded Timber Frames",
+					"desc": "Adds +2 roster bunks (6 -> 8).",
+					"scrap_cost": 80,
+					"materials": {},
+					"requires_flags": [
+						{
+							"key": "campaign.act",
+							"op": ">=",
+							"value": 2
+						}
+					],
+					"effects": [
+						{
+							"effect": "bunks",
+							"delta": 2
+						},
+						{
+							"effect": "set_flag",
+							"key": "sunk_ward.bunks_expanded",
+							"value": true
+						}
+					]
+				},
+				{
+					"level": 3,
+					"name": "Reinforced Smoke-Seals",
+					"desc": "Returns 1 Warded Tallow every 2nd camp rest.",
+					"scrap_cost": 120,
+					"materials": {
+						"black_iron_ingot": 1
+					},
+					"requires_flags": [
+						{
+							"key": "sunk_ward.a2_m2_done",
+							"value": true
+						}
+					],
+					"effects": [
+						{
+							"effect": "rest_refund",
+							"every": 2,
+							"item": "supplies",
+							"count": 1
+						}
+					]
+				}
+			],
+			"tags": []
+		},
+		{
+			"id": "fac_crypts",
+			"name": "Isolation Crypts",
+			"keeper_character": "sabina_kress",
+			"levels": [
+				{
+					"level": 1,
+					"name": "Cold Mortuary Vaults",
+					"desc": "Two slate stasis vaults for Stage IV operatives and Living Martyrs.",
+					"scrap_cost": 0,
+					"materials": {},
+					"requires_flags": [],
+					"effects": []
+				},
+				{
+					"level": 2,
+					"name": "Salt-Lined Stasis",
+					"desc": "Calms Stage IV recovery (-10% Slab flush & shop costs).",
+					"scrap_cost": 75,
+					"materials": {
+						"rock_salt": 2
+					},
+					"requires_flags": [
+						{
+							"key": "pk2.slab_open",
+							"value": true
+						}
+					],
+					"effects": [
+						{
+							"effect": "shop_pct",
+							"pct": 90
+						},
+						{
+							"effect": "set_flag",
+							"key": "pk2.crypts_open",
+							"value": true
+						}
+					]
+				},
+				{
+					"level": 3,
+					"name": "Sacred Quiet",
+					"desc": "Deep salt wards return 1 Rock Salt every 3rd rest.",
+					"scrap_cost": 135,
+					"materials": {
+						"rock_salt": 3
+					},
+					"requires_flags": [
+						{
+							"key": "pk2.apex_open",
+							"value": true
+						}
+					],
+					"effects": [
+						{
+							"effect": "rest_refund",
+							"every": 3,
+							"item": "rock_salt",
+							"count": 1
+						}
+					]
+				}
+			],
+			"tags": []
+		}
+	]
+}

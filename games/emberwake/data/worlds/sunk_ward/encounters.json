@@ -2886,6 +2886,1399 @@
 			"party_min": 0,
 			"protect": [],
 			"tags": []
+		},
+		{
+			"id": "enc_act2_01",
+			"name": "Gilded Boulevard Cordon",
+			"description": "Mission 2.1: Break Ruthven's Bastion curfew cordon on Gilded Boulevard.",
+			"intro": "Magnesium lamps flare over wet basalt. Ruthven signals his Castellan shields forward and withdraws into the avenue mist.",
+			"location": "gilded_boulevard",
+			"zone": "high_bastion",
+			"arena": "CLOSED",
+			"exits": [],
+			"rows": [
+				"############",
+				"#..r.......#",
+				"#.....#....#",
+				"#..........#",
+				"#..#....#..#",
+				"#..........#",
+				"#....r.....#",
+				"#..........#",
+				"############"
+			],
+			"decor": [
+				{
+					"art": "lantern_pole",
+					"x": 1,
+					"y": 1
+				},
+				{
+					"art": "lantern_pole",
+					"x": 10,
+					"y": 1
+				},
+				{
+					"art": "cover/v1",
+					"x": 4,
+					"y": 1
+				},
+				{
+					"art": "cover/v1",
+					"x": 7,
+					"y": 1
+				}
+			],
+			"arena_hazards": [],
+			"max_rounds": 8,
+			"total_blocks": 6,
+			"ap_regen": 4,
+			"unit_ap": 10,
+			"start_ap": 0,
+			"rng_seed": 2401,
+			"party": [
+				"kaelen",
+				"vesper",
+				"maren",
+				"hollis"
+			],
+			"enemies": [
+				"bailiff_enforcer",
+				"castellan_footman",
+				"watch_crossbowman",
+				"inquisitorial_purifier"
+			],
+			"phases": [],
+			"script": [],
+			"pace": "auto",
+			"start_status": [],
+			"objective": "rout",
+			"objective_tiles": [],
+			"objective_rounds": 3,
+			"objective_unit": "",
+			"objective_count": 1,
+			"objective_text": "Break the Bastion curfew cordon.",
+			"unkillable": [],
+			"timeout_outcome": "fled",
+			"stay_behind": {},
+			"deployment": "standard",
+			"morale": false,
+			"morale_break": 50,
+			"morale_leader": "",
+			"morale_groups": [],
+			"morale_text": "",
+			"purse": {},
+			"key_loot": [],
+			"objective_reward": {},
+			"guests": [],
+			"party_min": 0,
+			"protect": [],
+			"tags": [
+				"loud",
+				"act2"
+			]
+		},
+		{
+			"id": "enc_act2_02",
+			"name": "Culling Stockades Jailbreak",
+			"description": "Mission 2.2: Smash the iron transit pens before the culling wagon rolls for the Cloisters.",
+			"intro": "Chains rattle inside the stockade wagons. Lucan presses his face to the bars while Purifiers form a wall.",
+			"location": "culling_stockades",
+			"zone": "high_bastion",
+			"arena": "CLOSED",
+			"exits": [],
+			"rows": [
+				"############",
+				"#..r.......#",
+				"#.....#....#",
+				"#..........#",
+				"#..#....#..#",
+				"#..........#",
+				"#....r.....#",
+				"#..........#",
+				"############"
+			],
+			"decor": [
+				{
+					"art": "lantern_pole",
+					"x": 1,
+					"y": 1
+				},
+				{
+					"art": "lantern_pole",
+					"x": 10,
+					"y": 1
+				},
+				{
+					"art": "cover/v1",
+					"x": 4,
+					"y": 1
+				},
+				{
+					"art": "cover/v1",
+					"x": 7,
+					"y": 1
+				}
+			],
+			"arena_hazards": [],
+			"max_rounds": 8,
+			"total_blocks": 6,
+			"ap_regen": 4,
+			"unit_ap": 10,
+			"start_ap": 0,
+			"rng_seed": 2401,
+			"party": [
+				"kaelen",
+				"vesper",
+				"maren",
+				"hollis"
+			],
+			"enemies": [
+				"bailiff_enforcer",
+				"inquisitorial_purifier",
+				"watch_crossbowman",
+				"mortuary_flagellant"
+			],
+			"phases": [],
+			"script": [],
+			"pace": "auto",
+			"start_status": [],
+			"objective": "rout",
+			"objective_tiles": [],
+			"objective_rounds": 3,
+			"objective_unit": "",
+			"objective_count": 1,
+			"objective_text": "Break the stockade guards and free the pen.",
+			"unkillable": [],
+			"timeout_outcome": "fled",
+			"stay_behind": {},
+			"deployment": "standard",
+			"morale": false,
+			"morale_break": 50,
+			"morale_leader": "",
+			"morale_groups": [],
+			"morale_text": "",
+			"purse": {},
+			"key_loot": [],
+			"objective_reward": {},
+			"guests": [],
+			"party_min": 0,
+			"protect": [],
+			"tags": [
+				"loud",
+				"act2"
+			]
+		},
+		{
+			"id": "enc_act2_03",
+			"name": "Tallow Reservoir Sabotage",
+			"description": "Mission 2.3: Rupture Upper Cinderreach's three Guild tallow silos to black out the arc-lamps.",
+			"intro": "Tallow Dredgers and Cloister Suture-Priests ring the pressurized silos beneath sputtering magnesium arcs.",
+			"location": "tallow_reservoir",
+			"zone": "high_bastion",
+			"arena": "CLOSED",
+			"exits": [],
+			"rows": [
+				"############",
+				"#..r.......#",
+				"#.....#....#",
+				"#..........#",
+				"#..#....#..#",
+				"#..........#",
+				"#....r.....#",
+				"#..........#",
+				"############"
+			],
+			"decor": [
+				{
+					"art": "lantern_pole",
+					"x": 1,
+					"y": 1
+				},
+				{
+					"art": "lantern_pole",
+					"x": 10,
+					"y": 1
+				},
+				{
+					"art": "cover/v1",
+					"x": 4,
+					"y": 1
+				},
+				{
+					"art": "cover/v1",
+					"x": 7,
+					"y": 1
+				}
+			],
+			"arena_hazards": [],
+			"max_rounds": 8,
+			"total_blocks": 6,
+			"ap_regen": 4,
+			"unit_ap": 10,
+			"start_ap": 0,
+			"rng_seed": 2401,
+			"party": [
+				"kaelen",
+				"vesper",
+				"maren",
+				"hollis"
+			],
+			"enemies": [
+				"tallow_dredger",
+				"tallow_dredger",
+				"suture_priest",
+				"calcified_husk"
+			],
+			"phases": [],
+			"script": [],
+			"pace": "auto",
+			"start_status": [],
+			"objective": "rout",
+			"objective_tiles": [],
+			"objective_rounds": 3,
+			"objective_unit": "",
+			"objective_count": 1,
+			"objective_text": "Clear the silo platform to cut the Bastion's tallow feed.",
+			"unkillable": [],
+			"timeout_outcome": "fled",
+			"stay_behind": {},
+			"deployment": "standard",
+			"morale": false,
+			"morale_break": 50,
+			"morale_leader": "",
+			"morale_groups": [],
+			"morale_text": "",
+			"purse": {},
+			"key_loot": [],
+			"objective_reward": {},
+			"guests": [],
+			"party_min": 0,
+			"protect": [],
+			"tags": [
+				"quiet",
+				"act2"
+			]
+		},
+		{
+			"id": "enc_act2_04",
+			"name": "St. Lyra's Embalming Cloisters",
+			"description": "Mission 2.4: Confront Chief Anatomist Lazar in his leaded-glass surgical cloister.",
+			"intro": "Chief Anatomist Lazar wipes bone-dust from his crook. Behind leaded glass, Nemeth seals the inner ward door.",
+			"location": "embalming_cloisters",
+			"zone": "high_bastion",
+			"arena": "CLOSED",
+			"exits": [],
+			"rows": [
+				"############",
+				"#..r.......#",
+				"#.....#....#",
+				"#..........#",
+				"#..#....#..#",
+				"#..........#",
+				"#....r.....#",
+				"#..........#",
+				"############"
+			],
+			"decor": [
+				{
+					"art": "lantern_pole",
+					"x": 1,
+					"y": 1
+				},
+				{
+					"art": "lantern_pole",
+					"x": 10,
+					"y": 1
+				},
+				{
+					"art": "cover/v1",
+					"x": 4,
+					"y": 1
+				},
+				{
+					"art": "cover/v1",
+					"x": 7,
+					"y": 1
+				}
+			],
+			"arena_hazards": [],
+			"max_rounds": 12,
+			"total_blocks": 6,
+			"ap_regen": 4,
+			"unit_ap": 10,
+			"start_ap": 0,
+			"rng_seed": 2401,
+			"party": [
+				"kaelen",
+				"vesper",
+				"maren",
+				"hollis"
+			],
+			"enemies": [
+				"chief_anatomist_lazar",
+				"suture_priest",
+				"calcified_husk",
+				"calcified_husk"
+			],
+			"phases": [],
+			"script": [],
+			"pace": "auto",
+			"start_status": [],
+			"objective": "rout",
+			"objective_tiles": [],
+			"objective_rounds": 3,
+			"objective_unit": "",
+			"objective_count": 1,
+			"objective_text": "Slay Chief Anatomist Lazar.",
+			"unkillable": [],
+			"timeout_outcome": "fled",
+			"stay_behind": {},
+			"deployment": "standard",
+			"morale": false,
+			"morale_break": 50,
+			"morale_leader": "",
+			"morale_groups": [],
+			"morale_text": "",
+			"purse": {},
+			"key_loot": [],
+			"objective_reward": {},
+			"guests": [],
+			"party_min": 0,
+			"protect": [],
+			"tags": [
+				"loud",
+				"act2",
+				"boss"
+			]
+		},
+		{
+			"id": "enc_act2_05",
+			"name": "The Grand Belltower",
+			"description": "Mission 2.5: Silence the Penitent Bell-Warden chained to St. Lyra's great bronze curfew bell.",
+			"intro": "Every second round the great bronze bell tolls—shaking operatives at 50+ Strain!",
+			"location": "grand_belltower",
+			"zone": "high_bastion",
+			"arena": "CLOSED",
+			"exits": [],
+			"rows": [
+				"############",
+				"#..r.......#",
+				"#.....#....#",
+				"#..........#",
+				"#..#....#..#",
+				"#..........#",
+				"#....r.....#",
+				"#..........#",
+				"############"
+			],
+			"decor": [
+				{
+					"art": "lantern_pole",
+					"x": 1,
+					"y": 1
+				},
+				{
+					"art": "lantern_pole",
+					"x": 10,
+					"y": 1
+				},
+				{
+					"art": "cover/v1",
+					"x": 4,
+					"y": 1
+				},
+				{
+					"art": "cover/v1",
+					"x": 7,
+					"y": 1
+				}
+			],
+			"arena_hazards": [
+				{
+					"id": "curfew_bell_toll",
+					"name": "Curfew Bell Toll",
+					"every_rounds": 2,
+					"columns": [
+						1,
+						2,
+						3,
+						4,
+						5,
+						6,
+						7,
+						8,
+						9,
+						10
+					],
+					"blocks": [
+						6
+					],
+					"effect": {
+						"damage_pct": 10,
+						"meter": {
+							"meter": "strain",
+							"delta": 10
+						},
+						"when_meter": {
+							"id": "strain",
+							"at_least": 50
+						}
+					}
+				}
+			],
+			"max_rounds": 12,
+			"total_blocks": 6,
+			"ap_regen": 4,
+			"unit_ap": 10,
+			"start_ap": 0,
+			"rng_seed": 2401,
+			"party": [
+				"kaelen",
+				"vesper",
+				"maren",
+				"hollis"
+			],
+			"enemies": [
+				"penitent_bell_warden",
+				"watch_crossbowman",
+				"watch_crossbowman",
+				"suture_priest"
+			],
+			"phases": [],
+			"script": [],
+			"pace": "auto",
+			"start_status": [],
+			"objective": "rout",
+			"objective_tiles": [],
+			"objective_rounds": 3,
+			"objective_unit": "",
+			"objective_count": 1,
+			"objective_text": "Slay the Penitent Bell-Warden to silence the bells.",
+			"unkillable": [],
+			"timeout_outcome": "fled",
+			"stay_behind": {},
+			"deployment": "standard",
+			"morale": false,
+			"morale_break": 50,
+			"morale_leader": "",
+			"morale_groups": [],
+			"morale_text": "",
+			"purse": {},
+			"key_loot": [],
+			"objective_reward": {},
+			"guests": [],
+			"party_min": 0,
+			"protect": [],
+			"tags": [
+				"loud",
+				"act2",
+				"boss"
+			]
+		},
+		{
+			"id": "enc_act2_06",
+			"name": "Reliquary Crypts Climax",
+			"description": "Mission 2.6: Defeat Inquisitor-General Ruthven and the awakened First Apostle Saint-Warden.",
+			"intro": "Ruthven draws his black-iron sabre before the First Extinguishers' sarcophagus. The stone lid cracks.",
+			"location": "reliquary_crypts",
+			"zone": "high_bastion",
+			"arena": "CLOSED",
+			"exits": [],
+			"rows": [
+				"############",
+				"#..r.......#",
+				"#.....#....#",
+				"#..........#",
+				"#..#....#..#",
+				"#..........#",
+				"#....r.....#",
+				"#..........#",
+				"############"
+			],
+			"decor": [
+				{
+					"art": "lantern_pole",
+					"x": 1,
+					"y": 1
+				},
+				{
+					"art": "lantern_pole",
+					"x": 10,
+					"y": 1
+				},
+				{
+					"art": "cover/v1",
+					"x": 4,
+					"y": 1
+				},
+				{
+					"art": "cover/v1",
+					"x": 7,
+					"y": 1
+				}
+			],
+			"arena_hazards": [],
+			"max_rounds": 12,
+			"total_blocks": 6,
+			"ap_regen": 4,
+			"unit_ap": 10,
+			"start_ap": 0,
+			"rng_seed": 2401,
+			"party": [
+				"kaelen",
+				"vesper",
+				"maren",
+				"hollis"
+			],
+			"enemies": [
+				"inquisitor_general_ruthven",
+				"first_apostle_saint_warden",
+				"inquisitorial_purifier",
+				"inquisitorial_purifier"
+			],
+			"phases": [],
+			"script": [],
+			"pace": "auto",
+			"start_status": [],
+			"objective": "rout",
+			"objective_tiles": [],
+			"objective_rounds": 3,
+			"objective_unit": "",
+			"objective_count": 1,
+			"objective_text": "Defeat Ruthven and the Saint-Warden to claim the Mantle Key.",
+			"unkillable": [],
+			"timeout_outcome": "fled",
+			"stay_behind": {},
+			"deployment": "standard",
+			"morale": false,
+			"morale_break": 50,
+			"morale_leader": "",
+			"morale_groups": [],
+			"morale_text": "",
+			"purse": {},
+			"key_loot": [],
+			"objective_reward": {},
+			"guests": [],
+			"party_min": 0,
+			"protect": [],
+			"tags": [
+				"loud",
+				"act2",
+				"boss"
+			]
+		},
+		{
+			"id": "enc_siege_grate",
+			"name": "Siege Room 1: The Drain Grate",
+			"description": "Alert Breach: Inquisition vanguard forces the outer sluice grate.",
+			"intro": "Grappling hooks bite into the Sluice bars. Hold the drain grate!",
+			"location": "sluice_undercroft",
+			"zone": "undercroft",
+			"arena": "CLOSED",
+			"exits": [],
+			"rows": [
+				"############",
+				"#..........#",
+				"#..#....#..#",
+				"#..........#",
+				"#....r.....#",
+				"#..........#",
+				"#..#....#..#",
+				"#..........#",
+				"############"
+			],
+			"decor": [
+				{
+					"art": "lantern_pole",
+					"x": 1,
+					"y": 1
+				},
+				{
+					"art": "lantern_pole",
+					"x": 10,
+					"y": 1
+				},
+				{
+					"art": "cover/v1",
+					"x": 4,
+					"y": 1
+				},
+				{
+					"art": "cover/v1",
+					"x": 7,
+					"y": 1
+				}
+			],
+			"arena_hazards": [],
+			"max_rounds": 8,
+			"total_blocks": 6,
+			"ap_regen": 4,
+			"unit_ap": 10,
+			"start_ap": 0,
+			"rng_seed": 2401,
+			"party": [
+				"kaelen",
+				"vesper",
+				"maren",
+				"hollis"
+			],
+			"enemies": [
+				"castellan_footman",
+				"castellan_footman",
+				"watch_crossbowman"
+			],
+			"phases": [],
+			"script": [],
+			"pace": "auto",
+			"start_status": [],
+			"objective": "rout",
+			"objective_tiles": [],
+			"objective_rounds": 3,
+			"objective_unit": "",
+			"objective_count": 1,
+			"objective_text": "Repel the breach team at the Drain Grate.",
+			"unkillable": [],
+			"timeout_outcome": "fled",
+			"stay_behind": {},
+			"deployment": "standard",
+			"morale": false,
+			"morale_break": 50,
+			"morale_leader": "",
+			"morale_groups": [],
+			"morale_text": "",
+			"purse": {},
+			"key_loot": [],
+			"objective_reward": {},
+			"guests": [],
+			"party_min": 0,
+			"protect": [],
+			"tags": [
+				"siege",
+				"act2"
+			]
+		},
+		{
+			"id": "enc_siege_lockgate",
+			"name": "Siege Room 2: The Water-Lock",
+			"description": "Alert Breach: Purifiers and Suture-Priests push toward Sabina's Slab.",
+			"intro": "Acid lanterns hiss along the water-lock catwalk. Keep them off the Slab!",
+			"location": "sluice_undercroft",
+			"zone": "undercroft",
+			"arena": "CLOSED",
+			"exits": [],
+			"rows": [
+				"############",
+				"#..........#",
+				"#..#....#..#",
+				"#..........#",
+				"#....r.....#",
+				"#..........#",
+				"#..#....#..#",
+				"#..........#",
+				"############"
+			],
+			"decor": [
+				{
+					"art": "lantern_pole",
+					"x": 1,
+					"y": 1
+				},
+				{
+					"art": "lantern_pole",
+					"x": 10,
+					"y": 1
+				},
+				{
+					"art": "cover/v1",
+					"x": 4,
+					"y": 1
+				},
+				{
+					"art": "cover/v1",
+					"x": 7,
+					"y": 1
+				}
+			],
+			"arena_hazards": [],
+			"max_rounds": 8,
+			"total_blocks": 6,
+			"ap_regen": 4,
+			"unit_ap": 10,
+			"start_ap": 0,
+			"rng_seed": 2401,
+			"party": [
+				"kaelen",
+				"vesper",
+				"maren",
+				"hollis"
+			],
+			"enemies": [
+				"inquisitorial_purifier",
+				"suture_priest",
+				"calcified_husk"
+			],
+			"phases": [],
+			"script": [],
+			"pace": "auto",
+			"start_status": [],
+			"objective": "rout",
+			"objective_tiles": [],
+			"objective_rounds": 3,
+			"objective_unit": "",
+			"objective_count": 1,
+			"objective_text": "Hold the Water-Lock corridor.",
+			"unkillable": [],
+			"timeout_outcome": "fled",
+			"stay_behind": {},
+			"deployment": "standard",
+			"morale": false,
+			"morale_break": 50,
+			"morale_leader": "",
+			"morale_groups": [],
+			"morale_text": "",
+			"purse": {},
+			"key_loot": [],
+			"objective_reward": {},
+			"guests": [],
+			"party_min": 0,
+			"protect": [],
+			"tags": [
+				"siege",
+				"act2"
+			]
+		},
+		{
+			"id": "enc_siege_hearth",
+			"name": "Siege Room 3: Vault Hearth",
+			"description": "Alert Breach: Inquisitor-General Ruthven leads the final push into Berek's Hearth. Drive him back to 25% HP!",
+			"intro": "Ruthven steps over the threshold with his iron mask gleaming. Break his assault!",
+			"location": "sluice_undercroft",
+			"zone": "undercroft",
+			"arena": "CLOSED",
+			"exits": [],
+			"rows": [
+				"############",
+				"#..........#",
+				"#..#....#..#",
+				"#..........#",
+				"#....r.....#",
+				"#..........#",
+				"#..#....#..#",
+				"#..........#",
+				"############"
+			],
+			"decor": [
+				{
+					"art": "lantern_pole",
+					"x": 1,
+					"y": 1
+				},
+				{
+					"art": "lantern_pole",
+					"x": 10,
+					"y": 1
+				},
+				{
+					"art": "cover/v1",
+					"x": 4,
+					"y": 1
+				},
+				{
+					"art": "cover/v1",
+					"x": 7,
+					"y": 1
+				}
+			],
+			"arena_hazards": [],
+			"max_rounds": 10,
+			"total_blocks": 6,
+			"ap_regen": 4,
+			"unit_ap": 10,
+			"start_ap": 0,
+			"rng_seed": 2401,
+			"party": [
+				"kaelen",
+				"vesper",
+				"maren",
+				"hollis"
+			],
+			"enemies": [
+				"inquisitor_general_ruthven",
+				"bailiff_enforcer",
+				"watch_crossbowman"
+			],
+			"phases": [],
+			"script": [],
+			"pace": "auto",
+			"start_status": [],
+			"objective": "retreat",
+			"objective_tiles": [],
+			"objective_rounds": 3,
+			"objective_unit": "inquisitor_general_ruthven",
+			"objective_count": 1,
+			"objective_text": "Drive Inquisitor-General Ruthven down to 25% HP to force his withdrawal.",
+			"unkillable": [],
+			"timeout_outcome": "fled",
+			"stay_behind": {},
+			"deployment": "standard",
+			"morale": false,
+			"morale_break": 50,
+			"morale_leader": "",
+			"morale_groups": [],
+			"morale_text": "",
+			"purse": {},
+			"key_loot": [],
+			"objective_reward": {},
+			"guests": [],
+			"party_min": 0,
+			"protect": [],
+			"tags": [
+				"siege",
+				"act2",
+				"boss"
+			]
+		},
+		{
+			"id": "enc_a2_loy_kaelen",
+			"name": "Seventh Ward Garrison Reckoning",
+			"description": "Kaelen (or Berek's Inheritance): Corner Captain Vane and settle the Bastion debt ledgers.",
+			"intro": "Captain Vane turns from the garrison tally desk, hand on his hilt. No retreat this time.",
+			"location": "gilded_boulevard",
+			"zone": "high_bastion",
+			"arena": "CLOSED",
+			"exits": [],
+			"rows": [
+				"############",
+				"#..r.......#",
+				"#.....#....#",
+				"#..........#",
+				"#..#....#..#",
+				"#..........#",
+				"#....r.....#",
+				"#..........#",
+				"############"
+			],
+			"decor": [
+				{
+					"art": "lantern_pole",
+					"x": 1,
+					"y": 1
+				},
+				{
+					"art": "lantern_pole",
+					"x": 10,
+					"y": 1
+				},
+				{
+					"art": "cover/v1",
+					"x": 4,
+					"y": 1
+				},
+				{
+					"art": "cover/v1",
+					"x": 7,
+					"y": 1
+				}
+			],
+			"arena_hazards": [],
+			"max_rounds": 10,
+			"total_blocks": 6,
+			"ap_regen": 4,
+			"unit_ap": 10,
+			"start_ap": 0,
+			"rng_seed": 2401,
+			"party": [
+				"kaelen",
+				"vesper",
+				"maren",
+				"hollis"
+			],
+			"enemies": [
+				"captain_vane",
+				"bailiff_enforcer",
+				"castellan_footman"
+			],
+			"phases": [],
+			"script": [],
+			"pace": "auto",
+			"start_status": [],
+			"objective": "rout",
+			"objective_tiles": [],
+			"objective_rounds": 3,
+			"objective_unit": "",
+			"objective_count": 1,
+			"objective_text": "Defeat Captain Vane.",
+			"unkillable": [],
+			"timeout_outcome": "fled",
+			"stay_behind": {},
+			"deployment": "standard",
+			"morale": false,
+			"morale_break": 50,
+			"morale_leader": "",
+			"morale_groups": [],
+			"morale_text": "",
+			"purse": {},
+			"key_loot": [],
+			"objective_reward": {},
+			"guests": [],
+			"party_min": 0,
+			"protect": [],
+			"tags": [
+				"loyalty",
+				"act2"
+			]
+		},
+		{
+			"id": "enc_a2_loy_vesper",
+			"name": "Guild Counting-House Raid",
+			"description": "Vesper (or Talia's Inheritance): Corner Guild-Master Orlov in his fortified counting-house.",
+			"intro": "Orlov slams the iron vault shutter behind his thugs. Take his tallow ledgers.",
+			"location": "gilded_boulevard",
+			"zone": "high_bastion",
+			"arena": "CLOSED",
+			"exits": [],
+			"rows": [
+				"############",
+				"#..r.......#",
+				"#.....#....#",
+				"#..........#",
+				"#..#....#..#",
+				"#..........#",
+				"#....r.....#",
+				"#..........#",
+				"############"
+			],
+			"decor": [
+				{
+					"art": "lantern_pole",
+					"x": 1,
+					"y": 1
+				},
+				{
+					"art": "lantern_pole",
+					"x": 10,
+					"y": 1
+				},
+				{
+					"art": "cover/v1",
+					"x": 4,
+					"y": 1
+				},
+				{
+					"art": "cover/v1",
+					"x": 7,
+					"y": 1
+				}
+			],
+			"arena_hazards": [],
+			"max_rounds": 10,
+			"total_blocks": 6,
+			"ap_regen": 4,
+			"unit_ap": 10,
+			"start_ap": 0,
+			"rng_seed": 2401,
+			"party": [
+				"kaelen",
+				"vesper",
+				"maren",
+				"hollis"
+			],
+			"enemies": [
+				"guild_master_orlov",
+				"tallow_dredger",
+				"render_beast"
+			],
+			"phases": [],
+			"script": [],
+			"pace": "auto",
+			"start_status": [],
+			"objective": "rout",
+			"objective_tiles": [],
+			"objective_rounds": 3,
+			"objective_unit": "",
+			"objective_count": 1,
+			"objective_text": "Defeat Guild-Master Orlov.",
+			"unkillable": [],
+			"timeout_outcome": "fled",
+			"stay_behind": {},
+			"deployment": "standard",
+			"morale": false,
+			"morale_break": 50,
+			"morale_leader": "",
+			"morale_groups": [],
+			"morale_text": "",
+			"purse": {},
+			"key_loot": [],
+			"objective_reward": {},
+			"guests": [],
+			"party_min": 0,
+			"protect": [],
+			"tags": [
+				"loyalty",
+				"act2"
+			]
+		},
+		{
+			"id": "enc_a2_loy_maren",
+			"name": "Scriptorium Forbidden Vault",
+			"description": "Maren (or Sabina's Inheritance): Unseal St. Lyra's Scriptorium Vault using the cipher rubbings.",
+			"intro": "Purifiers guard the chained gospel presses inside St. Lyra's forbidden stacks.",
+			"location": "embalming_cloisters",
+			"zone": "high_bastion",
+			"arena": "CLOSED",
+			"exits": [],
+			"rows": [
+				"############",
+				"#..r.......#",
+				"#.....#....#",
+				"#..........#",
+				"#..#....#..#",
+				"#..........#",
+				"#....r.....#",
+				"#..........#",
+				"############"
+			],
+			"decor": [
+				{
+					"art": "lantern_pole",
+					"x": 1,
+					"y": 1
+				},
+				{
+					"art": "lantern_pole",
+					"x": 10,
+					"y": 1
+				},
+				{
+					"art": "cover/v1",
+					"x": 4,
+					"y": 1
+				},
+				{
+					"art": "cover/v1",
+					"x": 7,
+					"y": 1
+				}
+			],
+			"arena_hazards": [],
+			"max_rounds": 10,
+			"total_blocks": 6,
+			"ap_regen": 4,
+			"unit_ap": 10,
+			"start_ap": 0,
+			"rng_seed": 2401,
+			"party": [
+				"kaelen",
+				"vesper",
+				"maren",
+				"hollis"
+			],
+			"enemies": [
+				"inquisitorial_purifier",
+				"suture_priest",
+				"calcified_husk"
+			],
+			"phases": [],
+			"script": [],
+			"pace": "auto",
+			"start_status": [],
+			"objective": "rout",
+			"objective_tiles": [],
+			"objective_rounds": 3,
+			"objective_unit": "",
+			"objective_count": 1,
+			"objective_text": "Clear the Scriptorium Vault guards.",
+			"unkillable": [],
+			"timeout_outcome": "fled",
+			"stay_behind": {},
+			"deployment": "standard",
+			"morale": false,
+			"morale_break": 50,
+			"morale_leader": "",
+			"morale_groups": [],
+			"morale_text": "",
+			"purse": {},
+			"key_loot": [],
+			"objective_reward": {},
+			"guests": [],
+			"party_min": 0,
+			"protect": [],
+			"tags": [
+				"loyalty",
+				"act2"
+			]
+		},
+		{
+			"id": "enc_a2_loy_hollis",
+			"name": "Ruthven's Decoy Convoy",
+			"description": "Hollis (or Talia's Inheritance): Ambush the Bastion decoy wagon to rescue Hollis's sister Wren.",
+			"intro": "Crossbowmen fan out around the caged wagon on the steep viaduct ramp.",
+			"location": "culling_stockades",
+			"zone": "high_bastion",
+			"arena": "CLOSED",
+			"exits": [],
+			"rows": [
+				"############",
+				"#..r.......#",
+				"#.....#....#",
+				"#..........#",
+				"#..#....#..#",
+				"#..........#",
+				"#....r.....#",
+				"#..........#",
+				"############"
+			],
+			"decor": [
+				{
+					"art": "lantern_pole",
+					"x": 1,
+					"y": 1
+				},
+				{
+					"art": "lantern_pole",
+					"x": 10,
+					"y": 1
+				},
+				{
+					"art": "cover/v1",
+					"x": 4,
+					"y": 1
+				},
+				{
+					"art": "cover/v1",
+					"x": 7,
+					"y": 1
+				}
+			],
+			"arena_hazards": [],
+			"max_rounds": 8,
+			"total_blocks": 6,
+			"ap_regen": 4,
+			"unit_ap": 10,
+			"start_ap": 0,
+			"rng_seed": 2401,
+			"party": [
+				"kaelen",
+				"vesper",
+				"maren",
+				"hollis"
+			],
+			"enemies": [
+				"watch_crossbowman",
+				"watch_crossbowman",
+				"bailiff_enforcer"
+			],
+			"phases": [],
+			"script": [],
+			"pace": "auto",
+			"start_status": [],
+			"objective": "rout",
+			"objective_tiles": [],
+			"objective_rounds": 3,
+			"objective_unit": "",
+			"objective_count": 1,
+			"objective_text": "Defeat the convoy escort and free Wren.",
+			"unkillable": [],
+			"timeout_outcome": "fled",
+			"stay_behind": {},
+			"deployment": "standard",
+			"morale": false,
+			"morale_break": 50,
+			"morale_leader": "",
+			"morale_groups": [],
+			"morale_text": "",
+			"purse": {},
+			"key_loot": [],
+			"objective_reward": {},
+			"guests": [],
+			"party_min": 0,
+			"protect": [],
+			"tags": [
+				"loyalty",
+				"act2"
+			]
+		},
+		{
+			"id": "enc_a2_loy_dunstan",
+			"name": "Fourth Kiln Inner Foundry",
+			"description": "Dunstan & Berek (or Berek's Inheritance): Kill Foundry-Master Jessop and seize the conduit valve blueprints.",
+			"intro": "Molten slag hisses around Jessop's bone-mortar moulds. Berek points to the brass valve plates.",
+			"location": "culling_stockades",
+			"zone": "high_bastion",
+			"arena": "CLOSED",
+			"exits": [],
+			"rows": [
+				"############",
+				"#..r.......#",
+				"#.....#....#",
+				"#..........#",
+				"#..#....#..#",
+				"#..........#",
+				"#....r.....#",
+				"#..........#",
+				"############"
+			],
+			"decor": [
+				{
+					"art": "lantern_pole",
+					"x": 1,
+					"y": 1
+				},
+				{
+					"art": "lantern_pole",
+					"x": 10,
+					"y": 1
+				},
+				{
+					"art": "cover/v1",
+					"x": 4,
+					"y": 1
+				},
+				{
+					"art": "cover/v1",
+					"x": 7,
+					"y": 1
+				}
+			],
+			"arena_hazards": [],
+			"max_rounds": 10,
+			"total_blocks": 6,
+			"ap_regen": 4,
+			"unit_ap": 10,
+			"start_ap": 0,
+			"rng_seed": 2401,
+			"party": [
+				"kaelen",
+				"vesper",
+				"maren",
+				"hollis"
+			],
+			"enemies": [
+				"foundry_master_jessop",
+				"bailiff_enforcer",
+				"calcified_husk"
+			],
+			"phases": [],
+			"script": [],
+			"pace": "auto",
+			"start_status": [],
+			"objective": "rout",
+			"objective_tiles": [],
+			"objective_rounds": 3,
+			"objective_unit": "",
+			"objective_count": 1,
+			"objective_text": "Defeat Foundry-Master Jessop and seize the blueprints.",
+			"unkillable": [],
+			"timeout_outcome": "fled",
+			"stay_behind": {},
+			"deployment": "standard",
+			"morale": false,
+			"morale_break": 50,
+			"morale_leader": "",
+			"morale_groups": [],
+			"morale_text": "",
+			"purse": {},
+			"key_loot": [],
+			"objective_reward": {},
+			"guests": [],
+			"party_min": 0,
+			"protect": [],
+			"tags": [
+				"loyalty",
+				"act2"
+			]
+		},
+		{
+			"id": "enc_a2_loy_elyse",
+			"name": "Cathedral Sedative Cisterns",
+			"description": "Elyse (or Sabina's Inheritance): Sabotage the sedative cisterns feeding the Lullaby Houses.",
+			"intro": "Cloister Suture-Priests guard the lead-lined alembic vats above the cathedral drains.",
+			"location": "tallow_reservoir",
+			"zone": "high_bastion",
+			"arena": "CLOSED",
+			"exits": [],
+			"rows": [
+				"############",
+				"#..r.......#",
+				"#.....#....#",
+				"#..........#",
+				"#..#....#..#",
+				"#..........#",
+				"#....r.....#",
+				"#..........#",
+				"############"
+			],
+			"decor": [
+				{
+					"art": "lantern_pole",
+					"x": 1,
+					"y": 1
+				},
+				{
+					"art": "lantern_pole",
+					"x": 10,
+					"y": 1
+				},
+				{
+					"art": "cover/v1",
+					"x": 4,
+					"y": 1
+				},
+				{
+					"art": "cover/v1",
+					"x": 7,
+					"y": 1
+				}
+			],
+			"arena_hazards": [],
+			"max_rounds": 10,
+			"total_blocks": 6,
+			"ap_regen": 4,
+			"unit_ap": 10,
+			"start_ap": 0,
+			"rng_seed": 2401,
+			"party": [
+				"kaelen",
+				"vesper",
+				"maren",
+				"hollis"
+			],
+			"enemies": [
+				"suture_priest",
+				"suture_priest",
+				"calcified_husk",
+				"ash_crawler"
+			],
+			"phases": [],
+			"script": [],
+			"pace": "auto",
+			"start_status": [],
+			"objective": "rout",
+			"objective_tiles": [],
+			"objective_rounds": 3,
+			"objective_unit": "",
+			"objective_count": 1,
+			"objective_text": "Clear the cistern keepers and ruin the sedative vats.",
+			"unkillable": [],
+			"timeout_outcome": "fled",
+			"stay_behind": {},
+			"deployment": "standard",
+			"morale": false,
+			"morale_break": 50,
+			"morale_leader": "",
+			"morale_groups": [],
+			"morale_text": "",
+			"purse": {},
+			"key_loot": [],
+			"objective_reward": {},
+			"guests": [],
+			"party_min": 0,
+			"protect": [],
+			"tags": [
+				"loyalty",
+				"act2"
+			]
 		}
 	]
 }

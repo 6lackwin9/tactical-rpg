@@ -1449,6 +1449,192 @@
 			"tags": [
 				"prologue"
 			]
+		},
+		{
+			"id": "watch_ramparts",
+			"name": "Watch Ramparts",
+			"description": "Node 08: the breached rampart terrace above the Slag Gate leading into Upper Cinderreach.",
+			"kind": "gate",
+			"region": "high_bastion",
+			"exits": [],
+			"encounters": [],
+			"map": "",
+			"boundary": "stone",
+			"zone_bindings": {},
+			"markers": [],
+			"map_pos": [
+				0.49,
+				0.88
+			],
+			"rest": false,
+			"tags": [
+				"act2"
+			]
+		},
+		{
+			"id": "gilded_boulevard",
+			"name": "Gilded Boulevard",
+			"description": "Node 09 (2.1): polished basalt avenue under sweeping magnesium arc-lamps and Bastion cordons.",
+			"kind": "ruin",
+			"region": "high_bastion",
+			"exits": [],
+			"encounters": [
+				"enc_act2_01",
+				"enc_a2_loy_kaelen",
+				"enc_a2_loy_vesper"
+			],
+			"map": "",
+			"boundary": "stone",
+			"zone_bindings": {},
+			"markers": [],
+			"map_pos": [
+				0.49,
+				0.72
+			],
+			"rest": false,
+			"tags": [
+				"act2"
+			]
+		},
+		{
+			"id": "culling_stockades",
+			"name": "Culling Stockades",
+			"description": "Node 12 (2.2): iron transit pens where levies of Unsealed await the Cloisters wagons.",
+			"kind": "ruin",
+			"region": "high_bastion",
+			"exits": [],
+			"encounters": [
+				"enc_act2_02",
+				"enc_a2_loy_hollis",
+				"enc_a2_loy_dunstan"
+			],
+			"map": "",
+			"boundary": "stone",
+			"zone_bindings": {},
+			"markers": [],
+			"map_pos": [
+				0.24,
+				0.56
+			],
+			"rest": false,
+			"tags": [
+				"act2"
+			]
+		},
+		{
+			"id": "tallow_reservoir",
+			"name": "Tallow Reservoir",
+			"description": "Node 10 (2.3): three towering Guild tallow silos feeding Upper Cinderreach's curfew lamps.",
+			"kind": "ruin",
+			"region": "high_bastion",
+			"exits": [],
+			"encounters": [
+				"enc_act2_03",
+				"enc_a2_loy_elyse"
+			],
+			"map": "",
+			"boundary": "stone",
+			"zone_bindings": {},
+			"markers": [],
+			"map_pos": [
+				0.74,
+				0.56
+			],
+			"rest": false,
+			"tags": [
+				"act2"
+			]
+		},
+		{
+			"id": "grand_belltower",
+			"name": "Grand Belltower",
+			"description": "Node 13 (2.5): St. Lyra's bronze belfry whose curfew tolls drive marrow-pinned blood to frenzy.",
+			"kind": "ruin",
+			"region": "high_bastion",
+			"exits": [],
+			"encounters": [
+				"enc_act2_05"
+			],
+			"map": "",
+			"boundary": "stone",
+			"zone_bindings": {},
+			"markers": [],
+			"map_pos": [
+				0.24,
+				0.38
+			],
+			"rest": false,
+			"tags": [
+				"act2"
+			]
+		},
+		{
+			"id": "embalming_cloisters",
+			"name": "St. Lyra's Embalming Cloisters",
+			"description": "Node 11 (2.4): Chief Anatomist Lazar's leaded-glass surgical cloister and inner scriptorium.",
+			"kind": "ruin",
+			"region": "high_bastion",
+			"exits": [],
+			"encounters": [
+				"enc_act2_04",
+				"enc_a2_loy_maren"
+			],
+			"map": "",
+			"boundary": "stone",
+			"zone_bindings": {},
+			"markers": [],
+			"map_pos": [
+				0.74,
+				0.38
+			],
+			"rest": false,
+			"tags": [
+				"act2"
+			]
+		},
+		{
+			"id": "reliquary_crypts",
+			"name": "Reliquary Crypts",
+			"description": "Node 14 (2.6): tomb of the First Extinguishers beneath St. Lyra's nave.",
+			"kind": "ruin",
+			"region": "high_bastion",
+			"exits": [],
+			"encounters": [
+				"enc_act2_06"
+			],
+			"map": "",
+			"boundary": "stone",
+			"zone_bindings": {},
+			"markers": [],
+			"map_pos": [
+				0.49,
+				0.22
+			],
+			"rest": false,
+			"tags": [
+				"act2"
+			]
+		},
+		{
+			"id": "grand_spire_gate",
+			"name": "Grand Spire Gate",
+			"description": "Node 15: the sealed black-iron lift overlooking the Mantle Fissure.",
+			"kind": "gate",
+			"region": "high_bastion",
+			"exits": [],
+			"encounters": [],
+			"map": "",
+			"boundary": "stone",
+			"zone_bindings": {},
+			"markers": [],
+			"map_pos": [
+				0.49,
+				0.08
+			],
+			"rest": false,
+			"tags": [
+				"act2"
+			]
 		}
 	]
 }

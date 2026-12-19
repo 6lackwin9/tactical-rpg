@@ -1,0 +1,6086 @@
+{
+ "steps": [
+  {
+   "op": "upsert",
+   "kind": "unit_tracks",
+   "entry": {
+    "id": "lean",
+    "name": "Doctrine Lean",
+    "mark": "",
+    "cause": "",
+    "signed": true,
+    "stages": []
+   }
+  },
+  {
+   "op": "upsert",
+   "kind": "zones",
+   "entry": {
+    "id": "high_bastion",
+    "name": "The High Bastion",
+    "description": "Upper Cinderreach: polished basalt boulevards, gothic buttresses, and magnesium curfew lamps.",
+    "rows": [],
+    "backdrop": "",
+    "ground": "stone"
+   }
+  },
+  {
+   "op": "upsert",
+   "kind": "recipes",
+   "entry": {
+    "id": "sg_optic_forearms",
+    "effects": [
+     {
+      "effect": "install",
+      "item": "graft_optic",
+      "slot": "forearms"
+     },
+     {
+      "effect": "doctrine",
+      "axis": "doctrine",
+      "delta": 4
+     }
+    ],
+    "tags": [
+     "surgery"
+    ]
+   },
+   "fields": [
+    "effects",
+    "tags"
+   ]
+  },
+  {
+   "op": "upsert",
+   "kind": "recipes",
+   "entry": {
+    "id": "sg_optic_thoracic",
+    "effects": [
+     {
+      "effect": "install",
+      "item": "graft_optic",
+      "slot": "thoracic"
+     },
+     {
+      "effect": "doctrine",
+      "axis": "doctrine",
+      "delta": 4
+     }
+    ],
+    "tags": [
+     "surgery"
+    ]
+   },
+   "fields": [
+    "effects",
+    "tags"
+   ]
+  },
+  {
+   "op": "upsert",
+   "kind": "recipes",
+   "entry": {
+    "id": "sg_optic_visceral",
+    "effects": [
+     {
+      "effect": "install",
+      "item": "graft_optic",
+      "slot": "visceral"
+     },
+     {
+      "effect": "doctrine",
+      "axis": "doctrine",
+      "delta": 4
+     }
+    ],
+    "tags": [
+     "surgery"
+    ]
+   },
+   "fields": [
+    "effects",
+    "tags"
+   ]
+  },
+  {
+   "op": "upsert",
+   "kind": "recipes",
+   "entry": {
+    "id": "sg_valve_forearms",
+    "effects": [
+     {
+      "effect": "install",
+      "item": "graft_valve",
+      "slot": "forearms"
+     },
+     {
+      "effect": "doctrine",
+      "axis": "doctrine",
+      "delta": 4
+     }
+    ],
+    "tags": [
+     "surgery"
+    ]
+   },
+   "fields": [
+    "effects",
+    "tags"
+   ]
+  },
+  {
+   "op": "upsert",
+   "kind": "recipes",
+   "entry": {
+    "id": "sg_valve_thoracic",
+    "effects": [
+     {
+      "effect": "install",
+      "item": "graft_valve",
+      "slot": "thoracic"
+     },
+     {
+      "effect": "doctrine",
+      "axis": "doctrine",
+      "delta": 4
+     }
+    ],
+    "tags": [
+     "surgery"
+    ]
+   },
+   "fields": [
+    "effects",
+    "tags"
+   ]
+  },
+  {
+   "op": "upsert",
+   "kind": "recipes",
+   "entry": {
+    "id": "sg_valve_visceral",
+    "effects": [
+     {
+      "effect": "install",
+      "item": "graft_valve",
+      "slot": "visceral"
+     },
+     {
+      "effect": "doctrine",
+      "axis": "doctrine",
+      "delta": 4
+     }
+    ],
+    "tags": [
+     "surgery"
+    ]
+   },
+   "fields": [
+    "effects",
+    "tags"
+   ]
+  },
+  {
+   "op": "upsert",
+   "kind": "recipes",
+   "entry": {
+    "id": "sg_core_forearms",
+    "effects": [
+     {
+      "effect": "install",
+      "item": "graft_core",
+      "slot": "forearms"
+     },
+     {
+      "effect": "track",
+      "track": "calcification",
+      "delta": 1
+     },
+     {
+      "effect": "doctrine",
+      "axis": "doctrine",
+      "delta": 8
+     }
+    ],
+    "tags": [
+     "surgery"
+    ]
+   },
+   "fields": [
+    "effects",
+    "tags"
+   ]
+  },
+  {
+   "op": "upsert",
+   "kind": "recipes",
+   "entry": {
+    "id": "sg_core_thoracic",
+    "effects": [
+     {
+      "effect": "install",
+      "item": "graft_core",
+      "slot": "thoracic"
+     },
+     {
+      "effect": "track",
+      "track": "calcification",
+      "delta": 1
+     },
+     {
+      "effect": "doctrine",
+      "axis": "doctrine",
+      "delta": 8
+     }
+    ],
+    "tags": [
+     "surgery"
+    ]
+   },
+   "fields": [
+    "effects",
+    "tags"
+   ]
+  },
+  {
+   "op": "upsert",
+   "kind": "recipes",
+   "entry": {
+    "id": "sg_core_visceral",
+    "effects": [
+     {
+      "effect": "install",
+      "item": "graft_core",
+      "slot": "visceral"
+     },
+     {
+      "effect": "track",
+      "track": "calcification",
+      "delta": 1
+     },
+     {
+      "effect": "doctrine",
+      "axis": "doctrine",
+      "delta": 8
+     }
+    ],
+    "tags": [
+     "surgery"
+    ]
+   },
+   "fields": [
+    "effects",
+    "tags"
+   ]
+  },
+  {
+   "op": "upsert",
+   "kind": "recipes",
+   "entry": {
+    "id": "sg_litany_cranial",
+    "effects": [
+     {
+      "effect": "install",
+      "item": "graft_litany",
+      "slot": "cranial"
+     },
+     {
+      "effect": "doctrine",
+      "axis": "doctrine",
+      "delta": 4
+     }
+    ],
+    "tags": [
+     "surgery"
+    ]
+   },
+   "fields": [
+    "effects",
+    "tags"
+   ]
+  },
+  {
+   "op": "upsert",
+   "kind": "recipes",
+   "entry": {
+    "id": "sg_purge_cranial",
+    "effects": [
+     {
+      "effect": "install",
+      "item": "graft_purge",
+      "slot": "cranial"
+     },
+     {
+      "effect": "track",
+      "track": "calcification",
+      "delta": 1
+     },
+     {
+      "effect": "doctrine",
+      "axis": "doctrine",
+      "delta": 8
+     }
+    ],
+    "tags": [
+     "surgery"
+    ]
+   },
+   "fields": [
+    "effects",
+    "tags"
+   ]
+  },
+  {
+   "op": "upsert",
+   "kind": "recipes",
+   "entry": {
+    "id": "rock_salt_flush",
+    "effects": [
+     {
+      "effect": "floor_offset",
+      "delta": -10
+     },
+     {
+      "effect": "doctrine",
+      "axis": "doctrine",
+      "delta": -2
+     }
+    ],
+    "tags": [
+     "flush"
+    ]
+   },
+   "fields": [
+    "effects",
+    "tags"
+   ]
+  },
+  {
+   "op": "upsert",
+   "kind": "recipes",
+   "entry": {
+    "id": "bone_scraping",
+    "effects": [
+     {
+      "effect": "track",
+      "track": "calcification",
+      "delta": -1
+     },
+     {
+      "effect": "max_hp_pct",
+      "pct": -10
+     },
+     {
+      "effect": "doctrine",
+      "axis": "doctrine",
+      "delta": -3
+     }
+    ],
+    "tags": [
+     "flush"
+    ]
+   },
+   "fields": [
+    "effects",
+    "tags"
+   ]
+  },
+  {
+   "op": "upsert",
+   "kind": "recipes",
+   "entry": {
+    "id": "train_secondary",
+    "effects": [
+     {
+      "effect": "train_proficiency",
+      "role": "secondary",
+      "to": 3
+     },
+     {
+      "effect": "doctrine",
+      "axis": "doctrine",
+      "delta": -2
+     }
+    ],
+    "tags": []
+   },
+   "fields": [
+    "effects",
+    "tags"
+   ]
+  },
+  {
+   "op": "upsert",
+   "kind": "recipes",
+   "entry": {
+    "id": "train_third",
+    "effects": [
+     {
+      "effect": "train_proficiency",
+      "role": "third",
+      "to": 3
+     },
+     {
+      "effect": "doctrine",
+      "axis": "doctrine",
+      "delta": -2
+     }
+    ],
+    "tags": []
+   },
+   "fields": [
+    "effects",
+    "tags"
+   ]
+  },
+  {
+   "op": "upsert",
+   "kind": "recipes",
+   "entry": {
+    "id": "train_minor",
+    "effects": [
+     {
+      "effect": "train_proficiency",
+      "role": "minor",
+      "to": 2
+     },
+     {
+      "effect": "doctrine",
+      "axis": "doctrine",
+      "delta": -2
+     }
+    ],
+    "tags": []
+   },
+   "fields": [
+    "effects",
+    "tags"
+   ]
+  },
+  {
+   "op": "upsert",
+   "kind": "recipes",
+   "entry": {
+    "id": "drill_family",
+    "effects": [
+     {
+      "effect": "drill",
+      "xp": 25
+     },
+     {
+      "effect": "doctrine",
+      "axis": "doctrine",
+      "delta": -2
+     }
+    ],
+    "tags": []
+   },
+   "fields": [
+    "effects",
+    "tags"
+   ]
+  },
+  {
+   "op": "upsert",
+   "kind": "recipes",
+   "entry": {
+    "id": "salvage_item",
+    "effects": [
+     {
+      "effect": "salvage",
+      "gold": 5,
+      "tiers": {
+       "UNCOMMON": "salvage_fine",
+       "RARE": "salvage_fine",
+       "EPIC": "salvage_fine",
+       "LEGENDARY": "salvage_fine"
+      },
+      "themes": {
+       "inquisitor": "salvage_inquisitor"
+      }
+     },
+     {
+      "effect": "doctrine",
+      "axis": "doctrine",
+      "delta": -2
+     }
+    ],
+    "tags": []
+   },
+   "fields": [
+    "effects",
+    "tags"
+   ]
+  },
+  {
+   "op": "upsert",
+   "kind": "recipes",
+   "entry": {
+    "id": "hearth_repair",
+    "effects": [
+     {
+      "effect": "repair",
+      "gold": 10,
+      "count": 2,
+      "tiers": {
+       "UNCOMMON": "salvage_fine",
+       "RARE": "salvage_fine",
+       "EPIC": "salvage_fine",
+       "LEGENDARY": "salvage_fine"
+      },
+      "themes": {
+       "inquisitor": "salvage_inquisitor"
+      }
+     },
+     {
+      "effect": "doctrine",
+      "axis": "doctrine",
+      "delta": -2
+     }
+    ],
+    "tags": [
+     "repair"
+    ]
+   },
+   "fields": [
+    "effects",
+    "tags"
+   ]
+  },
+  {
+   "op": "upsert",
+   "kind": "recipes",
+   "entry": {
+    "id": "hearth_reforge",
+    "effects": [
+     {
+      "effect": "reforge",
+      "masterwork": true
+     },
+     {
+      "effect": "doctrine",
+      "axis": "doctrine",
+      "delta": -5
+     }
+    ],
+    "tags": [
+     "repair"
+    ]
+   },
+   "fields": [
+    "effects",
+    "tags"
+   ]
+  },
+  {
+   "op": "upsert",
+   "kind": "recipes",
+   "entry": {
+    "id": "sg_sinew_forearms",
+    "effects": [
+     {
+      "effect": "install",
+      "item": "graft_sinew",
+      "slot": "forearms"
+     },
+     {
+      "effect": "doctrine",
+      "axis": "doctrine",
+      "delta": 4
+     }
+    ],
+    "tags": [
+     "surgery"
+    ]
+   },
+   "fields": [
+    "effects",
+    "tags"
+   ]
+  },
+  {
+   "op": "upsert",
+   "kind": "recipes",
+   "entry": {
+    "id": "sg_sinew_thoracic",
+    "effects": [
+     {
+      "effect": "install",
+      "item": "graft_sinew",
+      "slot": "thoracic"
+     },
+     {
+      "effect": "doctrine",
+      "axis": "doctrine",
+      "delta": 4
+     }
+    ],
+    "tags": [
+     "surgery"
+    ]
+   },
+   "fields": [
+    "effects",
+    "tags"
+   ]
+  },
+  {
+   "op": "upsert",
+   "kind": "recipes",
+   "entry": {
+    "id": "sg_sinew_visceral",
+    "effects": [
+     {
+      "effect": "install",
+      "item": "graft_sinew",
+      "slot": "visceral"
+     },
+     {
+      "effect": "doctrine",
+      "axis": "doctrine",
+      "delta": 4
+     }
+    ],
+    "tags": [
+     "surgery"
+    ]
+   },
+   "fields": [
+    "effects",
+    "tags"
+   ]
+  },
+  {
+   "op": "upsert",
+   "kind": "recipes",
+   "entry": {
+    "id": "sg_bellows_forearms",
+    "effects": [
+     {
+      "effect": "install",
+      "item": "graft_bellows",
+      "slot": "forearms"
+     },
+     {
+      "effect": "doctrine",
+      "axis": "doctrine",
+      "delta": 4
+     }
+    ],
+    "tags": [
+     "surgery"
+    ]
+   },
+   "fields": [
+    "effects",
+    "tags"
+   ]
+  },
+  {
+   "op": "upsert",
+   "kind": "recipes",
+   "entry": {
+    "id": "sg_bellows_thoracic",
+    "effects": [
+     {
+      "effect": "install",
+      "item": "graft_bellows",
+      "slot": "thoracic"
+     },
+     {
+      "effect": "doctrine",
+      "axis": "doctrine",
+      "delta": 4
+     }
+    ],
+    "tags": [
+     "surgery"
+    ]
+   },
+   "fields": [
+    "effects",
+    "tags"
+   ]
+  },
+  {
+   "op": "upsert",
+   "kind": "recipes",
+   "entry": {
+    "id": "sg_bellows_visceral",
+    "effects": [
+     {
+      "effect": "install",
+      "item": "graft_bellows",
+      "slot": "visceral"
+     },
+     {
+      "effect": "doctrine",
+      "axis": "doctrine",
+      "delta": 4
+     }
+    ],
+    "tags": [
+     "surgery"
+    ]
+   },
+   "fields": [
+    "effects",
+    "tags"
+   ]
+  },
+  {
+   "op": "upsert",
+   "kind": "recipes",
+   "entry": {
+    "id": "sg_bezoar_forearms",
+    "effects": [
+     {
+      "effect": "install",
+      "item": "graft_bezoar",
+      "slot": "forearms"
+     },
+     {
+      "effect": "doctrine",
+      "axis": "doctrine",
+      "delta": 4
+     }
+    ],
+    "tags": [
+     "surgery"
+    ]
+   },
+   "fields": [
+    "effects",
+    "tags"
+   ]
+  },
+  {
+   "op": "upsert",
+   "kind": "recipes",
+   "entry": {
+    "id": "sg_bezoar_thoracic",
+    "effects": [
+     {
+      "effect": "install",
+      "item": "graft_bezoar",
+      "slot": "thoracic"
+     },
+     {
+      "effect": "doctrine",
+      "axis": "doctrine",
+      "delta": 4
+     }
+    ],
+    "tags": [
+     "surgery"
+    ]
+   },
+   "fields": [
+    "effects",
+    "tags"
+   ]
+  },
+  {
+   "op": "upsert",
+   "kind": "recipes",
+   "entry": {
+    "id": "sg_bezoar_visceral",
+    "effects": [
+     {
+      "effect": "install",
+      "item": "graft_bezoar",
+      "slot": "visceral"
+     },
+     {
+      "effect": "doctrine",
+      "axis": "doctrine",
+      "delta": 4
+     }
+    ],
+    "tags": [
+     "surgery"
+    ]
+   },
+   "fields": [
+    "effects",
+    "tags"
+   ]
+  },
+  {
+   "op": "upsert",
+   "kind": "recipes",
+   "entry": {
+    "id": "sg_war_ritual_cranial",
+    "effects": [
+     {
+      "effect": "install",
+      "item": "graft_war_ritual",
+      "slot": "cranial"
+     },
+     {
+      "effect": "doctrine",
+      "axis": "doctrine",
+      "delta": 4
+     }
+    ],
+    "tags": [
+     "surgery"
+    ]
+   },
+   "fields": [
+    "effects",
+    "tags"
+   ]
+  },
+  {
+   "op": "upsert",
+   "kind": "recipes",
+   "entry": {
+    "id": "sg_bra_ritual_cranial",
+    "effects": [
+     {
+      "effect": "install",
+      "item": "graft_bra_ritual",
+      "slot": "cranial"
+     },
+     {
+      "effect": "doctrine",
+      "axis": "doctrine",
+      "delta": 4
+     }
+    ],
+    "tags": [
+     "surgery"
+    ]
+   },
+   "fields": [
+    "effects",
+    "tags"
+   ]
+  },
+  {
+   "op": "upsert",
+   "kind": "recipes",
+   "entry": {
+    "id": "sg_rng_ritual_cranial",
+    "effects": [
+     {
+      "effect": "install",
+      "item": "graft_rng_ritual",
+      "slot": "cranial"
+     },
+     {
+      "effect": "doctrine",
+      "axis": "doctrine",
+      "delta": 4
+     }
+    ],
+    "tags": [
+     "surgery"
+    ]
+   },
+   "fields": [
+    "effects",
+    "tags"
+   ]
+  },
+  {
+   "op": "upsert",
+   "kind": "recipes",
+   "entry": {
+    "id": "sg_rog_ritual_cranial",
+    "effects": [
+     {
+      "effect": "install",
+      "item": "graft_rog_ritual",
+      "slot": "cranial"
+     },
+     {
+      "effect": "doctrine",
+      "axis": "doctrine",
+      "delta": 4
+     }
+    ],
+    "tags": [
+     "surgery"
+    ]
+   },
+   "fields": [
+    "effects",
+    "tags"
+   ]
+  },
+  {
+   "op": "upsert",
+   "kind": "recipes",
+   "entry": {
+    "id": "sg_mag_ritual_cranial",
+    "effects": [
+     {
+      "effect": "install",
+      "item": "graft_mag_ritual",
+      "slot": "cranial"
+     },
+     {
+      "effect": "doctrine",
+      "axis": "doctrine",
+      "delta": 4
+     }
+    ],
+    "tags": [
+     "surgery"
+    ]
+   },
+   "fields": [
+    "effects",
+    "tags"
+   ]
+  },
+  {
+   "op": "upsert",
+   "kind": "recipes",
+   "entry": {
+    "id": "sg_ks_war_cranial",
+    "effects": [
+     {
+      "effect": "install",
+      "item": "graft_ks_war",
+      "slot": "cranial"
+     },
+     {
+      "effect": "track",
+      "track": "calcification",
+      "delta": 1
+     },
+     {
+      "effect": "doctrine",
+      "axis": "doctrine",
+      "delta": 8
+     }
+    ],
+    "tags": [
+     "surgery"
+    ]
+   },
+   "fields": [
+    "effects",
+    "tags"
+   ]
+  },
+  {
+   "op": "upsert",
+   "kind": "recipes",
+   "entry": {
+    "id": "sg_ks_bra_cranial",
+    "effects": [
+     {
+      "effect": "install",
+      "item": "graft_ks_bra",
+      "slot": "cranial"
+     },
+     {
+      "effect": "track",
+      "track": "calcification",
+      "delta": 1
+     },
+     {
+      "effect": "doctrine",
+      "axis": "doctrine",
+      "delta": 8
+     }
+    ],
+    "tags": [
+     "surgery"
+    ]
+   },
+   "fields": [
+    "effects",
+    "tags"
+   ]
+  },
+  {
+   "op": "upsert",
+   "kind": "recipes",
+   "entry": {
+    "id": "sg_ks_rng_cranial",
+    "effects": [
+     {
+      "effect": "install",
+      "item": "graft_ks_rng",
+      "slot": "cranial"
+     },
+     {
+      "effect": "track",
+      "track": "calcification",
+      "delta": 1
+     },
+     {
+      "effect": "doctrine",
+      "axis": "doctrine",
+      "delta": 8
+     }
+    ],
+    "tags": [
+     "surgery"
+    ]
+   },
+   "fields": [
+    "effects",
+    "tags"
+   ]
+  },
+  {
+   "op": "upsert",
+   "kind": "recipes",
+   "entry": {
+    "id": "sg_ks_rog_cranial",
+    "effects": [
+     {
+      "effect": "install",
+      "item": "graft_ks_rog",
+      "slot": "cranial"
+     },
+     {
+      "effect": "track",
+      "track": "calcification",
+      "delta": 1
+     },
+     {
+      "effect": "doctrine",
+      "axis": "doctrine",
+      "delta": 8
+     }
+    ],
+    "tags": [
+     "surgery"
+    ]
+   },
+   "fields": [
+    "effects",
+    "tags"
+   ]
+  },
+  {
+   "op": "upsert",
+   "kind": "recipes",
+   "entry": {
+    "id": "sg_ks_mag_cranial",
+    "effects": [
+     {
+      "effect": "install",
+      "item": "graft_ks_mag",
+      "slot": "cranial"
+     },
+     {
+      "effect": "track",
+      "track": "calcification",
+      "delta": 1
+     },
+     {
+      "effect": "doctrine",
+      "axis": "doctrine",
+      "delta": 8
+     }
+    ],
+    "tags": [
+     "surgery"
+    ]
+   },
+   "fields": [
+    "effects",
+    "tags"
+   ]
+  },
+  {
+   "op": "upsert",
+   "kind": "recipes",
+   "entry": {
+    "id": "hearth_rite",
+    "effects": [
+     {
+      "effect": "forge_rite"
+     },
+     {
+      "effect": "doctrine",
+      "axis": "doctrine",
+      "delta": -5
+     }
+    ],
+    "tags": [
+     "rite"
+    ]
+   },
+   "fields": [
+    "effects",
+    "tags"
+   ]
+  },
+  {
+   "op": "upsert",
+   "kind": "items",
+   "entry": {
+    "id": "sabinas_prosector_crook",
+    "name": "Sabina's Prosector Crook",
+    "family": "accessory",
+    "rarity": "RARE",
+    "weight": 0.4,
+    "value": 0,
+    "description": "Silver-hooked surgical crook wrested from Chief Anatomist Lazar (+2 INT, +2 KNOW).",
+    "damage_type": "",
+    "icon_id": "",
+    "starter_stash": false,
+    "special": true,
+    "special_note": "Relic: never sold.",
+    "slot": "ACCESSORY_1",
+    "modifiers": [
+     {
+      "kind": "stat_bonus",
+      "stat": "INT",
+      "value": 2
+     },
+     {
+      "kind": "stat_bonus",
+      "stat": "KNOW",
+      "value": 2
+     }
+    ],
+    "tiers": []
+   }
+  },
+  {
+   "op": "upsert",
+   "kind": "items",
+   "entry": {
+    "id": "deserters_kettle_helm",
+    "name": "Deserter's Kettle Helm",
+    "family": "accessory",
+    "rarity": "RARE",
+    "weight": 1.0,
+    "value": 0,
+    "description": "Watch garrison iron helm stripped of its brass insignia (+2 CONS, +15% stagger resist).",
+    "damage_type": "",
+    "icon_id": "",
+    "starter_stash": false,
+    "special": true,
+    "special_note": "Relic: never sold.",
+    "slot": "ACCESSORY_1",
+    "modifiers": [
+     {
+      "kind": "stat_bonus",
+      "stat": "CONS",
+      "value": 2
+     },
+     {
+      "kind": "effect",
+      "effect": {
+       "type": "resist",
+       "status": "stagger",
+       "value": 15
+      }
+     }
+    ],
+    "tiers": []
+   }
+  },
+  {
+   "op": "upsert",
+   "kind": "items",
+   "entry": {
+    "id": "dreamers_marrow_geode",
+    "name": "Dreamer's Marrow Geode",
+    "family": "accessory",
+    "rarity": "RARE",
+    "weight": 0.3,
+    "value": 0,
+    "description": "Crystallized black-stone geode left by a Living Martyr (+2 STR, +2 PERC).",
+    "damage_type": "",
+    "icon_id": "",
+    "starter_stash": false,
+    "special": true,
+    "special_note": "Relic: never sold.",
+    "slot": "ACCESSORY_1",
+    "modifiers": [
+     {
+      "kind": "stat_bonus",
+      "stat": "STR",
+      "value": 2
+     },
+     {
+      "kind": "stat_bonus",
+      "stat": "PERC",
+      "value": 2
+     }
+    ],
+    "tiers": []
+   }
+  },
+  {
+   "op": "upsert",
+   "kind": "items",
+   "entry": {
+    "id": "conduit_valve_blueprints",
+    "name": "Conduit Valve Blueprints",
+    "family": "quest",
+    "rarity": "RARE",
+    "weight": 0.1,
+    "value": 0,
+    "description": "Fourth Kiln pressure-valve plates stolen from Jessop's inner foundry. Maps the Act 3 Marrow Conduits.",
+    "damage_type": "",
+    "icon_id": "",
+    "starter_stash": false,
+    "max_stack": 1
+   }
+  },
+  {
+   "op": "upsert",
+   "kind": "items",
+   "entry": {
+    "id": "key_of_the_mantle_chasm",
+    "name": "Key of the Mantle Chasm",
+    "family": "quest",
+    "rarity": "RARE",
+    "weight": 0.5,
+    "value": 0,
+    "description": "Heavy black-iron seal claimed from the First Apostles' tomb. Opens the Grand Spire Gate into the Mantle Fissure.",
+    "damage_type": "",
+    "icon_id": "",
+    "starter_stash": false,
+    "max_stack": 1
+   }
+  },
+  {
+   "op": "upsert",
+   "kind": "units",
+   "entry": {
+    "id": "suture_priest",
+    "name": "Cloister Suture-Priest",
+    "short_name": "Suture-Priest",
+    "side": "enemy",
+    "description": "Embalming Cloister surgical attendant armed with bone-saws and caustic phials.",
+    "class_id": "priest",
+    "level": 7,
+    "tier": "elite",
+    "spend": {},
+    "stat_mode": "derived",
+    "ap": 0,
+    "power": 0,
+    "armor": 22,
+    "poise": 48,
+    "art": "mage/inquisitorial_purifier",
+    "palette": "",
+    "portrait_tier": "",
+    "skill_cap": 0,
+    "extra_skills": [
+     "strain_bite",
+     "mend"
+    ],
+    "loadout": [],
+    "deck": {
+     "active": [
+      "strain_bite",
+      "mend"
+     ],
+     "order": {
+      "assault": [
+       "strain_bite"
+      ],
+      "support": [
+       "mend"
+      ]
+     },
+     "passive": [
+      "aberrant_strain"
+     ]
+    },
+    "default_intent": "",
+    "ai_role": "SUPPORT",
+    "target_pref": "WEAKEST",
+    "flee_ratio": 0.0,
+    "defend_below": 0.35,
+    "prefer_level": 0,
+    "status_resist": {},
+    "reckless": false,
+    "heal_below": 0.65,
+    "tactics": [],
+    "main_hand": "quells_bone_saws",
+    "off_hand": "none",
+    "head": "",
+    "body": "arm_cleric_vestment",
+    "accessory_1": "",
+    "accessory_2": "",
+    "pouch": [
+     "none"
+    ],
+    "loot": [
+     {
+      "item": "rock_salt",
+      "chance": 25
+     },
+     {
+      "item": "slot_eye_tissue",
+      "chance": 18
+     }
+    ]
+   }
+  },
+  {
+   "op": "upsert",
+   "kind": "units",
+   "entry": {
+    "id": "chief_anatomist_lazar",
+    "name": "Chief Anatomist Lazar",
+    "short_name": "Lazar",
+    "side": "enemy",
+    "description": "Master of St. Lyra's Embalming Cloisters and Sabina Kress's former mentor.",
+    "class_id": "mage",
+    "level": 8,
+    "tier": "boss",
+    "spend": {},
+    "stat_mode": "derived",
+    "ap": 0,
+    "power": 0,
+    "armor": 34,
+    "poise": 85,
+    "art": "mage/inquisitorial_purifier",
+    "palette": "",
+    "portrait_tier": "",
+    "skill_cap": 0,
+    "extra_skills": [
+     "strain_bite",
+     "prelates_censure",
+     "caustic_vomit"
+    ],
+    "loadout": [],
+    "deck": {
+     "active": [
+      "strain_bite",
+      "prelates_censure",
+      "caustic_vomit"
+     ],
+     "order": {
+      "assault": [
+       "strain_bite",
+       "prelates_censure",
+       "caustic_vomit"
+      ]
+     },
+     "passive": [
+      "aberrant_strain"
+     ]
+    },
+    "default_intent": "",
+    "ai_role": "SNIPER",
+    "target_pref": "WEAKEST",
+    "flee_ratio": 0.0,
+    "defend_below": 0.35,
+    "prefer_level": 0,
+    "status_resist": {},
+    "reckless": false,
+    "heal_below": 0.65,
+    "tactics": [],
+    "main_hand": "quells_bone_saws",
+    "off_hand": "none",
+    "head": "",
+    "body": "arm_mage_robe",
+    "accessory_1": "",
+    "accessory_2": "",
+    "pouch": [
+     "none"
+    ],
+    "loot": [
+     {
+      "item": "slot_eye_tissue",
+      "chance": 50
+     },
+     {
+      "item": "titan_marrow_core",
+      "chance": 25
+     }
+    ]
+   }
+  },
+  {
+   "op": "upsert",
+   "kind": "units",
+   "entry": {
+    "id": "penitent_bell_warden",
+    "name": "Penitent Bell-Warden",
+    "short_name": "Bell-Warden",
+    "side": "enemy",
+    "description": "A calcifying Stage IV Living Martyr bolted into the bronze yoke of St. Lyra's curfew bell.",
+    "class_id": "brawler",
+    "level": 9,
+    "tier": "boss",
+    "spend": {},
+    "stat_mode": "derived",
+    "ap": 0,
+    "power": 0,
+    "armor": 48,
+    "poise": 105,
+    "art": "warrior/overseer_grendel",
+    "palette": "",
+    "portrait_tier": "",
+    "skill_cap": 0,
+    "extra_skills": [
+     "strain_bite",
+     "sanctified_decapitation"
+    ],
+    "loadout": [],
+    "deck": {
+     "active": [
+      "strain_bite",
+      "slag_charge",
+      "sanctified_decapitation"
+     ],
+     "order": {
+      "assault": [
+       "strain_bite",
+       "sanctified_decapitation"
+      ],
+      "maneuver": [
+       "slag_charge"
+      ]
+     },
+     "passive": [
+      "aberrant_strain"
+     ]
+    },
+    "default_intent": "",
+    "ai_role": "AGGRESSOR",
+    "target_pref": "NEAREST",
+    "flee_ratio": 0.0,
+    "defend_below": 0.35,
+    "prefer_level": 0,
+    "status_resist": {},
+    "reckless": false,
+    "heal_below": 0.65,
+    "tactics": [],
+    "main_hand": "grendels_slag_hammer",
+    "off_hand": "none",
+    "head": "",
+    "body": "watch_cuirass",
+    "accessory_1": "",
+    "accessory_2": "",
+    "pouch": [
+     "none"
+    ],
+    "loot": [
+     {
+      "item": "slot_bone_spur",
+      "chance": 40
+     },
+     {
+      "item": "titan_marrow_core",
+      "chance": 25
+     }
+    ]
+   }
+  },
+  {
+   "op": "upsert",
+   "kind": "units",
+   "entry": {
+    "id": "inquisitor_general_ruthven",
+    "name": "Inquisitor-General Ruthven",
+    "short_name": "Ruthven",
+    "side": "enemy",
+    "description": "The Blind Eye: iron-masked commander of the High Bastion Inquisition.",
+    "class_id": "warrior",
+    "level": 9,
+    "tier": "boss",
+    "spend": {},
+    "stat_mode": "derived",
+    "ap": 0,
+    "power": 0,
+    "armor": 56,
+    "poise": 110,
+    "art": "warrior/inquisitor_prelate_nemeth",
+    "palette": "nemeth",
+    "portrait_tier": "",
+    "skill_cap": 0,
+    "extra_skills": [
+     "sanctified_decapitation",
+     "prelates_censure",
+     "inquisitorial_parry"
+    ],
+    "loadout": [],
+    "deck": {
+     "active": [
+      "sanctified_decapitation",
+      "prelates_censure",
+      "inquisitorial_parry"
+     ],
+     "order": {
+      "assault": [
+       "sanctified_decapitation",
+       "prelates_censure"
+      ],
+      "guard": [
+       "inquisitorial_parry",
+       "active_guard"
+      ]
+     }
+    },
+    "default_intent": "",
+    "ai_role": "AGGRESSOR",
+    "target_pref": "TOUGHEST",
+    "flee_ratio": 0.0,
+    "defend_below": 0.35,
+    "prefer_level": 0,
+    "status_resist": {},
+    "reckless": false,
+    "heal_below": 0.65,
+    "tactics": [],
+    "main_hand": "prelates_blade",
+    "off_hand": "none",
+    "head": "",
+    "body": "watch_cuirass",
+    "accessory_1": "",
+    "accessory_2": "",
+    "pouch": [
+     "none"
+    ],
+    "loot": [
+     {
+      "item": "black_iron_ingot",
+      "chance": 50
+     }
+    ]
+   }
+  },
+  {
+   "op": "upsert",
+   "kind": "units",
+   "entry": {
+    "id": "first_apostle_saint_warden",
+    "name": "First Apostle Saint-Warden",
+    "short_name": "Saint-Warden",
+    "side": "enemy",
+    "description": "An embalmed reliquary corpse-knight awakened beneath St. Lyra's nave.",
+    "class_id": "warrior",
+    "level": 10,
+    "tier": "boss",
+    "spend": {},
+    "stat_mode": "derived",
+    "ap": 0,
+    "power": 0,
+    "armor": 60,
+    "poise": 120,
+    "art": "warrior/calcified_husk",
+    "palette": "",
+    "portrait_tier": "",
+    "skill_cap": 0,
+    "extra_skills": [
+     "strain_bite",
+     "sanctified_decapitation",
+     "inquisitorial_parry"
+    ],
+    "loadout": [],
+    "deck": {
+     "active": [
+      "strain_bite",
+      "sanctified_decapitation",
+      "inquisitorial_parry"
+     ],
+     "order": {
+      "assault": [
+       "strain_bite",
+       "sanctified_decapitation"
+      ],
+      "guard": [
+       "inquisitorial_parry",
+       "active_guard"
+      ]
+     },
+     "passive": [
+      "aberrant_strain"
+     ]
+    },
+    "default_intent": "",
+    "ai_role": "AGGRESSOR",
+    "target_pref": "NEAREST",
+    "flee_ratio": 0.0,
+    "defend_below": 0.35,
+    "prefer_level": 0,
+    "status_resist": {},
+    "reckless": false,
+    "heal_below": 0.65,
+    "tactics": [],
+    "main_hand": "prelates_blade",
+    "off_hand": "none",
+    "head": "",
+    "body": "watch_cuirass",
+    "accessory_1": "",
+    "accessory_2": "",
+    "pouch": [
+     "none"
+    ],
+    "loot": [
+     {
+      "item": "titan_marrow_core",
+      "chance": 50
+     }
+    ]
+   }
+  },
+  {
+   "op": "upsert",
+   "kind": "units",
+   "entry": {
+    "id": "foundry_master_jessop",
+    "name": "Foundry-Master Jessop",
+    "short_name": "Jessop",
+    "side": "enemy",
+    "description": "Master of the Fourth Kiln inner foundry who sold apprentices to the Tithing.",
+    "class_id": "brawler",
+    "level": 8,
+    "tier": "boss",
+    "spend": {},
+    "stat_mode": "derived",
+    "ap": 0,
+    "power": 0,
+    "armor": 44,
+    "poise": 90,
+    "art": "brawler/guild_master_orlov",
+    "palette": "",
+    "portrait_tier": "",
+    "skill_cap": 0,
+    "extra_skills": [
+     "pneumatic_hammer_strike",
+     "sanctified_decapitation"
+    ],
+    "loadout": [],
+    "deck": {
+     "active": [
+      "pneumatic_hammer_strike",
+      "slag_charge",
+      "sanctified_decapitation"
+     ],
+     "order": {
+      "assault": [
+       "pneumatic_hammer_strike",
+       "sanctified_decapitation"
+      ],
+      "maneuver": [
+       "slag_charge"
+      ]
+     }
+    },
+    "default_intent": "",
+    "ai_role": "AGGRESSOR",
+    "target_pref": "NEAREST",
+    "flee_ratio": 0.0,
+    "defend_below": 0.35,
+    "prefer_level": 0,
+    "status_resist": {},
+    "reckless": false,
+    "heal_below": 0.65,
+    "tactics": [],
+    "main_hand": "grendels_slag_hammer",
+    "off_hand": "none",
+    "head": "",
+    "body": "watch_cuirass",
+    "accessory_1": "",
+    "accessory_2": "",
+    "pouch": [
+     "none"
+    ],
+    "loot": [
+     {
+      "item": "black_iron_ingot",
+      "chance": 50
+     }
+    ]
+   }
+  },
+  {
+   "op": "upsert",
+   "kind": "regions",
+   "entry": {
+    "id": "high_bastion",
+    "name": "The High Bastion",
+    "description": "Upper Cinderreach and St. Lyra's Cathedral district: gothic spires, magnesium arc-lamps, and iron culling stockades.",
+    "climate": "magnesium glare, curfew bells and cold ash",
+    "parent": "",
+    "faction": "iron_inquisition",
+    "map_reveal": true,
+    "start_meter": [
+     {
+      "meter": "strain",
+      "value": 10,
+      "requires_track": {
+       "id": "calcification",
+       "at_least": 1
+      },
+      "unless_flag": "pk6.belltower_cleared"
+     }
+    ],
+    "tags": [
+     "act2"
+    ]
+   },
+   "world": "sunk_ward"
+  },
+  {
+   "op": "upsert",
+   "kind": "locations",
+   "entry": {
+    "id": "watch_ramparts",
+    "name": "Watch Ramparts",
+    "description": "Node 08: the breached rampart terrace above the Slag Gate leading into Upper Cinderreach.",
+    "kind": "gate",
+    "region": "high_bastion",
+    "exits": [],
+    "encounters": [],
+    "map": "",
+    "boundary": "stone",
+    "zone_bindings": {},
+    "markers": [],
+    "map_pos": [
+     0.49,
+     0.88
+    ],
+    "rest": false,
+    "tags": [
+     "act2"
+    ]
+   },
+   "world": "sunk_ward"
+  },
+  {
+   "op": "upsert",
+   "kind": "locations",
+   "entry": {
+    "id": "gilded_boulevard",
+    "name": "Gilded Boulevard",
+    "description": "Node 09 (2.1): polished basalt avenue under sweeping magnesium arc-lamps and Bastion cordons.",
+    "kind": "ruin",
+    "region": "high_bastion",
+    "exits": [],
+    "encounters": [],
+    "map": "",
+    "boundary": "stone",
+    "zone_bindings": {},
+    "markers": [],
+    "map_pos": [
+     0.49,
+     0.72
+    ],
+    "rest": false,
+    "tags": [
+     "act2"
+    ]
+   },
+   "world": "sunk_ward"
+  },
+  {
+   "op": "upsert",
+   "kind": "locations",
+   "entry": {
+    "id": "culling_stockades",
+    "name": "Culling Stockades",
+    "description": "Node 12 (2.2): iron transit pens where levies of Unsealed await the Cloisters wagons.",
+    "kind": "ruin",
+    "region": "high_bastion",
+    "exits": [],
+    "encounters": [],
+    "map": "",
+    "boundary": "stone",
+    "zone_bindings": {},
+    "markers": [],
+    "map_pos": [
+     0.24,
+     0.56
+    ],
+    "rest": false,
+    "tags": [
+     "act2"
+    ]
+   },
+   "world": "sunk_ward"
+  },
+  {
+   "op": "upsert",
+   "kind": "locations",
+   "entry": {
+    "id": "tallow_reservoir",
+    "name": "Tallow Reservoir",
+    "description": "Node 10 (2.3): three towering Guild tallow silos feeding Upper Cinderreach's curfew lamps.",
+    "kind": "ruin",
+    "region": "high_bastion",
+    "exits": [],
+    "encounters": [],
+    "map": "",
+    "boundary": "stone",
+    "zone_bindings": {},
+    "markers": [],
+    "map_pos": [
+     0.74,
+     0.56
+    ],
+    "rest": false,
+    "tags": [
+     "act2"
+    ]
+   },
+   "world": "sunk_ward"
+  },
+  {
+   "op": "upsert",
+   "kind": "locations",
+   "entry": {
+    "id": "grand_belltower",
+    "name": "Grand Belltower",
+    "description": "Node 13 (2.5): St. Lyra's bronze belfry whose curfew tolls drive marrow-pinned blood to frenzy.",
+    "kind": "ruin",
+    "region": "high_bastion",
+    "exits": [],
+    "encounters": [],
+    "map": "",
+    "boundary": "stone",
+    "zone_bindings": {},
+    "markers": [],
+    "map_pos": [
+     0.24,
+     0.38
+    ],
+    "rest": false,
+    "tags": [
+     "act2"
+    ]
+   },
+   "world": "sunk_ward"
+  },
+  {
+   "op": "upsert",
+   "kind": "locations",
+   "entry": {
+    "id": "embalming_cloisters",
+    "name": "St. Lyra's Embalming Cloisters",
+    "description": "Node 11 (2.4): Chief Anatomist Lazar's leaded-glass surgical cloister and inner scriptorium.",
+    "kind": "ruin",
+    "region": "high_bastion",
+    "exits": [],
+    "encounters": [],
+    "map": "",
+    "boundary": "stone",
+    "zone_bindings": {},
+    "markers": [],
+    "map_pos": [
+     0.74,
+     0.38
+    ],
+    "rest": false,
+    "tags": [
+     "act2"
+    ]
+   },
+   "world": "sunk_ward"
+  },
+  {
+   "op": "upsert",
+   "kind": "locations",
+   "entry": {
+    "id": "reliquary_crypts",
+    "name": "Reliquary Crypts",
+    "description": "Node 14 (2.6): tomb of the First Extinguishers beneath St. Lyra's nave.",
+    "kind": "ruin",
+    "region": "high_bastion",
+    "exits": [],
+    "encounters": [],
+    "map": "",
+    "boundary": "stone",
+    "zone_bindings": {},
+    "markers": [],
+    "map_pos": [
+     0.49,
+     0.22
+    ],
+    "rest": false,
+    "tags": [
+     "act2"
+    ]
+   },
+   "world": "sunk_ward"
+  },
+  {
+   "op": "upsert",
+   "kind": "locations",
+   "entry": {
+    "id": "grand_spire_gate",
+    "name": "Grand Spire Gate",
+    "description": "Node 15: the sealed black-iron lift overlooking the Mantle Fissure.",
+    "kind": "gate",
+    "region": "high_bastion",
+    "exits": [],
+    "encounters": [],
+    "map": "",
+    "boundary": "stone",
+    "zone_bindings": {},
+    "markers": [],
+    "map_pos": [
+     0.49,
+     0.08
+    ],
+    "rest": false,
+    "tags": [
+     "act2"
+    ]
+   },
+   "world": "sunk_ward"
+  },
+  {
+   "op": "upsert",
+   "kind": "routes",
+   "entry": {
+    "id": "slag_gate_to_ramparts",
+    "name": "The breached Slag portcullis",
+    "from": "slag_gate",
+    "to": "watch_ramparts",
+    "two_way": true,
+    "time": 1,
+    "zone": "",
+    "encounter_pct": 0,
+    "repeat_pct": -1,
+    "encounters": [],
+    "elites": [],
+    "elite_pct": 5,
+    "scripted": [],
+    "requires_flags": [
+     {
+      "key": "campaign.act",
+      "op": ">=",
+      "value": 2
+     }
+    ],
+    "unless_flags": [],
+    "tags": []
+   },
+   "world": "sunk_ward"
+  },
+  {
+   "op": "upsert",
+   "kind": "routes",
+   "entry": {
+    "id": "siphon_return_a2",
+    "name": "Concealed siphon runoff",
+    "from": "watch_ramparts",
+    "to": "sluice_undercroft",
+    "two_way": true,
+    "time": 1,
+    "zone": "",
+    "encounter_pct": 0,
+    "repeat_pct": -1,
+    "encounters": [],
+    "elites": [],
+    "elite_pct": 5,
+    "scripted": [],
+    "requires_flags": [
+     {
+      "key": "campaign.act",
+      "op": ">=",
+      "value": 2
+     }
+    ],
+    "unless_flags": [],
+    "tags": []
+   },
+   "world": "sunk_ward"
+  },
+  {
+   "op": "upsert",
+   "kind": "routes",
+   "entry": {
+    "id": "ramparts_to_blvd",
+    "name": "Bastion stair",
+    "from": "watch_ramparts",
+    "to": "gilded_boulevard",
+    "two_way": true,
+    "time": 1,
+    "zone": "",
+    "encounter_pct": 0,
+    "repeat_pct": -1,
+    "encounters": [],
+    "elites": [],
+    "elite_pct": 5,
+    "scripted": [],
+    "requires_flags": [
+     {
+      "key": "campaign.act",
+      "op": ">=",
+      "value": 2
+     }
+    ],
+    "unless_flags": [],
+    "tags": []
+   },
+   "world": "sunk_ward"
+  },
+  {
+   "op": "upsert",
+   "kind": "routes",
+   "entry": {
+    "id": "blvd_to_stockades",
+    "name": "Gallows Avenue",
+    "from": "gilded_boulevard",
+    "to": "culling_stockades",
+    "two_way": true,
+    "time": 1,
+    "zone": "",
+    "encounter_pct": 0,
+    "repeat_pct": -1,
+    "encounters": [],
+    "elites": [],
+    "elite_pct": 5,
+    "scripted": [],
+    "requires_flags": [
+     {
+      "key": "sunk_ward.a2_m1_done",
+      "value": true
+     }
+    ],
+    "unless_flags": [],
+    "tags": []
+   },
+   "world": "sunk_ward"
+  },
+  {
+   "op": "upsert",
+   "kind": "routes",
+   "entry": {
+    "id": "blvd_to_reservoir",
+    "name": "Viaduct Aqueduct",
+    "from": "gilded_boulevard",
+    "to": "tallow_reservoir",
+    "two_way": true,
+    "time": 1,
+    "zone": "",
+    "encounter_pct": 0,
+    "repeat_pct": -1,
+    "encounters": [],
+    "elites": [],
+    "elite_pct": 5,
+    "scripted": [],
+    "requires_flags": [
+     {
+      "key": "sunk_ward.a2_m1_done",
+      "value": true
+     }
+    ],
+    "unless_flags": [],
+    "tags": []
+   },
+   "world": "sunk_ward"
+  },
+  {
+   "op": "upsert",
+   "kind": "routes",
+   "entry": {
+    "id": "stockades_to_belltower",
+    "name": "Gargoyle Rafters",
+    "from": "culling_stockades",
+    "to": "grand_belltower",
+    "two_way": true,
+    "time": 1,
+    "zone": "",
+    "encounter_pct": 0,
+    "repeat_pct": -1,
+    "encounters": [],
+    "elites": [],
+    "elite_pct": 5,
+    "scripted": [],
+    "requires_flags": [
+     {
+      "key": "sunk_ward.a2_m2_done",
+      "value": true
+     }
+    ],
+    "unless_flags": [],
+    "tags": []
+   },
+   "world": "sunk_ward"
+  },
+  {
+   "op": "upsert",
+   "kind": "routes",
+   "entry": {
+    "id": "reservoir_to_cloisters",
+    "name": "Scriptorium Duct",
+    "from": "tallow_reservoir",
+    "to": "embalming_cloisters",
+    "two_way": true,
+    "time": 1,
+    "zone": "",
+    "encounter_pct": 0,
+    "repeat_pct": -1,
+    "encounters": [],
+    "elites": [],
+    "elite_pct": 5,
+    "scripted": [],
+    "requires_flags": [
+     {
+      "key": "sunk_ward.a2_m3_done",
+      "value": true
+     }
+    ],
+    "unless_flags": [],
+    "tags": []
+   },
+   "world": "sunk_ward"
+  },
+  {
+   "op": "upsert",
+   "kind": "routes",
+   "entry": {
+    "id": "belltower_to_reliquary",
+    "name": "Spire Buttress",
+    "from": "grand_belltower",
+    "to": "reliquary_crypts",
+    "two_way": true,
+    "time": 1,
+    "zone": "",
+    "encounter_pct": 0,
+    "repeat_pct": -1,
+    "encounters": [],
+    "elites": [],
+    "elite_pct": 5,
+    "scripted": [],
+    "requires_flags": [
+     {
+      "key": "sunk_ward.a2_m4_done",
+      "value": true
+     }
+    ],
+    "unless_flags": [],
+    "tags": []
+   },
+   "world": "sunk_ward"
+  },
+  {
+   "op": "upsert",
+   "kind": "routes",
+   "entry": {
+    "id": "cloisters_to_reliquary",
+    "name": "Catacomb Flue",
+    "from": "embalming_cloisters",
+    "to": "reliquary_crypts",
+    "two_way": true,
+    "time": 1,
+    "zone": "",
+    "encounter_pct": 0,
+    "repeat_pct": -1,
+    "encounters": [],
+    "elites": [],
+    "elite_pct": 5,
+    "scripted": [],
+    "requires_flags": [
+     {
+      "key": "sunk_ward.a2_m4_done",
+      "value": true
+     }
+    ],
+    "unless_flags": [],
+    "tags": []
+   },
+   "world": "sunk_ward"
+  },
+  {
+   "op": "upsert",
+   "kind": "routes",
+   "entry": {
+    "id": "reliquary_to_spire_gate",
+    "name": "Sacred Chancel",
+    "from": "reliquary_crypts",
+    "to": "grand_spire_gate",
+    "two_way": true,
+    "time": 1,
+    "zone": "",
+    "encounter_pct": 0,
+    "repeat_pct": -1,
+    "encounters": [],
+    "elites": [],
+    "elite_pct": 5,
+    "scripted": [],
+    "requires_flags": [
+     {
+      "key": "sunk_ward.a2_m6_done",
+      "value": true
+     }
+    ],
+    "unless_flags": [],
+    "tags": []
+   },
+   "world": "sunk_ward"
+  },
+  {
+   "op": "upsert",
+   "kind": "characters",
+   "entry": {
+    "id": "suture_priest",
+    "name": "Cloister Suture-Priest",
+    "title": "",
+    "role": "enemy",
+    "base_unit": "suture_priest",
+    "art": "",
+    "palette": "",
+    "portrait_tier": "",
+    "background": "",
+    "personality": "",
+    "faction": "",
+    "home": "",
+    "disciplines": [],
+    "passives": [],
+    "named_items": [],
+    "keepsake": "",
+    "tuning": {},
+    "dialogue": "",
+    "gone_flags": [],
+    "tags": [
+     "act2"
+    ]
+   },
+   "world": "sunk_ward"
+  },
+  {
+   "op": "upsert",
+   "kind": "characters",
+   "entry": {
+    "id": "chief_anatomist_lazar",
+    "name": "Chief Anatomist Lazar",
+    "title": "",
+    "role": "enemy",
+    "base_unit": "chief_anatomist_lazar",
+    "art": "",
+    "palette": "",
+    "portrait_tier": "",
+    "background": "",
+    "personality": "",
+    "faction": "",
+    "home": "",
+    "disciplines": [],
+    "passives": [],
+    "named_items": [],
+    "keepsake": "",
+    "tuning": {},
+    "dialogue": "",
+    "gone_flags": [],
+    "tags": [
+     "act2"
+    ]
+   },
+   "world": "sunk_ward"
+  },
+  {
+   "op": "upsert",
+   "kind": "characters",
+   "entry": {
+    "id": "penitent_bell_warden",
+    "name": "Penitent Bell-Warden",
+    "title": "",
+    "role": "enemy",
+    "base_unit": "penitent_bell_warden",
+    "art": "",
+    "palette": "",
+    "portrait_tier": "",
+    "background": "",
+    "personality": "",
+    "faction": "",
+    "home": "",
+    "disciplines": [],
+    "passives": [],
+    "named_items": [],
+    "keepsake": "",
+    "tuning": {},
+    "dialogue": "",
+    "gone_flags": [],
+    "tags": [
+     "act2"
+    ]
+   },
+   "world": "sunk_ward"
+  },
+  {
+   "op": "upsert",
+   "kind": "characters",
+   "entry": {
+    "id": "inquisitor_general_ruthven",
+    "name": "Inquisitor-General Ruthven",
+    "title": "",
+    "role": "enemy",
+    "base_unit": "inquisitor_general_ruthven",
+    "art": "",
+    "palette": "",
+    "portrait_tier": "",
+    "background": "",
+    "personality": "",
+    "faction": "",
+    "home": "",
+    "disciplines": [],
+    "passives": [],
+    "named_items": [],
+    "keepsake": "",
+    "tuning": {},
+    "dialogue": "",
+    "gone_flags": [],
+    "tags": [
+     "act2"
+    ]
+   },
+   "world": "sunk_ward"
+  },
+  {
+   "op": "upsert",
+   "kind": "characters",
+   "entry": {
+    "id": "first_apostle_saint_warden",
+    "name": "First Apostle Saint-Warden",
+    "title": "",
+    "role": "enemy",
+    "base_unit": "first_apostle_saint_warden",
+    "art": "",
+    "palette": "",
+    "portrait_tier": "",
+    "background": "",
+    "personality": "",
+    "faction": "",
+    "home": "",
+    "disciplines": [],
+    "passives": [],
+    "named_items": [],
+    "keepsake": "",
+    "tuning": {},
+    "dialogue": "",
+    "gone_flags": [],
+    "tags": [
+     "act2"
+    ]
+   },
+   "world": "sunk_ward"
+  },
+  {
+   "op": "upsert",
+   "kind": "characters",
+   "entry": {
+    "id": "foundry_master_jessop",
+    "name": "Foundry-Master Jessop",
+    "title": "",
+    "role": "enemy",
+    "base_unit": "foundry_master_jessop",
+    "art": "",
+    "palette": "",
+    "portrait_tier": "",
+    "background": "",
+    "personality": "",
+    "faction": "",
+    "home": "",
+    "disciplines": [],
+    "passives": [],
+    "named_items": [],
+    "keepsake": "",
+    "tuning": {},
+    "dialogue": "",
+    "gone_flags": [],
+    "tags": [
+     "act2"
+    ]
+   },
+   "world": "sunk_ward"
+  },
+  {
+   "op": "upsert",
+   "kind": "characters",
+   "entry": {
+    "id": "lucan",
+    "name": "Lucan",
+    "title": "",
+    "role": "npc",
+    "base_unit": "warrior",
+    "art": "",
+    "palette": "",
+    "portrait_tier": "",
+    "background": "",
+    "personality": "",
+    "faction": "",
+    "home": "",
+    "disciplines": [],
+    "passives": [],
+    "named_items": [],
+    "keepsake": "",
+    "tuning": {},
+    "dialogue": "",
+    "gone_flags": [],
+    "tags": [
+     "act2"
+    ]
+   },
+   "world": "sunk_ward"
+  },
+  {
+   "op": "upsert",
+   "kind": "characters",
+   "entry": {
+    "id": "wren",
+    "name": "Wren",
+    "title": "",
+    "role": "npc",
+    "base_unit": "rogue",
+    "art": "",
+    "palette": "",
+    "portrait_tier": "",
+    "background": "",
+    "personality": "",
+    "faction": "",
+    "home": "",
+    "disciplines": [],
+    "passives": [],
+    "named_items": [],
+    "keepsake": "",
+    "tuning": {},
+    "dialogue": "",
+    "gone_flags": [],
+    "tags": [
+     "act2"
+    ]
+   },
+   "world": "sunk_ward"
+  },
+  {
+   "op": "upsert",
+   "kind": "meters",
+   "entry": {
+    "id": "doctrine",
+    "name": "Cell Doctrine",
+    "description": "Negative leans Preservationist (Cold Steel, Berek); positive leans Flesh-Broker (Inoculation, Sabina).",
+    "kind": "gauge",
+    "min": -100,
+    "max": 100,
+    "start": 0,
+    "unit": "",
+    "visible": true,
+    "scope": "campaign",
+    "bands": [
+     {
+      "id": "ironclad",
+      "name": "Ironclad",
+      "from": -100,
+      "tone": "calm"
+     },
+     {
+      "id": "preservationist",
+      "name": "Preservationist",
+      "from": -40,
+      "tone": "calm"
+     },
+     {
+      "id": "divided",
+      "name": "Divided",
+      "from": -15,
+      "tone": "warn"
+     },
+     {
+      "id": "pragmatist",
+      "name": "Pragmatist",
+      "from": 16,
+      "tone": "warn"
+     },
+     {
+      "id": "flesh_broker",
+      "name": "Flesh-Broker",
+      "from": 41,
+      "tone": "danger"
+     }
+    ],
+    "rules": [],
+    "inputs": [
+     {
+      "on": "battle",
+      "outcomes": [
+       "won"
+      ],
+      "delta": 2,
+      "hero": {
+       "strain_end": 50
+      }
+     }
+    ],
+    "modifiers": [],
+    "floors": [],
+    "hud": {
+     "short": "Doctrine",
+     "icon": "ui/hud/alert.png",
+     "order": 3
+    },
+    "tags": []
+   },
+   "world": "sunk_ward"
+  },
+  {
+   "op": "upsert",
+   "kind": "facilities",
+   "entry": {
+    "id": "fac_hearth",
+    "name": "Berek's Hearth",
+    "keeper_character": "berek_dorn",
+    "levels": [
+     {
+      "level": 1,
+      "name": "Scrap Salvage",
+      "desc": "Base weapon repair and salvage. Ironclad Doctrine grants -10% repair.",
+      "scrap_cost": 0,
+      "materials": {},
+      "requires_flags": [],
+      "effects": [
+       {
+        "effect": "recipe_pct",
+        "pct": 90,
+        "recipe_tags": [
+         "repair"
+        ],
+        "requires_flags": [
+         {
+          "key": "meter.doctrine.band",
+          "value": "ironclad"
+         }
+        ]
+       }
+      ]
+     },
+     {
+      "level": 2,
+      "name": "Masterwork Drills",
+      "desc": "-15% Hearth repair and reforge Scrap costs.",
+      "scrap_cost": 70,
+      "materials": {
+       "black_iron_ingot": 1
+      },
+      "requires_flags": [
+       {
+        "key": "pk2.hearth_open",
+        "value": true
+       }
+      ],
+      "effects": [
+       {
+        "effect": "recipe_pct",
+        "pct": 85,
+        "recipe_tags": [
+         "repair"
+        ]
+       },
+       {
+        "effect": "set_flag",
+        "key": "pk2.hearth_lv2",
+        "value": true
+       }
+      ]
+     },
+     {
+      "level": 3,
+      "name": "Black-Iron Quench Anvil",
+      "desc": "-25% Cold Steel Rite costs and -10% Hearth shop prices.",
+      "scrap_cost": 140,
+      "materials": {
+       "black_iron_ingot": 2
+      },
+      "requires_flags": [
+       {
+        "key": "pk2.masterwork_quest",
+        "value": true
+       }
+      ],
+      "effects": [
+       {
+        "effect": "recipe_pct",
+        "pct": 75,
+        "recipe_tags": [
+         "rite"
+        ]
+       },
+       {
+        "effect": "shop_pct",
+        "pct": 90
+       }
+      ]
+     }
+    ]
+   },
+   "world": "sunk_ward"
+  },
+  {
+   "op": "upsert",
+   "kind": "facilities",
+   "entry": {
+    "id": "fac_slab",
+    "name": "Sabina's Slab",
+    "keeper_character": "sabina_kress",
+    "levels": [
+     {
+      "level": 1,
+      "name": "Field Triage",
+      "desc": "Act 1 suture bench and emergency stabilization.",
+      "scrap_cost": 0,
+      "materials": {},
+      "requires_flags": [],
+      "effects": []
+     },
+     {
+      "level": 2,
+      "name": "Surgical Theatre",
+      "desc": "Streamlined Monster & Cranial grafting (-10% surgery Scrap).",
+      "scrap_cost": 70,
+      "materials": {
+       "rock_salt": 2
+      },
+      "requires_flags": [
+       {
+        "key": "pk2.slab_open",
+        "value": true
+       }
+      ],
+      "effects": [
+       {
+        "effect": "recipe_pct",
+        "pct": 90,
+        "recipe_tags": [
+         "surgery"
+        ]
+       }
+      ]
+     },
+     {
+      "level": 3,
+      "name": "Apex Cloister Bench",
+      "desc": "-15% Rock Salt flush and bone-scraping costs.",
+      "scrap_cost": 130,
+      "materials": {
+       "rock_salt": 3
+      },
+      "requires_flags": [
+       {
+        "key": "pk2.apex_open",
+        "value": true
+       }
+      ],
+      "effects": [
+       {
+        "effect": "recipe_pct",
+        "pct": 85,
+        "recipe_tags": [
+         "flush"
+        ]
+       },
+       {
+        "effect": "set_flag",
+        "key": "pk2.bone_scraping",
+        "value": true
+       }
+      ]
+     }
+    ]
+   },
+   "world": "sunk_ward"
+  },
+  {
+   "op": "upsert",
+   "kind": "facilities",
+   "entry": {
+    "id": "fac_board",
+    "name": "Talia's Cipher Board",
+    "keeper_character": "talia_rusk",
+    "levels": [
+     {
+      "level": 1,
+      "name": "Chalk Cipher Wall",
+      "desc": "Tracks main jobs, ward debts, and curfew routes.",
+      "scrap_cost": 0,
+      "materials": {},
+      "requires_flags": [],
+      "effects": []
+     },
+     {
+      "level": 2,
+      "name": "Sewer Flank Network",
+      "desc": "Lookouts cut Inquisition Alert gains by 10%.",
+      "scrap_cost": 65,
+      "materials": {},
+      "requires_flags": [
+       {
+        "key": "campaign.act",
+        "op": ">=",
+        "value": 2
+       }
+      ],
+      "effects": [
+       {
+        "effect": "alert_pct",
+        "pct": 90
+       }
+      ]
+     },
+     {
+      "level": 3,
+      "name": "Bastion Spy-Ring",
+      "desc": "Bribed watch clerks cut Alert gains a further 15%.",
+      "scrap_cost": 120,
+      "materials": {
+       "rock_salt": 2
+      },
+      "requires_flags": [
+       {
+        "key": "sunk_ward.a2_m3_done",
+        "value": true
+       }
+      ],
+      "effects": [
+       {
+        "effect": "alert_pct",
+        "pct": 85
+       }
+      ]
+     }
+    ]
+   },
+   "world": "sunk_ward"
+  },
+  {
+   "op": "upsert",
+   "kind": "facilities",
+   "entry": {
+    "id": "fac_bunks",
+    "name": "Dry Hollows Bunks",
+    "keeper_character": "berek_dorn",
+    "levels": [
+     {
+      "level": 1,
+      "name": "Six Alcove Cots",
+      "desc": "Six dry cots. Rescuing Lucan discounts bunk upgrades by 20%.",
+      "scrap_cost": 0,
+      "materials": {},
+      "requires_flags": [],
+      "effects": [
+       {
+        "effect": "upgrade_pct",
+        "pct": 80,
+        "requires_flags": [
+         {
+          "key": "sunk_ward.lucan_rescued",
+          "value": true
+         }
+        ]
+       }
+      ]
+     },
+     {
+      "level": 2,
+      "name": "Expanded Timber Frames",
+      "desc": "Adds +2 roster bunks (6 -> 8).",
+      "scrap_cost": 80,
+      "materials": {},
+      "requires_flags": [
+       {
+        "key": "campaign.act",
+        "op": ">=",
+        "value": 2
+       }
+      ],
+      "effects": [
+       {
+        "effect": "bunks",
+        "delta": 2
+       },
+       {
+        "effect": "set_flag",
+        "key": "sunk_ward.bunks_expanded",
+        "value": true
+       }
+      ]
+     },
+     {
+      "level": 3,
+      "name": "Reinforced Smoke-Seals",
+      "desc": "Returns 1 Warded Tallow every 2nd camp rest.",
+      "scrap_cost": 120,
+      "materials": {
+       "black_iron_ingot": 1
+      },
+      "requires_flags": [
+       {
+        "key": "sunk_ward.a2_m2_done",
+        "value": true
+       }
+      ],
+      "effects": [
+       {
+        "effect": "rest_refund",
+        "every": 2,
+        "item": "supplies",
+        "count": 1
+       }
+      ]
+     }
+    ]
+   },
+   "world": "sunk_ward"
+  },
+  {
+   "op": "upsert",
+   "kind": "facilities",
+   "entry": {
+    "id": "fac_crypts",
+    "name": "Isolation Crypts",
+    "keeper_character": "sabina_kress",
+    "levels": [
+     {
+      "level": 1,
+      "name": "Cold Mortuary Vaults",
+      "desc": "Two slate stasis vaults for Stage IV operatives and Living Martyrs.",
+      "scrap_cost": 0,
+      "materials": {},
+      "requires_flags": [],
+      "effects": []
+     },
+     {
+      "level": 2,
+      "name": "Salt-Lined Stasis",
+      "desc": "Calms Stage IV recovery (-10% Slab flush & shop costs).",
+      "scrap_cost": 75,
+      "materials": {
+       "rock_salt": 2
+      },
+      "requires_flags": [
+       {
+        "key": "pk2.slab_open",
+        "value": true
+       }
+      ],
+      "effects": [
+       {
+        "effect": "shop_pct",
+        "pct": 90
+       },
+       {
+        "effect": "set_flag",
+        "key": "pk2.crypts_open",
+        "value": true
+       }
+      ]
+     },
+     {
+      "level": 3,
+      "name": "Sacred Quiet",
+      "desc": "Deep salt wards return 1 Rock Salt every 3rd rest.",
+      "scrap_cost": 135,
+      "materials": {
+       "rock_salt": 3
+      },
+      "requires_flags": [
+       {
+        "key": "pk2.apex_open",
+        "value": true
+       }
+      ],
+      "effects": [
+       {
+        "effect": "rest_refund",
+        "every": 3,
+        "item": "rock_salt",
+        "count": 1
+       }
+      ]
+     }
+    ]
+   },
+   "world": "sunk_ward"
+  },
+  {
+   "op": "upsert",
+   "kind": "recruits",
+   "entry": {
+    "id": "martyr_vanguard",
+    "name": "Calcifying Cage-Breaker",
+    "class_id": "warrior",
+    "base_units": [
+     "warrior"
+    ],
+    "names": [
+     "Bramwell",
+     "Corin",
+     "Hal",
+     "Soren",
+     "Derrick"
+    ],
+    "age_band": [
+     18,
+     24
+    ],
+    "art": "portraits/common/warrior_cohort_levy.png",
+    "origins": [
+     "orig_watch_shield"
+    ],
+    "temperaments": [
+     "temper_grim",
+     "temper_steady"
+    ],
+    "level": "average",
+    "fuse": {
+     "per_deploy": 1,
+     "stasis_days": 7,
+     "max": 6,
+     "tiers": [
+      {
+       "at": 2,
+       "passive": "calcify_2"
+      },
+      {
+       "at": 4,
+       "passive": "calcify_3"
+      }
+     ],
+     "last_passive": "martyr_last_stand"
+    },
+    "tags": [
+     "martyr",
+     "act2"
+    ]
+   },
+   "world": "sunk_ward"
+  },
+  {
+   "op": "upsert",
+   "kind": "recruits",
+   "entry": {
+    "id": "martyr_acolyte",
+    "name": "Calcifying Cloister Penitent",
+    "class_id": "priest",
+    "base_units": [
+     "priest"
+    ],
+    "names": [
+     "Nadia",
+     "Petra",
+     "Ewan",
+     "Milo",
+     "Sera"
+    ],
+    "age_band": [
+     18,
+     24
+    ],
+    "art": "portraits/common/priest_cohort_novice.png",
+    "origins": [
+     "orig_mortuary_calm"
+    ],
+    "temperaments": [
+     "temper_quiet",
+     "temper_grim"
+    ],
+    "level": "average",
+    "fuse": {
+     "per_deploy": 1,
+     "stasis_days": 7,
+     "max": 6,
+     "tiers": [
+      {
+       "at": 2,
+       "passive": "calcify_2"
+      },
+      {
+       "at": 4,
+       "passive": "calcify_3"
+      }
+     ],
+     "last_passive": "martyr_last_stand"
+    },
+    "tags": [
+     "martyr",
+     "act2"
+    ]
+   },
+   "world": "sunk_ward"
+  },
+  {
+   "op": "upsert",
+   "kind": "encounters",
+   "entry": {
+    "id": "enc_act2_01",
+    "name": "Gilded Boulevard Cordon",
+    "description": "Mission 2.1: Break Ruthven's Bastion curfew cordon on Gilded Boulevard.",
+    "intro": "Magnesium lamps flare over wet basalt. Ruthven signals his Castellan shields forward and withdraws into the avenue mist.",
+    "location": "gilded_boulevard",
+    "zone": "high_bastion",
+    "arena": "CLOSED",
+    "exits": [],
+    "rows": [
+     "############",
+     "#..r.......#",
+     "#.....#....#",
+     "#..........#",
+     "#..#....#..#",
+     "#..........#",
+     "#....r.....#",
+     "#..........#",
+     "############"
+    ],
+    "decor": [
+     {
+      "art": "lantern_pole",
+      "x": 1,
+      "y": 1
+     },
+     {
+      "art": "lantern_pole",
+      "x": 10,
+      "y": 1
+     },
+     {
+      "art": "cover/v1",
+      "x": 4,
+      "y": 1
+     },
+     {
+      "art": "cover/v1",
+      "x": 7,
+      "y": 1
+     }
+    ],
+    "arena_hazards": [],
+    "max_rounds": 8,
+    "total_blocks": 6,
+    "ap_regen": 4,
+    "unit_ap": 10,
+    "start_ap": 0,
+    "rng_seed": 2401,
+    "party": [
+     "kaelen",
+     "vesper",
+     "maren",
+     "hollis"
+    ],
+    "enemies": [
+     "bailiff_enforcer",
+     "castellan_footman",
+     "watch_crossbowman",
+     "inquisitorial_purifier"
+    ],
+    "phases": [],
+    "script": [],
+    "pace": "auto",
+    "start_status": [],
+    "objective": "rout",
+    "objective_tiles": [],
+    "objective_rounds": 3,
+    "objective_unit": "",
+    "objective_count": 1,
+    "objective_text": "Break the Bastion curfew cordon.",
+    "unkillable": [],
+    "timeout_outcome": "fled",
+    "stay_behind": {},
+    "deployment": "standard",
+    "morale": false,
+    "morale_break": 50,
+    "morale_leader": "",
+    "morale_groups": [],
+    "morale_text": "",
+    "purse": {},
+    "key_loot": [],
+    "objective_reward": {},
+    "guests": [],
+    "party_min": 0,
+    "protect": [],
+    "tags": [
+     "loud",
+     "act2"
+    ]
+   },
+   "world": "sunk_ward"
+  },
+  {
+   "op": "upsert",
+   "kind": "encounters",
+   "entry": {
+    "id": "enc_act2_02",
+    "name": "Culling Stockades Jailbreak",
+    "description": "Mission 2.2: Smash the iron transit pens before the culling wagon rolls for the Cloisters.",
+    "intro": "Chains rattle inside the stockade wagons. Lucan presses his face to the bars while Purifiers form a wall.",
+    "location": "culling_stockades",
+    "zone": "high_bastion",
+    "arena": "CLOSED",
+    "exits": [],
+    "rows": [
+     "############",
+     "#..r.......#",
+     "#.....#....#",
+     "#..........#",
+     "#..#....#..#",
+     "#..........#",
+     "#....r.....#",
+     "#..........#",
+     "############"
+    ],
+    "decor": [
+     {
+      "art": "lantern_pole",
+      "x": 1,
+      "y": 1
+     },
+     {
+      "art": "lantern_pole",
+      "x": 10,
+      "y": 1
+     },
+     {
+      "art": "cover/v1",
+      "x": 4,
+      "y": 1
+     },
+     {
+      "art": "cover/v1",
+      "x": 7,
+      "y": 1
+     }
+    ],
+    "arena_hazards": [],
+    "max_rounds": 8,
+    "total_blocks": 6,
+    "ap_regen": 4,
+    "unit_ap": 10,
+    "start_ap": 0,
+    "rng_seed": 2401,
+    "party": [
+     "kaelen",
+     "vesper",
+     "maren",
+     "hollis"
+    ],
+    "enemies": [
+     "bailiff_enforcer",
+     "inquisitorial_purifier",
+     "watch_crossbowman",
+     "mortuary_flagellant"
+    ],
+    "phases": [],
+    "script": [],
+    "pace": "auto",
+    "start_status": [],
+    "objective": "rout",
+    "objective_tiles": [],
+    "objective_rounds": 3,
+    "objective_unit": "",
+    "objective_count": 1,
+    "objective_text": "Break the stockade guards and free the pen.",
+    "unkillable": [],
+    "timeout_outcome": "fled",
+    "stay_behind": {},
+    "deployment": "standard",
+    "morale": false,
+    "morale_break": 50,
+    "morale_leader": "",
+    "morale_groups": [],
+    "morale_text": "",
+    "purse": {},
+    "key_loot": [],
+    "objective_reward": {},
+    "guests": [],
+    "party_min": 0,
+    "protect": [],
+    "tags": [
+     "loud",
+     "act2"
+    ]
+   },
+   "world": "sunk_ward"
+  },
+  {
+   "op": "upsert",
+   "kind": "encounters",
+   "entry": {
+    "id": "enc_act2_03",
+    "name": "Tallow Reservoir Sabotage",
+    "description": "Mission 2.3: Rupture Upper Cinderreach's three Guild tallow silos to black out the arc-lamps.",
+    "intro": "Tallow Dredgers and Cloister Suture-Priests ring the pressurized silos beneath sputtering magnesium arcs.",
+    "location": "tallow_reservoir",
+    "zone": "high_bastion",
+    "arena": "CLOSED",
+    "exits": [],
+    "rows": [
+     "############",
+     "#..r.......#",
+     "#.....#....#",
+     "#..........#",
+     "#..#....#..#",
+     "#..........#",
+     "#....r.....#",
+     "#..........#",
+     "############"
+    ],
+    "decor": [
+     {
+      "art": "lantern_pole",
+      "x": 1,
+      "y": 1
+     },
+     {
+      "art": "lantern_pole",
+      "x": 10,
+      "y": 1
+     },
+     {
+      "art": "cover/v1",
+      "x": 4,
+      "y": 1
+     },
+     {
+      "art": "cover/v1",
+      "x": 7,
+      "y": 1
+     }
+    ],
+    "arena_hazards": [],
+    "max_rounds": 8,
+    "total_blocks": 6,
+    "ap_regen": 4,
+    "unit_ap": 10,
+    "start_ap": 0,
+    "rng_seed": 2401,
+    "party": [
+     "kaelen",
+     "vesper",
+     "maren",
+     "hollis"
+    ],
+    "enemies": [
+     "tallow_dredger",
+     "tallow_dredger",
+     "suture_priest",
+     "calcified_husk"
+    ],
+    "phases": [],
+    "script": [],
+    "pace": "auto",
+    "start_status": [],
+    "objective": "rout",
+    "objective_tiles": [],
+    "objective_rounds": 3,
+    "objective_unit": "",
+    "objective_count": 1,
+    "objective_text": "Clear the silo platform to cut the Bastion's tallow feed.",
+    "unkillable": [],
+    "timeout_outcome": "fled",
+    "stay_behind": {},
+    "deployment": "standard",
+    "morale": false,
+    "morale_break": 50,
+    "morale_leader": "",
+    "morale_groups": [],
+    "morale_text": "",
+    "purse": {},
+    "key_loot": [],
+    "objective_reward": {},
+    "guests": [],
+    "party_min": 0,
+    "protect": [],
+    "tags": [
+     "quiet",
+     "act2"
+    ]
+   },
+   "world": "sunk_ward"
+  },
+  {
+   "op": "upsert",
+   "kind": "encounters",
+   "entry": {
+    "id": "enc_act2_04",
+    "name": "St. Lyra's Embalming Cloisters",
+    "description": "Mission 2.4: Confront Chief Anatomist Lazar in his leaded-glass surgical cloister.",
+    "intro": "Chief Anatomist Lazar wipes bone-dust from his crook. Behind leaded glass, Nemeth seals the inner ward door.",
+    "location": "embalming_cloisters",
+    "zone": "high_bastion",
+    "arena": "CLOSED",
+    "exits": [],
+    "rows": [
+     "############",
+     "#..r.......#",
+     "#.....#....#",
+     "#..........#",
+     "#..#....#..#",
+     "#..........#",
+     "#....r.....#",
+     "#..........#",
+     "############"
+    ],
+    "decor": [
+     {
+      "art": "lantern_pole",
+      "x": 1,
+      "y": 1
+     },
+     {
+      "art": "lantern_pole",
+      "x": 10,
+      "y": 1
+     },
+     {
+      "art": "cover/v1",
+      "x": 4,
+      "y": 1
+     },
+     {
+      "art": "cover/v1",
+      "x": 7,
+      "y": 1
+     }
+    ],
+    "arena_hazards": [],
+    "max_rounds": 12,
+    "total_blocks": 6,
+    "ap_regen": 4,
+    "unit_ap": 10,
+    "start_ap": 0,
+    "rng_seed": 2401,
+    "party": [
+     "kaelen",
+     "vesper",
+     "maren",
+     "hollis"
+    ],
+    "enemies": [
+     "chief_anatomist_lazar",
+     "suture_priest",
+     "calcified_husk",
+     "calcified_husk"
+    ],
+    "phases": [],
+    "script": [],
+    "pace": "auto",
+    "start_status": [],
+    "objective": "rout",
+    "objective_tiles": [],
+    "objective_rounds": 3,
+    "objective_unit": "",
+    "objective_count": 1,
+    "objective_text": "Slay Chief Anatomist Lazar.",
+    "unkillable": [],
+    "timeout_outcome": "fled",
+    "stay_behind": {},
+    "deployment": "standard",
+    "morale": false,
+    "morale_break": 50,
+    "morale_leader": "",
+    "morale_groups": [],
+    "morale_text": "",
+    "purse": {},
+    "key_loot": [],
+    "objective_reward": {},
+    "guests": [],
+    "party_min": 0,
+    "protect": [],
+    "tags": [
+     "loud",
+     "act2",
+     "boss"
+    ]
+   },
+   "world": "sunk_ward"
+  },
+  {
+   "op": "upsert",
+   "kind": "encounters",
+   "entry": {
+    "id": "enc_act2_05",
+    "name": "The Grand Belltower",
+    "description": "Mission 2.5: Silence the Penitent Bell-Warden chained to St. Lyra's great bronze curfew bell.",
+    "intro": "Every second round the great bronze bell tolls\u2014shaking operatives at 50+ Strain!",
+    "location": "grand_belltower",
+    "zone": "high_bastion",
+    "arena": "CLOSED",
+    "exits": [],
+    "rows": [
+     "############",
+     "#..r.......#",
+     "#.....#....#",
+     "#..........#",
+     "#..#....#..#",
+     "#..........#",
+     "#....r.....#",
+     "#..........#",
+     "############"
+    ],
+    "decor": [
+     {
+      "art": "lantern_pole",
+      "x": 1,
+      "y": 1
+     },
+     {
+      "art": "lantern_pole",
+      "x": 10,
+      "y": 1
+     },
+     {
+      "art": "cover/v1",
+      "x": 4,
+      "y": 1
+     },
+     {
+      "art": "cover/v1",
+      "x": 7,
+      "y": 1
+     }
+    ],
+    "arena_hazards": [
+     {
+      "id": "curfew_bell_toll",
+      "name": "Curfew Bell Toll",
+      "every_rounds": 2,
+      "columns": [
+       1,
+       2,
+       3,
+       4,
+       5,
+       6,
+       7,
+       8,
+       9,
+       10
+      ],
+      "blocks": [
+       6
+      ],
+      "effect": {
+       "damage_pct": 10,
+       "meter": {
+        "meter": "strain",
+        "delta": 10
+       },
+       "when_meter": {
+        "id": "strain",
+        "at_least": 50
+       }
+      }
+     }
+    ],
+    "max_rounds": 12,
+    "total_blocks": 6,
+    "ap_regen": 4,
+    "unit_ap": 10,
+    "start_ap": 0,
+    "rng_seed": 2401,
+    "party": [
+     "kaelen",
+     "vesper",
+     "maren",
+     "hollis"
+    ],
+    "enemies": [
+     "penitent_bell_warden",
+     "watch_crossbowman",
+     "watch_crossbowman",
+     "suture_priest"
+    ],
+    "phases": [],
+    "script": [],
+    "pace": "auto",
+    "start_status": [],
+    "objective": "rout",
+    "objective_tiles": [],
+    "objective_rounds": 3,
+    "objective_unit": "",
+    "objective_count": 1,
+    "objective_text": "Slay the Penitent Bell-Warden to silence the bells.",
+    "unkillable": [],
+    "timeout_outcome": "fled",
+    "stay_behind": {},
+    "deployment": "standard",
+    "morale": false,
+    "morale_break": 50,
+    "morale_leader": "",
+    "morale_groups": [],
+    "morale_text": "",
+    "purse": {},
+    "key_loot": [],
+    "objective_reward": {},
+    "guests": [],
+    "party_min": 0,
+    "protect": [],
+    "tags": [
+     "loud",
+     "act2",
+     "boss"
+    ]
+   },
+   "world": "sunk_ward"
+  },
+  {
+   "op": "upsert",
+   "kind": "encounters",
+   "entry": {
+    "id": "enc_act2_06",
+    "name": "Reliquary Crypts Climax",
+    "description": "Mission 2.6: Defeat Inquisitor-General Ruthven and the awakened First Apostle Saint-Warden.",
+    "intro": "Ruthven draws his black-iron sabre before the First Extinguishers' sarcophagus. The stone lid cracks.",
+    "location": "reliquary_crypts",
+    "zone": "high_bastion",
+    "arena": "CLOSED",
+    "exits": [],
+    "rows": [
+     "############",
+     "#..r.......#",
+     "#.....#....#",
+     "#..........#",
+     "#..#....#..#",
+     "#..........#",
+     "#....r.....#",
+     "#..........#",
+     "############"
+    ],
+    "decor": [
+     {
+      "art": "lantern_pole",
+      "x": 1,
+      "y": 1
+     },
+     {
+      "art": "lantern_pole",
+      "x": 10,
+      "y": 1
+     },
+     {
+      "art": "cover/v1",
+      "x": 4,
+      "y": 1
+     },
+     {
+      "art": "cover/v1",
+      "x": 7,
+      "y": 1
+     }
+    ],
+    "arena_hazards": [],
+    "max_rounds": 12,
+    "total_blocks": 6,
+    "ap_regen": 4,
+    "unit_ap": 10,
+    "start_ap": 0,
+    "rng_seed": 2401,
+    "party": [
+     "kaelen",
+     "vesper",
+     "maren",
+     "hollis"
+    ],
+    "enemies": [
+     "inquisitor_general_ruthven",
+     "first_apostle_saint_warden",
+     "inquisitorial_purifier",
+     "inquisitorial_purifier"
+    ],
+    "phases": [],
+    "script": [],
+    "pace": "auto",
+    "start_status": [],
+    "objective": "rout",
+    "objective_tiles": [],
+    "objective_rounds": 3,
+    "objective_unit": "",
+    "objective_count": 1,
+    "objective_text": "Defeat Ruthven and the Saint-Warden to claim the Mantle Key.",
+    "unkillable": [],
+    "timeout_outcome": "fled",
+    "stay_behind": {},
+    "deployment": "standard",
+    "morale": false,
+    "morale_break": 50,
+    "morale_leader": "",
+    "morale_groups": [],
+    "morale_text": "",
+    "purse": {},
+    "key_loot": [],
+    "objective_reward": {},
+    "guests": [],
+    "party_min": 0,
+    "protect": [],
+    "tags": [
+     "loud",
+     "act2",
+     "boss"
+    ]
+   },
+   "world": "sunk_ward"
+  },
+  {
+   "op": "upsert",
+   "kind": "encounters",
+   "entry": {
+    "id": "enc_siege_grate",
+    "name": "Siege Room 1: The Drain Grate",
+    "description": "Alert Breach: Inquisition vanguard forces the outer sluice grate.",
+    "intro": "Grappling hooks bite into the Sluice bars. Hold the drain grate!",
+    "location": "sluice_undercroft",
+    "zone": "undercroft",
+    "arena": "CLOSED",
+    "exits": [],
+    "rows": [
+     "############",
+     "#..........#",
+     "#..#....#..#",
+     "#..........#",
+     "#....r.....#",
+     "#..........#",
+     "#..#....#..#",
+     "#..........#",
+     "############"
+    ],
+    "decor": [
+     {
+      "art": "lantern_pole",
+      "x": 1,
+      "y": 1
+     },
+     {
+      "art": "lantern_pole",
+      "x": 10,
+      "y": 1
+     },
+     {
+      "art": "cover/v1",
+      "x": 4,
+      "y": 1
+     },
+     {
+      "art": "cover/v1",
+      "x": 7,
+      "y": 1
+     }
+    ],
+    "arena_hazards": [],
+    "max_rounds": 8,
+    "total_blocks": 6,
+    "ap_regen": 4,
+    "unit_ap": 10,
+    "start_ap": 0,
+    "rng_seed": 2401,
+    "party": [
+     "kaelen",
+     "vesper",
+     "maren",
+     "hollis"
+    ],
+    "enemies": [
+     "castellan_footman",
+     "castellan_footman",
+     "watch_crossbowman"
+    ],
+    "phases": [],
+    "script": [],
+    "pace": "auto",
+    "start_status": [],
+    "objective": "rout",
+    "objective_tiles": [],
+    "objective_rounds": 3,
+    "objective_unit": "",
+    "objective_count": 1,
+    "objective_text": "Repel the breach team at the Drain Grate.",
+    "unkillable": [],
+    "timeout_outcome": "fled",
+    "stay_behind": {},
+    "deployment": "standard",
+    "morale": false,
+    "morale_break": 50,
+    "morale_leader": "",
+    "morale_groups": [],
+    "morale_text": "",
+    "purse": {},
+    "key_loot": [],
+    "objective_reward": {},
+    "guests": [],
+    "party_min": 0,
+    "protect": [],
+    "tags": [
+     "siege",
+     "act2"
+    ]
+   },
+   "world": "sunk_ward"
+  },
+  {
+   "op": "upsert",
+   "kind": "encounters",
+   "entry": {
+    "id": "enc_siege_lockgate",
+    "name": "Siege Room 2: The Water-Lock",
+    "description": "Alert Breach: Purifiers and Suture-Priests push toward Sabina's Slab.",
+    "intro": "Acid lanterns hiss along the water-lock catwalk. Keep them off the Slab!",
+    "location": "sluice_undercroft",
+    "zone": "undercroft",
+    "arena": "CLOSED",
+    "exits": [],
+    "rows": [
+     "############",
+     "#..........#",
+     "#..#....#..#",
+     "#..........#",
+     "#....r.....#",
+     "#..........#",
+     "#..#....#..#",
+     "#..........#",
+     "############"
+    ],
+    "decor": [
+     {
+      "art": "lantern_pole",
+      "x": 1,
+      "y": 1
+     },
+     {
+      "art": "lantern_pole",
+      "x": 10,
+      "y": 1
+     },
+     {
+      "art": "cover/v1",
+      "x": 4,
+      "y": 1
+     },
+     {
+      "art": "cover/v1",
+      "x": 7,
+      "y": 1
+     }
+    ],
+    "arena_hazards": [],
+    "max_rounds": 8,
+    "total_blocks": 6,
+    "ap_regen": 4,
+    "unit_ap": 10,
+    "start_ap": 0,
+    "rng_seed": 2401,
+    "party": [
+     "kaelen",
+     "vesper",
+     "maren",
+     "hollis"
+    ],
+    "enemies": [
+     "inquisitorial_purifier",
+     "suture_priest",
+     "calcified_husk"
+    ],
+    "phases": [],
+    "script": [],
+    "pace": "auto",
+    "start_status": [],
+    "objective": "rout",
+    "objective_tiles": [],
+    "objective_rounds": 3,
+    "objective_unit": "",
+    "objective_count": 1,
+    "objective_text": "Hold the Water-Lock corridor.",
+    "unkillable": [],
+    "timeout_outcome": "fled",
+    "stay_behind": {},
+    "deployment": "standard",
+    "morale": false,
+    "morale_break": 50,
+    "morale_leader": "",
+    "morale_groups": [],
+    "morale_text": "",
+    "purse": {},
+    "key_loot": [],
+    "objective_reward": {},
+    "guests": [],
+    "party_min": 0,
+    "protect": [],
+    "tags": [
+     "siege",
+     "act2"
+    ]
+   },
+   "world": "sunk_ward"
+  },
+  {
+   "op": "upsert",
+   "kind": "encounters",
+   "entry": {
+    "id": "enc_siege_hearth",
+    "name": "Siege Room 3: Vault Hearth",
+    "description": "Alert Breach: Inquisitor-General Ruthven leads the final push into Berek's Hearth. Drive him back to 25% HP!",
+    "intro": "Ruthven steps over the threshold with his iron mask gleaming. Break his assault!",
+    "location": "sluice_undercroft",
+    "zone": "undercroft",
+    "arena": "CLOSED",
+    "exits": [],
+    "rows": [
+     "############",
+     "#..........#",
+     "#..#....#..#",
+     "#..........#",
+     "#....r.....#",
+     "#..........#",
+     "#..#....#..#",
+     "#..........#",
+     "############"
+    ],
+    "decor": [
+     {
+      "art": "lantern_pole",
+      "x": 1,
+      "y": 1
+     },
+     {
+      "art": "lantern_pole",
+      "x": 10,
+      "y": 1
+     },
+     {
+      "art": "cover/v1",
+      "x": 4,
+      "y": 1
+     },
+     {
+      "art": "cover/v1",
+      "x": 7,
+      "y": 1
+     }
+    ],
+    "arena_hazards": [],
+    "max_rounds": 10,
+    "total_blocks": 6,
+    "ap_regen": 4,
+    "unit_ap": 10,
+    "start_ap": 0,
+    "rng_seed": 2401,
+    "party": [
+     "kaelen",
+     "vesper",
+     "maren",
+     "hollis"
+    ],
+    "enemies": [
+     "inquisitor_general_ruthven",
+     "bailiff_enforcer",
+     "watch_crossbowman"
+    ],
+    "phases": [],
+    "script": [],
+    "pace": "auto",
+    "start_status": [],
+    "objective": "retreat",
+    "objective_tiles": [],
+    "objective_rounds": 3,
+    "objective_unit": "inquisitor_general_ruthven",
+    "objective_count": 1,
+    "objective_text": "Drive Inquisitor-General Ruthven down to 25% HP to force his withdrawal.",
+    "unkillable": [],
+    "timeout_outcome": "fled",
+    "stay_behind": {},
+    "deployment": "standard",
+    "morale": false,
+    "morale_break": 50,
+    "morale_leader": "",
+    "morale_groups": [],
+    "morale_text": "",
+    "purse": {},
+    "key_loot": [],
+    "objective_reward": {},
+    "guests": [],
+    "party_min": 0,
+    "protect": [],
+    "tags": [
+     "siege",
+     "act2",
+     "boss"
+    ],
+    "hp_floor": 25
+   },
+   "world": "sunk_ward"
+  },
+  {
+   "op": "upsert",
+   "kind": "encounters",
+   "entry": {
+    "id": "enc_a2_loy_kaelen",
+    "name": "Seventh Ward Garrison Reckoning",
+    "description": "Kaelen (or Berek's Inheritance): Corner Captain Vane and settle the Bastion debt ledgers.",
+    "intro": "Captain Vane turns from the garrison tally desk, hand on his hilt. No retreat this time.",
+    "location": "gilded_boulevard",
+    "zone": "high_bastion",
+    "arena": "CLOSED",
+    "exits": [],
+    "rows": [
+     "############",
+     "#..r.......#",
+     "#.....#....#",
+     "#..........#",
+     "#..#....#..#",
+     "#..........#",
+     "#....r.....#",
+     "#..........#",
+     "############"
+    ],
+    "decor": [
+     {
+      "art": "lantern_pole",
+      "x": 1,
+      "y": 1
+     },
+     {
+      "art": "lantern_pole",
+      "x": 10,
+      "y": 1
+     },
+     {
+      "art": "cover/v1",
+      "x": 4,
+      "y": 1
+     },
+     {
+      "art": "cover/v1",
+      "x": 7,
+      "y": 1
+     }
+    ],
+    "arena_hazards": [],
+    "max_rounds": 10,
+    "total_blocks": 6,
+    "ap_regen": 4,
+    "unit_ap": 10,
+    "start_ap": 0,
+    "rng_seed": 2401,
+    "party": [
+     "kaelen",
+     "vesper",
+     "maren",
+     "hollis"
+    ],
+    "enemies": [
+     "captain_vane",
+     "bailiff_enforcer",
+     "castellan_footman"
+    ],
+    "phases": [],
+    "script": [],
+    "pace": "auto",
+    "start_status": [],
+    "objective": "rout",
+    "objective_tiles": [],
+    "objective_rounds": 3,
+    "objective_unit": "",
+    "objective_count": 1,
+    "objective_text": "Defeat Captain Vane.",
+    "unkillable": [],
+    "timeout_outcome": "fled",
+    "stay_behind": {},
+    "deployment": "standard",
+    "morale": false,
+    "morale_break": 50,
+    "morale_leader": "",
+    "morale_groups": [],
+    "morale_text": "",
+    "purse": {},
+    "key_loot": [],
+    "objective_reward": {},
+    "guests": [],
+    "party_min": 0,
+    "protect": [],
+    "tags": [
+     "loyalty",
+     "act2"
+    ]
+   },
+   "world": "sunk_ward"
+  },
+  {
+   "op": "upsert",
+   "kind": "encounters",
+   "entry": {
+    "id": "enc_a2_loy_vesper",
+    "name": "Guild Counting-House Raid",
+    "description": "Vesper (or Talia's Inheritance): Corner Guild-Master Orlov in his fortified counting-house.",
+    "intro": "Orlov slams the iron vault shutter behind his thugs. Take his tallow ledgers.",
+    "location": "gilded_boulevard",
+    "zone": "high_bastion",
+    "arena": "CLOSED",
+    "exits": [],
+    "rows": [
+     "############",
+     "#..r.......#",
+     "#.....#....#",
+     "#..........#",
+     "#..#....#..#",
+     "#..........#",
+     "#....r.....#",
+     "#..........#",
+     "############"
+    ],
+    "decor": [
+     {
+      "art": "lantern_pole",
+      "x": 1,
+      "y": 1
+     },
+     {
+      "art": "lantern_pole",
+      "x": 10,
+      "y": 1
+     },
+     {
+      "art": "cover/v1",
+      "x": 4,
+      "y": 1
+     },
+     {
+      "art": "cover/v1",
+      "x": 7,
+      "y": 1
+     }
+    ],
+    "arena_hazards": [],
+    "max_rounds": 10,
+    "total_blocks": 6,
+    "ap_regen": 4,
+    "unit_ap": 10,
+    "start_ap": 0,
+    "rng_seed": 2401,
+    "party": [
+     "kaelen",
+     "vesper",
+     "maren",
+     "hollis"
+    ],
+    "enemies": [
+     "guild_master_orlov",
+     "tallow_dredger",
+     "render_beast"
+    ],
+    "phases": [],
+    "script": [],
+    "pace": "auto",
+    "start_status": [],
+    "objective": "rout",
+    "objective_tiles": [],
+    "objective_rounds": 3,
+    "objective_unit": "",
+    "objective_count": 1,
+    "objective_text": "Defeat Guild-Master Orlov.",
+    "unkillable": [],
+    "timeout_outcome": "fled",
+    "stay_behind": {},
+    "deployment": "standard",
+    "morale": false,
+    "morale_break": 50,
+    "morale_leader": "",
+    "morale_groups": [],
+    "morale_text": "",
+    "purse": {},
+    "key_loot": [],
+    "objective_reward": {},
+    "guests": [],
+    "party_min": 0,
+    "protect": [],
+    "tags": [
+     "loyalty",
+     "act2"
+    ]
+   },
+   "world": "sunk_ward"
+  },
+  {
+   "op": "upsert",
+   "kind": "encounters",
+   "entry": {
+    "id": "enc_a2_loy_maren",
+    "name": "Scriptorium Forbidden Vault",
+    "description": "Maren (or Sabina's Inheritance): Unseal St. Lyra's Scriptorium Vault using the cipher rubbings.",
+    "intro": "Purifiers guard the chained gospel presses inside St. Lyra's forbidden stacks.",
+    "location": "embalming_cloisters",
+    "zone": "high_bastion",
+    "arena": "CLOSED",
+    "exits": [],
+    "rows": [
+     "############",
+     "#..r.......#",
+     "#.....#....#",
+     "#..........#",
+     "#..#....#..#",
+     "#..........#",
+     "#....r.....#",
+     "#..........#",
+     "############"
+    ],
+    "decor": [
+     {
+      "art": "lantern_pole",
+      "x": 1,
+      "y": 1
+     },
+     {
+      "art": "lantern_pole",
+      "x": 10,
+      "y": 1
+     },
+     {
+      "art": "cover/v1",
+      "x": 4,
+      "y": 1
+     },
+     {
+      "art": "cover/v1",
+      "x": 7,
+      "y": 1
+     }
+    ],
+    "arena_hazards": [],
+    "max_rounds": 10,
+    "total_blocks": 6,
+    "ap_regen": 4,
+    "unit_ap": 10,
+    "start_ap": 0,
+    "rng_seed": 2401,
+    "party": [
+     "kaelen",
+     "vesper",
+     "maren",
+     "hollis"
+    ],
+    "enemies": [
+     "inquisitorial_purifier",
+     "suture_priest",
+     "calcified_husk"
+    ],
+    "phases": [],
+    "script": [],
+    "pace": "auto",
+    "start_status": [],
+    "objective": "rout",
+    "objective_tiles": [],
+    "objective_rounds": 3,
+    "objective_unit": "",
+    "objective_count": 1,
+    "objective_text": "Clear the Scriptorium Vault guards.",
+    "unkillable": [],
+    "timeout_outcome": "fled",
+    "stay_behind": {},
+    "deployment": "standard",
+    "morale": false,
+    "morale_break": 50,
+    "morale_leader": "",
+    "morale_groups": [],
+    "morale_text": "",
+    "purse": {},
+    "key_loot": [],
+    "objective_reward": {},
+    "guests": [],
+    "party_min": 0,
+    "protect": [],
+    "tags": [
+     "loyalty",
+     "act2"
+    ]
+   },
+   "world": "sunk_ward"
+  },
+  {
+   "op": "upsert",
+   "kind": "encounters",
+   "entry": {
+    "id": "enc_a2_loy_hollis",
+    "name": "Ruthven's Decoy Convoy",
+    "description": "Hollis (or Talia's Inheritance): Ambush the Bastion decoy wagon to rescue Hollis's sister Wren.",
+    "intro": "Crossbowmen fan out around the caged wagon on the steep viaduct ramp.",
+    "location": "culling_stockades",
+    "zone": "high_bastion",
+    "arena": "CLOSED",
+    "exits": [],
+    "rows": [
+     "############",
+     "#..r.......#",
+     "#.....#....#",
+     "#..........#",
+     "#..#....#..#",
+     "#..........#",
+     "#....r.....#",
+     "#..........#",
+     "############"
+    ],
+    "decor": [
+     {
+      "art": "lantern_pole",
+      "x": 1,
+      "y": 1
+     },
+     {
+      "art": "lantern_pole",
+      "x": 10,
+      "y": 1
+     },
+     {
+      "art": "cover/v1",
+      "x": 4,
+      "y": 1
+     },
+     {
+      "art": "cover/v1",
+      "x": 7,
+      "y": 1
+     }
+    ],
+    "arena_hazards": [],
+    "max_rounds": 8,
+    "total_blocks": 6,
+    "ap_regen": 4,
+    "unit_ap": 10,
+    "start_ap": 0,
+    "rng_seed": 2401,
+    "party": [
+     "kaelen",
+     "vesper",
+     "maren",
+     "hollis"
+    ],
+    "enemies": [
+     "watch_crossbowman",
+     "watch_crossbowman",
+     "bailiff_enforcer"
+    ],
+    "phases": [],
+    "script": [],
+    "pace": "auto",
+    "start_status": [],
+    "objective": "rout",
+    "objective_tiles": [],
+    "objective_rounds": 3,
+    "objective_unit": "",
+    "objective_count": 1,
+    "objective_text": "Defeat the convoy escort and free Wren.",
+    "unkillable": [],
+    "timeout_outcome": "fled",
+    "stay_behind": {},
+    "deployment": "standard",
+    "morale": false,
+    "morale_break": 50,
+    "morale_leader": "",
+    "morale_groups": [],
+    "morale_text": "",
+    "purse": {},
+    "key_loot": [],
+    "objective_reward": {},
+    "guests": [],
+    "party_min": 0,
+    "protect": [],
+    "tags": [
+     "loyalty",
+     "act2"
+    ]
+   },
+   "world": "sunk_ward"
+  },
+  {
+   "op": "upsert",
+   "kind": "encounters",
+   "entry": {
+    "id": "enc_a2_loy_dunstan",
+    "name": "Fourth Kiln Inner Foundry",
+    "description": "Dunstan & Berek (or Berek's Inheritance): Kill Foundry-Master Jessop and seize the conduit valve blueprints.",
+    "intro": "Molten slag hisses around Jessop's bone-mortar moulds. Berek points to the brass valve plates.",
+    "location": "culling_stockades",
+    "zone": "high_bastion",
+    "arena": "CLOSED",
+    "exits": [],
+    "rows": [
+     "############",
+     "#..r.......#",
+     "#.....#....#",
+     "#..........#",
+     "#..#....#..#",
+     "#..........#",
+     "#....r.....#",
+     "#..........#",
+     "############"
+    ],
+    "decor": [
+     {
+      "art": "lantern_pole",
+      "x": 1,
+      "y": 1
+     },
+     {
+      "art": "lantern_pole",
+      "x": 10,
+      "y": 1
+     },
+     {
+      "art": "cover/v1",
+      "x": 4,
+      "y": 1
+     },
+     {
+      "art": "cover/v1",
+      "x": 7,
+      "y": 1
+     }
+    ],
+    "arena_hazards": [],
+    "max_rounds": 10,
+    "total_blocks": 6,
+    "ap_regen": 4,
+    "unit_ap": 10,
+    "start_ap": 0,
+    "rng_seed": 2401,
+    "party": [
+     "kaelen",
+     "vesper",
+     "maren",
+     "hollis"
+    ],
+    "enemies": [
+     "foundry_master_jessop",
+     "bailiff_enforcer",
+     "calcified_husk"
+    ],
+    "phases": [],
+    "script": [],
+    "pace": "auto",
+    "start_status": [],
+    "objective": "rout",
+    "objective_tiles": [],
+    "objective_rounds": 3,
+    "objective_unit": "",
+    "objective_count": 1,
+    "objective_text": "Defeat Foundry-Master Jessop and seize the blueprints.",
+    "unkillable": [],
+    "timeout_outcome": "fled",
+    "stay_behind": {},
+    "deployment": "standard",
+    "morale": false,
+    "morale_break": 50,
+    "morale_leader": "",
+    "morale_groups": [],
+    "morale_text": "",
+    "purse": {},
+    "key_loot": [],
+    "objective_reward": {},
+    "guests": [],
+    "party_min": 0,
+    "protect": [],
+    "tags": [
+     "loyalty",
+     "act2"
+    ]
+   },
+   "world": "sunk_ward"
+  },
+  {
+   "op": "upsert",
+   "kind": "encounters",
+   "entry": {
+    "id": "enc_a2_loy_elyse",
+    "name": "Cathedral Sedative Cisterns",
+    "description": "Elyse (or Sabina's Inheritance): Sabotage the sedative cisterns feeding the Lullaby Houses.",
+    "intro": "Cloister Suture-Priests guard the lead-lined alembic vats above the cathedral drains.",
+    "location": "tallow_reservoir",
+    "zone": "high_bastion",
+    "arena": "CLOSED",
+    "exits": [],
+    "rows": [
+     "############",
+     "#..r.......#",
+     "#.....#....#",
+     "#..........#",
+     "#..#....#..#",
+     "#..........#",
+     "#....r.....#",
+     "#..........#",
+     "############"
+    ],
+    "decor": [
+     {
+      "art": "lantern_pole",
+      "x": 1,
+      "y": 1
+     },
+     {
+      "art": "lantern_pole",
+      "x": 10,
+      "y": 1
+     },
+     {
+      "art": "cover/v1",
+      "x": 4,
+      "y": 1
+     },
+     {
+      "art": "cover/v1",
+      "x": 7,
+      "y": 1
+     }
+    ],
+    "arena_hazards": [],
+    "max_rounds": 10,
+    "total_blocks": 6,
+    "ap_regen": 4,
+    "unit_ap": 10,
+    "start_ap": 0,
+    "rng_seed": 2401,
+    "party": [
+     "kaelen",
+     "vesper",
+     "maren",
+     "hollis"
+    ],
+    "enemies": [
+     "suture_priest",
+     "suture_priest",
+     "calcified_husk",
+     "ash_crawler"
+    ],
+    "phases": [],
+    "script": [],
+    "pace": "auto",
+    "start_status": [],
+    "objective": "rout",
+    "objective_tiles": [],
+    "objective_rounds": 3,
+    "objective_unit": "",
+    "objective_count": 1,
+    "objective_text": "Clear the cistern keepers and ruin the sedative vats.",
+    "unkillable": [],
+    "timeout_outcome": "fled",
+    "stay_behind": {},
+    "deployment": "standard",
+    "morale": false,
+    "morale_break": 50,
+    "morale_leader": "",
+    "morale_groups": [],
+    "morale_text": "",
+    "purse": {},
+    "key_loot": [],
+    "objective_reward": {},
+    "guests": [],
+    "party_min": 0,
+    "protect": [],
+    "tags": [
+     "loyalty",
+     "act2"
+    ]
+   },
+   "world": "sunk_ward"
+  },
+  {
+   "op": "upsert",
+   "kind": "locations",
+   "entry": {
+    "id": "gilded_boulevard",
+    "encounters": [
+     "enc_act2_01",
+     "enc_a2_loy_kaelen",
+     "enc_a2_loy_vesper"
+    ]
+   },
+   "world": "sunk_ward",
+   "fields": [
+    "encounters"
+   ]
+  },
+  {
+   "op": "upsert",
+   "kind": "locations",
+   "entry": {
+    "id": "culling_stockades",
+    "encounters": [
+     "enc_act2_02",
+     "enc_a2_loy_hollis",
+     "enc_a2_loy_dunstan"
+    ]
+   },
+   "world": "sunk_ward",
+   "fields": [
+    "encounters"
+   ]
+  },
+  {
+   "op": "upsert",
+   "kind": "locations",
+   "entry": {
+    "id": "tallow_reservoir",
+    "encounters": [
+     "enc_act2_03",
+     "enc_a2_loy_elyse"
+    ]
+   },
+   "world": "sunk_ward",
+   "fields": [
+    "encounters"
+   ]
+  },
+  {
+   "op": "upsert",
+   "kind": "locations",
+   "entry": {
+    "id": "grand_belltower",
+    "encounters": [
+     "enc_act2_05"
+    ]
+   },
+   "world": "sunk_ward",
+   "fields": [
+    "encounters"
+   ]
+  },
+  {
+   "op": "upsert",
+   "kind": "locations",
+   "entry": {
+    "id": "embalming_cloisters",
+    "encounters": [
+     "enc_act2_04",
+     "enc_a2_loy_maren"
+    ]
+   },
+   "world": "sunk_ward",
+   "fields": [
+    "encounters"
+   ]
+  },
+  {
+   "op": "upsert",
+   "kind": "locations",
+   "entry": {
+    "id": "reliquary_crypts",
+    "encounters": [
+     "enc_act2_06"
+    ]
+   },
+   "world": "sunk_ward",
+   "fields": [
+    "encounters"
+   ]
+  },
+  {
+   "op": "upsert",
+   "kind": "sieges",
+   "entry": {
+    "id": "sluice_siege_act2",
+    "name": "The Sluice Breach",
+    "rooms": [
+     {
+      "encounter": "enc_siege_grate",
+      "name": "Drain Grate",
+      "facility": "fac_board"
+     },
+     {
+      "encounter": "enc_siege_lockgate",
+      "name": "Water-Lock",
+      "facility": "fac_slab"
+     },
+     {
+      "encounter": "enc_siege_hearth",
+      "name": "Vault Hearth",
+      "facility": "fac_hearth"
+     }
+    ],
+    "carry_hp": true,
+    "carry_downed": true,
+    "carry_pouch": true,
+    "no_camp": true,
+    "restocks": 1,
+    "win_effects": [
+     {
+      "effect": "meter_set",
+      "meter": "alert",
+      "value": 30
+     },
+     {
+      "effect": "set_flag",
+      "key": "sunk_ward.siege_act2_held",
+      "value": true
+     }
+    ],
+    "loss_effects": [
+     {
+      "effect": "meter_set",
+      "meter": "alert",
+      "value": 50
+     },
+     {
+      "effect": "set_flag",
+      "key": "sunk_ward.relocated_scribes_crypt",
+      "value": true
+     }
+    ]
+   },
+   "world": "sunk_ward"
+  },
+  {
+   "op": "upsert",
+   "kind": "meters",
+   "entry": {
+    "id": "alert",
+    "rules": [
+     {
+      "id": "a_suspicious",
+      "at": "suspicious",
+      "warn": "The Inquisition is Suspicious: the ward gates are watched. Loud fights raise Alert most; a toll paid to Bailiff Corvo at the Third Ward gate lowers it."
+     },
+     {
+      "id": "a_lockdown",
+      "at": "lockdown",
+      "warn": "Lockdown: Inquisition hunter packs and Castellan Watch sweeps hold the main roads."
+     },
+     {
+      "id": "a_last",
+      "at": 90,
+      "acts": [
+       1
+      ],
+      "warn": "One more loud job and the Inquisition finds the grate. The run would end."
+     },
+     {
+      "id": "a_breach_1",
+      "at": "breach",
+      "acts": [
+       1
+      ],
+      "effects": [
+       {
+        "effect": "end",
+        "kind": "fail",
+        "card": "extinguished_breach"
+       }
+      ]
+     },
+     {
+      "id": "a_breach_act2",
+      "at": "breach",
+      "acts": [
+       2
+      ],
+      "warn": "Breach! Inquisitor-General Ruthven's breach teams are forcing the Sluice Undercroft grates!",
+      "effects": [
+       {
+        "effect": "start_siege",
+        "siege": "sluice_siege_act2"
+       }
+      ]
+     }
+    ]
+   },
+   "world": "sunk_ward",
+   "fields": [
+    "rules"
+   ]
+  },
+  {
+   "op": "upsert",
+   "kind": "checkpoints",
+   "entry": {
+    "id": "cp_cloisters_24",
+    "name": "Lazar's Cloister Harvest",
+    "act": 2,
+    "deadline": 28,
+    "quest": "",
+    "met_when": [
+     {
+      "key": "sunk_ward.a2_m4_done",
+      "value": true
+     }
+    ],
+    "warn_days": [
+     7,
+     3,
+     1
+    ],
+    "mode": "go_on",
+    "card": "",
+    "text": "Lazar completes an unopposed Cloister harvest before you reach him. Inquisition sweeps tighten (+25 Alert).",
+    "effects": [
+     {
+      "effect": "meter_add",
+      "meter": "alert",
+      "delta": 25
+     },
+     {
+      "effect": "set_flag",
+      "key": "sunk_ward.cp_cloisters_missed",
+      "value": true
+     }
+    ]
+   },
+   "world": "sunk_ward"
+  },
+  {
+   "op": "upsert",
+   "kind": "checkpoints",
+   "entry": {
+    "id": "cp_reliquary_26",
+    "name": "Reliquary Lockdown",
+    "act": 2,
+    "deadline": 42,
+    "after_flag": "sunk_ward.a2_m4_done",
+    "offset_days": 10,
+    "quest": "",
+    "met_when": [
+     {
+      "key": "sunk_ward.a2_m6_done",
+      "value": true
+     }
+    ],
+    "warn_days": [
+     5,
+     2,
+     1
+    ],
+    "mode": "go_on",
+    "card": "",
+    "text": "Ruthven reinforces the Reliquary Crypts ahead of your breach (+15 Alert).",
+    "effects": [
+     {
+      "effect": "meter_add",
+      "meter": "alert",
+      "delta": 15
+     },
+     {
+      "effect": "set_flag",
+      "key": "sunk_ward.cp_reliquary_missed",
+      "value": true
+     }
+    ]
+   },
+   "world": "sunk_ward"
+  },
+  {
+   "op": "upsert",
+   "kind": "quests",
+   "entry": {
+    "id": "q_a2_m1",
+    "name": "2.1 Gilded Boulevard Breach",
+    "description": "Push past the Watch Ramparts and shatter Ruthven's Bastion curfew cordon on Gilded Boulevard.",
+    "giver": "",
+    "faction": "",
+    "region": "high_bastion",
+    "requires": [],
+    "steps": [
+     {
+      "text": "2.1 Gilded Boulevard Breach",
+      "location": "gilded_boulevard",
+      "encounter": "enc_act2_01"
+     }
+    ],
+    "reward": "Opens Upper Cinderreach routes to the Stockades and Reservoir.",
+    "template": "a1_main_raid",
+    "turn_in": "talia_rusk",
+    "requires_flags": [
+     {
+      "key": "campaign.act",
+      "op": ">=",
+      "value": 2
+     }
+    ],
+    "complete_flags": [
+     {
+      "key": "sunk_ward.a2_m1_turned_in",
+      "value": true
+     }
+    ],
+    "auto_start": false,
+    "links": {},
+    "variants": [],
+    "loot_pool": [],
+    "loot_picks": 1,
+    "reputation": {},
+    "tags": [
+     "act2"
+    ],
+    "board": "talia_board",
+    "track": "main",
+    "show_locked": true,
+    "closed_text": "Cross the Slag Gate into Act 2 first.",
+    "rec_level": 8
+   },
+   "world": "sunk_ward"
+  },
+  {
+   "op": "upsert",
+   "kind": "quests",
+   "entry": {
+    "id": "q_a2_m2",
+    "name": "2.2 Culling Stockades Jailbreak",
+    "description": "Raid the iron culling pens before the Cloisters wagon departs. Rescues Lucan (-20% Bunk upgrade) and opens Masterwork drills.",
+    "giver": "",
+    "faction": "",
+    "region": "high_bastion",
+    "requires": [],
+    "steps": [
+     {
+      "text": "2.2 Culling Stockades Jailbreak",
+      "location": "culling_stockades",
+      "encounter": "enc_act2_02"
+     }
+    ],
+    "reward": "Rescues Lucan, grants a Black-Iron Bar, and unlocks Berek's Masterwork projects.",
+    "template": "a1_main_raid",
+    "turn_in": "talia_rusk",
+    "requires_flags": [
+     {
+      "key": "sunk_ward.a2_m1_done",
+      "value": true
+     }
+    ],
+    "complete_flags": [
+     {
+      "key": "sunk_ward.lucan_rescued",
+      "value": true
+     },
+     {
+      "key": "pk2.masterwork_quest",
+      "value": true
+     }
+    ],
+    "auto_start": false,
+    "links": {},
+    "variants": [],
+    "loot_pool": [],
+    "loot_picks": 1,
+    "reputation": {},
+    "tags": [
+     "act2"
+    ],
+    "board": "talia_board",
+    "track": "main",
+    "show_locked": true,
+    "closed_text": "Clear Gilded Boulevard first.",
+    "rec_level": 8
+   },
+   "world": "sunk_ward"
+  },
+  {
+   "op": "upsert",
+   "kind": "quests",
+   "entry": {
+    "id": "q_a2_m3",
+    "name": "2.3 Tallow Reservoir Sabotage",
+    "description": "Rupture Upper Cinderreach's three Guild tallow silos to dim the curfew lamps (-30% Alert, +20 Tallow).",
+    "giver": "",
+    "faction": "",
+    "region": "high_bastion",
+    "requires": [],
+    "steps": [
+     {
+      "text": "2.3 Tallow Reservoir Sabotage",
+      "location": "tallow_reservoir",
+      "encounter": "enc_act2_03"
+     }
+    ],
+    "reward": "Cuts Inquisition Alert by 30 and refills Warded Tallow stores.",
+    "template": "a1_main_raid",
+    "turn_in": "talia_rusk",
+    "requires_flags": [
+     {
+      "key": "sunk_ward.a2_m1_done",
+      "value": true
+     }
+    ],
+    "complete_flags": [
+     {
+      "key": "sunk_ward.a2_m3_turned_in",
+      "value": true
+     }
+    ],
+    "auto_start": false,
+    "links": {},
+    "variants": [],
+    "loot_pool": [],
+    "loot_picks": 1,
+    "reputation": {},
+    "tags": [
+     "act2"
+    ],
+    "board": "talia_board",
+    "track": "main",
+    "show_locked": true,
+    "closed_text": "Clear Gilded Boulevard first.",
+    "rec_level": 9
+   },
+   "world": "sunk_ward"
+  },
+  {
+   "op": "upsert",
+   "kind": "quests",
+   "entry": {
+    "id": "q_a2_m4",
+    "name": "2.4 St. Lyra's Embalming Cloisters",
+    "description": "Confront Sabina's former mentor Chief Anatomist Lazar and uncover the ledger of the Lullaby Houses.",
+    "giver": "",
+    "faction": "",
+    "region": "high_bastion",
+    "requires": [],
+    "steps": [
+     {
+      "text": "2.4 St. Lyra's Embalming Cloisters",
+      "location": "embalming_cloisters",
+      "encounter": "enc_act2_04"
+     }
+    ],
+    "reward": "Sabina's Prosector Crook, Tier III Apex Surgery, Bone-Scraping, and Hub Debate 4.",
+    "template": "a1_main_raid",
+    "turn_in": "talia_rusk",
+    "requires_flags": [
+     {
+      "key": "sunk_ward.a2_m3_done",
+      "value": true
+     }
+    ],
+    "complete_flags": [
+     {
+      "key": "sunk_ward.a2_m4_turned_in",
+      "value": true
+     }
+    ],
+    "auto_start": false,
+    "links": {},
+    "variants": [],
+    "loot_pool": [],
+    "loot_picks": 1,
+    "reputation": {},
+    "tags": [
+     "act2"
+    ],
+    "board": "talia_board",
+    "track": "main",
+    "show_locked": true,
+    "closed_text": "Sabotage the Tallow Reservoir first.",
+    "rec_level": 9
+   },
+   "world": "sunk_ward"
+  },
+  {
+   "op": "upsert",
+   "kind": "quests",
+   "entry": {
+    "id": "q_a2_m5",
+    "name": "2.5 The Grand Belltower",
+    "description": "Slay the Stage IV Penitent Bell-Warden chained to St. Lyra's bronze bell to silence Upper Cinderreach's +10 Strain resonance.",
+    "giver": "",
+    "faction": "",
+    "region": "high_bastion",
+    "requires": [],
+    "steps": [
+     {
+      "text": "2.5 The Grand Belltower",
+      "location": "grand_belltower",
+      "encounter": "enc_act2_05"
+     }
+    ],
+    "reward": "Permanently silences High Bastion Curfew Bell Strain resonance.",
+    "template": "a1_main_raid",
+    "turn_in": "talia_rusk",
+    "requires_flags": [
+     {
+      "key": "sunk_ward.a2_m2_done",
+      "value": true
+     }
+    ],
+    "complete_flags": [
+     {
+      "key": "pk6.belltower_cleared",
+      "value": true
+     }
+    ],
+    "auto_start": false,
+    "links": {},
+    "variants": [],
+    "loot_pool": [],
+    "loot_picks": 1,
+    "reputation": {},
+    "tags": [
+     "act2"
+    ],
+    "board": "talia_board",
+    "track": "main",
+    "show_locked": true,
+    "closed_text": "Raid the Culling Stockades first.",
+    "rec_level": 10
+   },
+   "world": "sunk_ward"
+  },
+  {
+   "op": "upsert",
+   "kind": "quests",
+   "entry": {
+    "id": "q_a2_m6",
+    "name": "2.6 The Reliquary Crypts",
+    "description": "Defeat Inquisitor-General Ruthven and the First Apostle Saint-Warden beneath St. Lyra's nave to seize the Key of the Mantle Chasm.",
+    "giver": "",
+    "faction": "",
+    "region": "high_bastion",
+    "requires": [],
+    "steps": [
+     {
+      "text": "2.6 The Reliquary Crypts",
+      "location": "reliquary_crypts",
+      "encounter": "enc_act2_06"
+     }
+    ],
+    "reward": "Key of the Mantle Chasm \u2014 unseals the Grand Spire Gate into Act 3.",
+    "template": "a1_main_raid",
+    "turn_in": "talia_rusk",
+    "requires_flags": [
+     {
+      "key": "sunk_ward.a2_m4_done",
+      "value": true
+     }
+    ],
+    "complete_flags": [
+     {
+      "key": "sunk_ward.a2_m6_turned_in",
+      "value": true
+     }
+    ],
+    "auto_start": false,
+    "links": {},
+    "variants": [],
+    "loot_pool": [],
+    "loot_picks": 1,
+    "reputation": {},
+    "tags": [
+     "act2"
+    ],
+    "board": "talia_board",
+    "track": "main",
+    "show_locked": true,
+    "closed_text": "Clear the Embalming Cloisters first.",
+    "rec_level": 10
+   },
+   "world": "sunk_ward"
+  },
+  {
+   "op": "upsert",
+   "kind": "quests",
+   "entry": {
+    "id": "q_a2_loy_kaelen",
+    "name": "Oath of the Seventh Ward (Kaelen / Berek)",
+    "description": "Hunt Captain Vane in his Bastion garrison to settle Kaelen's Watch debt\u2014or inherit the raid with Berek if Kaelen fell.",
+    "giver": "",
+    "faction": "",
+    "region": "high_bastion",
+    "requires": [],
+    "steps": [
+     {
+      "text": "Oath of the Seventh Ward (Kaelen / Berek)",
+      "location": "gilded_boulevard",
+      "encounter": "enc_a2_loy_kaelen"
+     }
+    ],
+    "reward": "Deserter's Kettle Helm & unlocks Vanguard Rite (`pk2.rite_warrior`).",
+    "template": "a1_main_raid",
+    "turn_in": "talia_rusk",
+    "requires_flags": [
+     {
+      "key": "sunk_ward.a2_m1_done",
+      "value": true
+     }
+    ],
+    "complete_flags": [
+     {
+      "key": "pk2.rite_warrior",
+      "value": true
+     },
+     {
+      "key": "sunk_ward.loy_kaelen_done",
+      "value": true
+     }
+    ],
+    "auto_start": false,
+    "links": {},
+    "variants": [],
+    "loot_pool": [],
+    "loot_picks": 1,
+    "reputation": {},
+    "tags": [
+     "act2"
+    ],
+    "board": "talia_board",
+    "track": "side",
+    "show_locked": true,
+    "closed_text": "Establish a foothold on Gilded Boulevard.",
+    "rec_level": 9
+   },
+   "world": "sunk_ward"
+  },
+  {
+   "op": "upsert",
+   "kind": "quests",
+   "entry": {
+    "id": "q_a2_loy_vesper",
+    "name": "Ledger of the Rendered (Vesper / Talia)",
+    "description": "Corner Guild-Master Orlov in his Counting-House\u2014or finish Vesper's vendetta under Talia's banner.",
+    "giver": "",
+    "faction": "",
+    "region": "high_bastion",
+    "requires": [],
+    "steps": [
+     {
+      "text": "Ledger of the Rendered (Vesper / Talia)",
+      "location": "gilded_boulevard",
+      "encounter": "enc_a2_loy_vesper"
+     }
+    ],
+    "reward": "Seizes Orlov's ledgers & unlocks Gutter-Stalker Rite (`pk2.rite_rogue`).",
+    "template": "a1_main_raid",
+    "turn_in": "talia_rusk",
+    "requires_flags": [
+     {
+      "key": "sunk_ward.a2_m1_done",
+      "value": true
+     }
+    ],
+    "complete_flags": [
+     {
+      "key": "pk2.rite_rogue",
+      "value": true
+     },
+     {
+      "key": "sunk_ward.loy_vesper_done",
+      "value": true
+     }
+    ],
+    "auto_start": false,
+    "links": {},
+    "variants": [],
+    "loot_pool": [],
+    "loot_picks": 1,
+    "reputation": {},
+    "tags": [
+     "act2"
+    ],
+    "board": "talia_board",
+    "track": "side",
+    "show_locked": true,
+    "closed_text": "Establish a foothold on Gilded Boulevard.",
+    "rec_level": 9
+   },
+   "world": "sunk_ward"
+  },
+  {
+   "op": "upsert",
+   "kind": "quests",
+   "entry": {
+    "id": "q_a2_loy_maren",
+    "name": "The Chained Presses (Maren / Sabina)",
+    "description": "Break into St. Lyra's Forbidden Scriptorium Vault\u2014or let Sabina inherit Maren's cipher rubbings.",
+    "giver": "",
+    "faction": "",
+    "region": "high_bastion",
+    "requires": [],
+    "steps": [
+     {
+      "text": "The Chained Presses (Maren / Sabina)",
+      "location": "embalming_cloisters",
+      "encounter": "enc_a2_loy_maren"
+     }
+    ],
+    "reward": "Unseals the forbidden texts & unlocks Heretic Acolyte Rite (`pk2.rite_priest`).",
+    "template": "a1_main_raid",
+    "turn_in": "talia_rusk",
+    "requires_flags": [
+     {
+      "key": "sunk_ward.a2_m3_done",
+      "value": true
+     }
+    ],
+    "complete_flags": [
+     {
+      "key": "pk2.rite_priest",
+      "value": true
+     },
+     {
+      "key": "sunk_ward.loy_maren_done",
+      "value": true
+     }
+    ],
+    "auto_start": false,
+    "links": {},
+    "variants": [],
+    "loot_pool": [],
+    "loot_picks": 1,
+    "reputation": {},
+    "tags": [
+     "act2"
+    ],
+    "board": "talia_board",
+    "track": "side",
+    "show_locked": true,
+    "closed_text": "Reach the Embalming Cloisters approach.",
+    "rec_level": 9
+   },
+   "world": "sunk_ward"
+  },
+  {
+   "op": "upsert",
+   "kind": "quests",
+   "entry": {
+    "id": "q_a2_loy_hollis",
+    "name": "The Viaduct Decoy (Hollis / Talia)",
+    "description": "Intercept Ruthven's decoy wagon to rescue Hollis's sister Wren into Basin shelter\u2014or let Talia lead the ambush.",
+    "giver": "",
+    "faction": "",
+    "region": "high_bastion",
+    "requires": [],
+    "steps": [
+     {
+      "text": "The Viaduct Decoy (Hollis / Talia)",
+      "location": "culling_stockades",
+      "encounter": "enc_a2_loy_hollis"
+     }
+    ],
+    "reward": "Rescues Wren into Basin shelter & unlocks Arbalestier Rite (`pk2.rite_ranger`).",
+    "template": "a1_main_raid",
+    "turn_in": "talia_rusk",
+    "requires_flags": [
+     {
+      "key": "sunk_ward.a2_m1_done",
+      "value": true
+     }
+    ],
+    "complete_flags": [
+     {
+      "key": "pk2.rite_ranger",
+      "value": true
+     },
+     {
+      "key": "sunk_ward.wren_rescued",
+      "value": true
+     },
+     {
+      "key": "sunk_ward.loy_hollis_done",
+      "value": true
+     }
+    ],
+    "auto_start": false,
+    "links": {},
+    "variants": [],
+    "loot_pool": [],
+    "loot_picks": 1,
+    "reputation": {},
+    "tags": [
+     "act2"
+    ],
+    "board": "talia_board",
+    "track": "side",
+    "show_locked": true,
+    "closed_text": "Establish a foothold on Gilded Boulevard.",
+    "rec_level": 9
+   },
+   "world": "sunk_ward"
+  },
+  {
+   "op": "upsert",
+   "kind": "quests",
+   "entry": {
+    "id": "q_a2_loy_dunstan",
+    "name": "The Fourth Kiln Moulds (Dunstan / Berek)",
+    "description": "Storm the inner foundry, slay Foundry-Master Jessop, and seize the Conduit Valve Blueprints for Berek.",
+    "giver": "",
+    "faction": "",
+    "region": "high_bastion",
+    "requires": [],
+    "steps": [
+     {
+      "text": "The Fourth Kiln Moulds (Dunstan / Berek)",
+      "location": "culling_stockades",
+      "encounter": "enc_a2_loy_dunstan"
+     }
+    ],
+    "reward": "Conduit Valve Blueprints, Black-Iron Bar, `pk2.minor_quest` & Slag-Brute Rite (`pk2.rite_brawler`).",
+    "template": "a1_main_raid",
+    "turn_in": "talia_rusk",
+    "requires_flags": [
+     {
+      "key": "sunk_ward.a2_m2_done",
+      "value": true
+     }
+    ],
+    "complete_flags": [
+     {
+      "key": "pk2.rite_brawler",
+      "value": true
+     },
+     {
+      "key": "pk2.minor_quest",
+      "value": true
+     },
+     {
+      "key": "sunk_ward.loy_dunstan_done",
+      "value": true
+     }
+    ],
+    "auto_start": false,
+    "links": {},
+    "variants": [],
+    "loot_pool": [],
+    "loot_picks": 1,
+    "reputation": {},
+    "tags": [
+     "act2"
+    ],
+    "board": "talia_board",
+    "track": "side",
+    "show_locked": true,
+    "closed_text": "Open the route through the Stockades.",
+    "rec_level": 9
+   },
+   "world": "sunk_ward"
+  },
+  {
+   "op": "upsert",
+   "kind": "quests",
+   "entry": {
+    "id": "q_a2_loy_elyse",
+    "name": "The Lullaby Cisterns (Elyse / Sabina)",
+    "description": "Ruin the Cathedral sedative cisterns feeding the Lullaby Houses\u2014or let Sabina finish Elyse's formula.",
+    "giver": "",
+    "faction": "",
+    "region": "high_bastion",
+    "requires": [],
+    "steps": [
+     {
+      "text": "The Lullaby Cisterns (Elyse / Sabina)",
+      "location": "tallow_reservoir",
+      "encounter": "enc_a2_loy_elyse"
+     }
+    ],
+    "reward": "Disrupts the sedative stills & unlocks Ichor Alchemist Rite (`pk2.rite_mage`).",
+    "template": "a1_main_raid",
+    "turn_in": "talia_rusk",
+    "requires_flags": [
+     {
+      "key": "sunk_ward.a2_m3_done",
+      "value": true
+     }
+    ],
+    "complete_flags": [
+     {
+      "key": "pk2.rite_mage",
+      "value": true
+     },
+     {
+      "key": "sunk_ward.loy_elyse_done",
+      "value": true
+     }
+    ],
+    "auto_start": false,
+    "links": {},
+    "variants": [],
+    "loot_pool": [],
+    "loot_picks": 1,
+    "reputation": {},
+    "tags": [
+     "act2"
+    ],
+    "board": "talia_board",
+    "track": "side",
+    "show_locked": true,
+    "closed_text": "Reach the Tallow Reservoir.",
+    "rec_level": 9
+   },
+   "world": "sunk_ward"
+  },
+  {
+   "op": "upsert",
+   "kind": "vignettes",
+   "entry": {
+    "id": "vg_act2_open",
+    "name": "Act 2: The First Rupture",
+    "music": "town",
+    "frame": "#0a0b10",
+    "skippable": true,
+    "once": false,
+    "cards": [
+     {
+      "style": "title",
+      "title": "ACT II \u2014 THE FIRST RUPTURE",
+      "text": "Upper Cinderreach watches from behind magnesium arc-lamps. Down in the Sluice, both Sabina's Slab and Berek's Hearth stand open."
+     },
+     {
+      "style": "line",
+      "speaker": "sabina_kress",
+      "text": "The marrow dose has settled. Channel burns through Bastion plate, but Strain climbs fast\u2014and at 100 it cracks the bone. Keep this Quenched Cinder Salt for when it bites."
+     },
+     {
+      "style": "line",
+      "speaker": "berek_dorn",
+      "text": "Or keep your veins clean and drill Cold Steel at my Hearth. Honest iron wears down in Upper Cinderreach\u2014bring dulled blades back to my anvil, and we'll reforge them true."
+     },
+     {
+      "style": "line",
+      "speaker": "talia_rusk",
+      "text": "Alert won't drop below 30 above the Slag Gate, and if it hits 100 Ruthven brings the breach straight to our doors. Upgrade the Undercroft, fill the empty bunk, and move."
+     }
+    ]
+   },
+   "world": "sunk_ward"
+  },
+  {
+   "op": "upsert",
+   "kind": "vignettes",
+   "entry": {
+    "id": "vg_debate_4",
+    "name": "Hub Debate 4: The Ledger of the Lullaby Houses",
+    "music": "story_goodbye",
+    "frame": "#0a0b10",
+    "skippable": true,
+    "once": false,
+    "cards": [
+     {
+      "style": "title",
+      "title": "THE LEDGER OF THE LULLABY HOUSES",
+      "text": "Lazar's crimson ledger lies open beside the coke-brazier. Two hundred years of tallies\u2014and one terrible equation."
+     },
+     {
+      "style": "line",
+      "speaker": "sabina_kress",
+      "text": "The Lullaby Houses are not mercy. Every tithed youth's blood is steeped in the chasm beneath the High Altar to drug whatever sleeps down there\u2014and our raids starved the sedative."
+     },
+     {
+      "style": "line",
+      "speaker": "berek_dorn",
+      "text": "So Othemar calls a second Great Tithing to drown it back to sleep. Eighteen days at most before the bells ring for thousands."
+     },
+     {
+      "style": "line",
+      "speaker": "talia_rusk",
+      "text": "Then we take the Key of the Mantle Chasm from Ruthven in the Reliquary Crypts\u2014and we finish this beneath the city."
+     }
+    ]
+   },
+   "world": "sunk_ward"
+  },
+  {
+   "op": "upsert",
+   "kind": "vignettes",
+   "entry": {
+    "id": "vg_act2_spire_gate",
+    "name": "The Key of the Mantle Chasm",
+    "music": "story_escape",
+    "frame": "#0a0b10",
+    "skippable": true,
+    "once": false,
+    "cards": [
+     {
+      "style": "title",
+      "title": "THE FIRST EXTINGUISHERS' CONFESSION",
+      "text": "Ruthven's blind mask rolls across the marble crypt floor. Inside the tomb lies no miracle\u2014only a black-iron key and the founders' confession."
+     },
+     {
+      "style": "line",
+      "speaker": "berek_dorn",
+      "text": "The Grand Spire Gate answers the key. Once we take the lift into the Mantle Fissure, the Great Tithing clock turns hard\u2014no second chances at zero."
+     }
+    ]
+   },
+   "world": "sunk_ward"
+  },
+  {
+   "op": "upsert",
+   "kind": "sequences",
+   "entry": {
+    "id": "seq_act2_open",
+    "name": "Act 2: Slab, Hearth & Empty Bunk",
+    "steps": [
+     {
+      "kind": "vignette",
+      "vignette": "vg_act2_open",
+      "music": "town"
+     },
+     {
+      "kind": "effects",
+      "effects": [
+       {
+        "effect": "give",
+        "items": {
+         "con_quenched_salt": 1
+        }
+       },
+       {
+        "effect": "rescue",
+        "template": "cohort_levy",
+        "count": 1
+       },
+       {
+        "effect": "set_flag",
+        "key": "sunk_ward.act2_tutorials_seen",
+        "value": true
+       }
+      ]
+     }
+    ],
+    "tags": [
+     "act2"
+    ]
+   },
+   "world": "sunk_ward"
+  },
+  {
+   "op": "upsert",
+   "kind": "sequences",
+   "entry": {
+    "id": "seq_act2_debate4",
+    "name": "Hub Debate 4: The Great Tithing",
+    "steps": [
+     {
+      "kind": "vignette",
+      "vignette": "vg_debate_4",
+      "music": "story_goodbye"
+     },
+     {
+      "kind": "effects",
+      "effects": [
+       {
+        "effect": "set_flag",
+        "key": "pk2.apex_open",
+        "value": true
+       },
+       {
+        "effect": "set_flag",
+        "key": "pk2.bone_scraping",
+        "value": true
+       },
+       {
+        "effect": "set_flag",
+        "key": "sunk_ward.debate4_seen",
+        "value": true
+       },
+       {
+        "effect": "clock_set",
+        "meter": "doom_clock",
+        "days": 18,
+        "keep_longer": true,
+        "label": "The Great Tithing"
+       }
+      ]
+     }
+    ],
+    "tags": [
+     "act2"
+    ]
+   },
+   "world": "sunk_ward"
+  },
+  {
+   "op": "upsert",
+   "kind": "sequences",
+   "entry": {
+    "id": "seq_act2_to_act3",
+    "name": "The Spire Gate Unseals",
+    "steps": [
+     {
+      "kind": "vignette",
+      "vignette": "vg_act2_spire_gate",
+      "music": "story_escape"
+     },
+     {
+      "kind": "effects",
+      "effects": [
+       {
+        "effect": "set_flag",
+        "key": "sunk_ward.act2_done",
+        "value": true
+       },
+       {
+        "effect": "set_act",
+        "act": 3
+       },
+       {
+        "effect": "clock_set",
+        "meter": "doom_clock",
+        "days": 12,
+        "keep_longer": true,
+        "label": "The Great Tithing"
+       }
+      ]
+     }
+    ],
+    "tags": [
+     "act2"
+    ]
+   },
+   "world": "sunk_ward"
+  },
+  {
+   "op": "upsert",
+   "kind": "triggers",
+   "entry": {
+    "id": "t_act2_open",
+    "name": "Act 2 Slab & Hearth briefing",
+    "on": "enter",
+    "encounter": "",
+    "outcome": "any",
+    "location": "watch_ramparts",
+    "when": [
+     {
+      "key": "campaign.act",
+      "op": ">=",
+      "value": 2
+     }
+    ],
+    "once": true,
+    "effects": [
+     {
+      "effect": "sequence",
+      "sequence": "seq_act2_open"
+     }
+    ],
+    "then": [],
+    "tags": [
+     "act2"
+    ]
+   },
+   "world": "sunk_ward"
+  },
+  {
+   "op": "upsert",
+   "kind": "triggers",
+   "entry": {
+    "id": "t_a2_m1_won",
+    "name": "Gilded Boulevard breached",
+    "on": "battle",
+    "encounter": "enc_act2_01",
+    "outcome": "won",
+    "location": "",
+    "when": [],
+    "once": true,
+    "effects": [
+     {
+      "effect": "set_flag",
+      "key": "sunk_ward.a2_m1_done",
+      "value": true
+     }
+    ],
+    "then": [],
+    "tags": [
+     "act2"
+    ]
+   },
+   "world": "sunk_ward"
+  },
+  {
+   "op": "upsert",
+   "kind": "triggers",
+   "entry": {
+    "id": "t_a2_m2_won",
+    "name": "Culling Stockades broken",
+    "on": "battle",
+    "encounter": "enc_act2_02",
+    "outcome": "won",
+    "location": "",
+    "when": [],
+    "once": true,
+    "effects": [
+     {
+      "effect": "set_flag",
+      "key": "sunk_ward.a2_m2_done",
+      "value": true
+     },
+     {
+      "effect": "set_flag",
+      "key": "sunk_ward.lucan_rescued",
+      "value": true
+     },
+     {
+      "effect": "set_flag",
+      "key": "pk2.masterwork_quest",
+      "value": true
+     },
+     {
+      "effect": "add_flag",
+      "key": "sunk_ward.saved_youths",
+      "delta": 3
+     },
+     {
+      "effect": "give",
+      "items": {
+       "black_iron_ingot": 1
+      }
+     },
+     {
+      "effect": "rescue",
+      "template": "cohort_bolt",
+      "count": 1
+     },
+     {
+      "effect": "rescue",
+      "template": "martyr_vanguard",
+      "count": 1
+     }
+    ],
+    "then": [],
+    "tags": [
+     "act2"
+    ]
+   },
+   "world": "sunk_ward"
+  },
+  {
+   "op": "upsert",
+   "kind": "triggers",
+   "entry": {
+    "id": "t_a2_m3_won",
+    "name": "Tallow Reservoir ruptured",
+    "on": "battle",
+    "encounter": "enc_act2_03",
+    "outcome": "won",
+    "location": "",
+    "when": [],
+    "once": true,
+    "effects": [
+     {
+      "effect": "set_flag",
+      "key": "sunk_ward.a2_m3_done",
+      "value": true
+     },
+     {
+      "effect": "meter_add",
+      "meter": "alert",
+      "delta": -30
+     },
+     {
+      "effect": "give",
+      "supplies": 20
+     }
+    ],
+    "then": [],
+    "tags": [
+     "act2"
+    ]
+   },
+   "world": "sunk_ward"
+  },
+  {
+   "op": "upsert",
+   "kind": "triggers",
+   "entry": {
+    "id": "t_a2_m4_won",
+    "name": "Chief Anatomist Lazar slain",
+    "on": "battle",
+    "encounter": "enc_act2_04",
+    "outcome": "won",
+    "location": "",
+    "when": [],
+    "once": true,
+    "effects": [
+     {
+      "effect": "set_flag",
+      "key": "sunk_ward.a2_m4_done",
+      "value": true
+     },
+     {
+      "effect": "give",
+      "items": {
+       "sabinas_prosector_crook": 1
+      }
+     },
+     {
+      "effect": "rescue",
+      "template": "martyr_acolyte",
+      "count": 1
+     },
+     {
+      "effect": "sequence",
+      "sequence": "seq_act2_debate4"
+     }
+    ],
+    "then": [],
+    "tags": [
+     "act2"
+    ]
+   },
+   "world": "sunk_ward"
+  },
+  {
+   "op": "upsert",
+   "kind": "triggers",
+   "entry": {
+    "id": "t_a2_m5_won",
+    "name": "Grand Belltower silenced",
+    "on": "battle",
+    "encounter": "enc_act2_05",
+    "outcome": "won",
+    "location": "",
+    "when": [],
+    "once": true,
+    "effects": [
+     {
+      "effect": "set_flag",
+      "key": "sunk_ward.a2_m5_done",
+      "value": true
+     },
+     {
+      "effect": "set_flag",
+      "key": "pk6.belltower_cleared",
+      "value": true
+     }
+    ],
+    "then": [],
+    "tags": [
+     "act2"
+    ]
+   },
+   "world": "sunk_ward"
+  },
+  {
+   "op": "upsert",
+   "kind": "triggers",
+   "entry": {
+    "id": "t_a2_m6_won",
+    "name": "Reliquary Crypts cleared",
+    "on": "battle",
+    "encounter": "enc_act2_06",
+    "outcome": "won",
+    "location": "",
+    "when": [],
+    "once": true,
+    "effects": [
+     {
+      "effect": "set_flag",
+      "key": "sunk_ward.a2_m6_done",
+      "value": true
+     },
+     {
+      "effect": "give",
+      "items": {
+       "key_of_the_mantle_chasm": 1
+      }
+     },
+     {
+      "effect": "sequence",
+      "sequence": "seq_act2_to_act3"
+     }
+    ],
+    "then": [],
+    "tags": [
+     "act2"
+    ]
+   },
+   "world": "sunk_ward"
+  },
+  {
+   "op": "upsert",
+   "kind": "triggers",
+   "entry": {
+    "id": "t_a2_loy_kaelen",
+    "name": "Captain Vane falls",
+    "on": "battle",
+    "encounter": "enc_a2_loy_kaelen",
+    "outcome": "won",
+    "location": "",
+    "when": [],
+    "once": true,
+    "effects": [
+     {
+      "effect": "set_flag",
+      "key": "pk2.rite_warrior",
+      "value": true
+     },
+     {
+      "effect": "set_flag",
+      "key": "sunk_ward.loy_kaelen_done",
+      "value": true
+     },
+     {
+      "effect": "give",
+      "items": {
+       "deserters_kettle_helm": 1
+      }
+     }
+    ],
+    "then": [],
+    "tags": [
+     "act2"
+    ]
+   },
+   "world": "sunk_ward"
+  },
+  {
+   "op": "upsert",
+   "kind": "triggers",
+   "entry": {
+    "id": "t_a2_loy_vesper",
+    "name": "Guild-Master Orlov falls",
+    "on": "battle",
+    "encounter": "enc_a2_loy_vesper",
+    "outcome": "won",
+    "location": "",
+    "when": [],
+    "once": true,
+    "effects": [
+     {
+      "effect": "set_flag",
+      "key": "pk2.rite_rogue",
+      "value": true
+     },
+     {
+      "effect": "set_flag",
+      "key": "sunk_ward.loy_vesper_done",
+      "value": true
+     },
+     {
+      "effect": "give",
+      "supplies": 10
+     }
+    ],
+    "then": [],
+    "tags": [
+     "act2"
+    ]
+   },
+   "world": "sunk_ward"
+  },
+  {
+   "op": "upsert",
+   "kind": "triggers",
+   "entry": {
+    "id": "t_a2_loy_maren",
+    "name": "Scriptorium Vault unsealed",
+    "on": "battle",
+    "encounter": "enc_a2_loy_maren",
+    "outcome": "won",
+    "location": "",
+    "when": [],
+    "once": true,
+    "effects": [
+     {
+      "effect": "set_flag",
+      "key": "pk2.rite_priest",
+      "value": true
+     },
+     {
+      "effect": "set_flag",
+      "key": "sunk_ward.loy_maren_done",
+      "value": true
+     }
+    ],
+    "then": [],
+    "tags": [
+     "act2"
+    ]
+   },
+   "world": "sunk_ward"
+  },
+  {
+   "op": "upsert",
+   "kind": "triggers",
+   "entry": {
+    "id": "t_a2_loy_hollis",
+    "name": "Wren rescued from convoy",
+    "on": "battle",
+    "encounter": "enc_a2_loy_hollis",
+    "outcome": "won",
+    "location": "",
+    "when": [],
+    "once": true,
+    "effects": [
+     {
+      "effect": "set_flag",
+      "key": "pk2.rite_ranger",
+      "value": true
+     },
+     {
+      "effect": "set_flag",
+      "key": "sunk_ward.wren_rescued",
+      "value": true
+     },
+     {
+      "effect": "set_flag",
+      "key": "sunk_ward.loy_hollis_done",
+      "value": true
+     },
+     {
+      "effect": "add_flag",
+      "key": "sunk_ward.saved_youths",
+      "delta": 1
+     }
+    ],
+    "then": [],
+    "tags": [
+     "act2"
+    ]
+   },
+   "world": "sunk_ward"
+  },
+  {
+   "op": "upsert",
+   "kind": "triggers",
+   "entry": {
+    "id": "t_a2_loy_dunstan",
+    "name": "Foundry-Master Jessop slain",
+    "on": "battle",
+    "encounter": "enc_a2_loy_dunstan",
+    "outcome": "won",
+    "location": "",
+    "when": [],
+    "once": true,
+    "effects": [
+     {
+      "effect": "set_flag",
+      "key": "pk2.rite_brawler",
+      "value": true
+     },
+     {
+      "effect": "set_flag",
+      "key": "pk2.minor_quest",
+      "value": true
+     },
+     {
+      "effect": "set_flag",
+      "key": "sunk_ward.loy_dunstan_done",
+      "value": true
+     },
+     {
+      "effect": "give",
+      "items": {
+       "conduit_valve_blueprints": 1,
+       "black_iron_ingot": 1
+      }
+     }
+    ],
+    "then": [],
+    "tags": [
+     "act2"
+    ]
+   },
+   "world": "sunk_ward"
+  },
+  {
+   "op": "upsert",
+   "kind": "triggers",
+   "entry": {
+    "id": "t_a2_loy_elyse",
+    "name": "Sedative Cisterns ruined",
+    "on": "battle",
+    "encounter": "enc_a2_loy_elyse",
+    "outcome": "won",
+    "location": "",
+    "when": [],
+    "once": true,
+    "effects": [
+     {
+      "effect": "set_flag",
+      "key": "pk2.rite_mage",
+      "value": true
+     },
+     {
+      "effect": "set_flag",
+      "key": "sunk_ward.loy_elyse_done",
+      "value": true
+     }
+    ],
+    "then": [],
+    "tags": [
+     "act2"
+    ]
+   },
+   "world": "sunk_ward"
+  }
+ ]
+}

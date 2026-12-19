@@ -57,6 +57,14 @@
 			"rows": [],
 			"backdrop": "",
 			"ground": "floor"
+		},
+		{
+			"id": "high_bastion",
+			"name": "The High Bastion",
+			"description": "Upper Cinderreach: polished basalt boulevards, gothic buttresses, and magnesium curfew lamps.",
+			"rows": [],
+			"backdrop": "",
+			"ground": "stone"
 		}
 	]
 }

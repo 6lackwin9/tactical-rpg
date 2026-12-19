@@ -34,6 +34,14 @@
 					"departure": "lost"
 				}
 			]
+		},
+		{
+			"id": "lean",
+			"name": "Doctrine Lean",
+			"mark": "",
+			"cause": "",
+			"stages": [],
+			"signed": true
 		}
 	]
 }
