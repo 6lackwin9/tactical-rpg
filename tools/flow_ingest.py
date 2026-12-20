@@ -114,37 +114,68 @@ def cover_crop(im: Image.Image, target_w: int, target_h: int, focus_y: float = 0
     return resized.crop((x0, y0, x0 + target_w, y0 + target_h))
 
 
+def _threshold_native_alpha(im: Image.Image) -> Image.Image:
+    """Zeroes every pixel with alpha < 128 (both outer background and enclosed holes) without flood-filling RGB."""
+    rgba = im.convert("RGBA")
+    px = rgba.load()
+    w, h = rgba.size
+    for y in range(h):
+        for x in range(w):
+            r, g, b, a = px[x, y]
+            if a < 128:
+                px[x, y] = (0, 0, 0, 0)
+            elif a < 255:
+                px[x, y] = (r, g, b, 255)
+    return rgba
+
+
 def process_portrait_bust(src: pathlib.Path, out: pathlib.Path, spec: dict) -> None:
-    """Runs `tools/portraits/pixelize.py` on a Flow bust (protecting native alpha via magenta matte)."""
+    """Runs `tools/portraits/pixelize.py` on a Flow bust, preserving native alpha across enclosed holes."""
     faction = spec.get("faction", "hearth")
     reduce_mode = spec.get("reduce", "auto")
     rim = spec.get("rim", "edge")
     im = Image.open(src).convert("RGBA")
     out.parent.mkdir(parents=True, exist_ok=True)
-    with tempfile.TemporaryDirectory() as td:
-        tmp_in = pathlib.Path(td) / "input.png"
-        if has_real_alpha(im):
-            # Composite transparent Flow PNG over bright magenta so pixelize.py's flood fill
-            # removes ONLY transparent regions and never eats into dark hair/armor.
-            flat = Image.new("RGBA", im.size, CHROMA_KEY + (255,))
-            flat.alpha_composite(im)
-            flat.convert("RGB").save(tmp_in)
-        else:
-            im.save(tmp_in)
-        cmd = [
-            sys.executable,
-            str(PIXELIZE_PY),
-            str(tmp_in),
-            str(out),
-            "120",
-            "--faction",
-            faction,
-            "--rim",
-            rim,
-            "--reduce",
-            reduce_mode,
-        ]
-        subprocess.run(cmd, check=True)
+    if has_real_alpha(im):
+        portraits_dir = str(PIXELIZE_PY.parent)
+        if portraits_dir not in sys.path:
+            sys.path.insert(0, portraits_dir)
+        import pixelize as PX  # type: ignore
+
+        orig_cut = PX.cut_background
+        orig_clear = PX.clear_corner
+        try:
+            PX.cut_background = _threshold_native_alpha
+            PX.clear_corner = lambda img, frac=0.08: img
+            framed, _n = PX.pixelize(
+                str(src),
+                grid=PX.GRID,
+                mark=False,
+                rim=rim,
+                faction=faction,
+                backdrop="corner",
+                reduce=reduce_mode,
+            )
+            framed.save(out)
+        finally:
+            PX.cut_background = orig_cut
+            PX.clear_corner = orig_clear
+        return
+
+    cmd = [
+        sys.executable,
+        str(PIXELIZE_PY),
+        str(src),
+        str(out),
+        "120",
+        "--faction",
+        faction,
+        "--rim",
+        rim,
+        "--reduce",
+        reduce_mode,
+    ]
+    subprocess.run(cmd, check=True)
 
 
 def process_vn_full_body(src: pathlib.Path, out: pathlib.Path, spec: dict) -> None:
