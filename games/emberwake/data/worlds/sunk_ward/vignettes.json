@@ -1097,9 +1097,13 @@
 			"once": false,
 			"cards": [
 				{
-					"style": "title",
-					"title": "ACT II — THE FIRST RUPTURE",
-					"text": "Upper Cinderreach watches from behind magnesium arc-lamps. Down in the Sluice, both Sabina's Slab and Berek's Hearth stand open."
+					"style": "image",
+					"image": "backgrounds/story/vg_act2_open.png",
+					"top": "#0a0b10",
+					"bottom": "#1e232d",
+					"text": "ACT II — THE FIRST RUPTURE. Upper Cinderreach watches from behind magnesium arc-lamps. Down in the Sluice, both Sabina's Slab and Berek's Hearth stand open.",
+					"fade_in_ms": 1000,
+					"fade_out_ms": 500
 				},
 				{
 					"style": "line",

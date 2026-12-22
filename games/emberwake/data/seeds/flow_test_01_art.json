@@ -1,0 +1,41 @@
+{
+ "steps": [
+  {
+   "op": "upsert",
+   "kind": "vignettes",
+   "world": "sunk_ward",
+   "fields": [
+    "cards"
+   ],
+   "entry": {
+    "id": "vg_act2_open",
+    "cards": [
+     {
+      "style": "image",
+      "image": "backgrounds/story/vg_act2_open.png",
+      "top": "#0a0b10",
+      "bottom": "#1e232d",
+      "text": "ACT II \u2014 THE FIRST RUPTURE. Upper Cinderreach watches from behind magnesium arc-lamps. Down in the Sluice, both Sabina's Slab and Berek's Hearth stand open.",
+      "fade_in_ms": 1000,
+      "fade_out_ms": 500
+     },
+     {
+      "style": "line",
+      "speaker": "sabina_kress",
+      "text": "The marrow dose has settled. Channel burns through Bastion plate, but Strain climbs fast\u2014and at 100 it cracks the bone. Keep this Quenched Cinder Salt for when it bites."
+     },
+     {
+      "style": "line",
+      "speaker": "berek_dorn",
+      "text": "Or keep your veins clean and drill Cold Steel at my Hearth. Honest iron wears down in Upper Cinderreach\u2014bring dulled blades back to my anvil, and we'll reforge them true."
+     },
+     {
+      "style": "line",
+      "speaker": "talia_rusk",
+      "text": "Alert won't drop below 30 above the Slag Gate, and if it hits 100 Ruthven brings the breach straight to our doors. Upgrade the Undercroft, fill the empty bunk, and move."
+     }
+    ]
+   }
+  }
+ ]
+}
